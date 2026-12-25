@@ -124,7 +124,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Salmon Snailfish | v1 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1.zip) |
 | Seahorse | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/seahorse-v2.zip) |
 | Senorita | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5.zip) |
-| Sheephead | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-12/sheephead-v6.zip) |
+| Sheephead | v7 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-73/sheephead-v7.zip) |
 | Shiner Surfperch | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8.zip) |
 | Shortspine Thornyhead | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip) |
 | Topsmelt | v5 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.zip) |
