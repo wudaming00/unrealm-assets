@@ -1277,6 +1277,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip"
     },
     {
+      "id": "ruddy-turnstone",
+      "name_zh": "翻石鹬",
+      "group": "鸟",
+      "version": 9,
+      "archive": "ruddy-turnstone-v9.zip",
+      "sha256": "95bbd90e2121eddedc6232436e21cb4d053416ccb94ec6dd9fb528fa372fa06d",
+      "bytes": 110553872,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-48",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-48/ruddy-turnstone-v9.zip"
+    },
+    {
       "id": "snowy-plover",
       "name_zh": "西方雪鸻",
       "group": "鸟",
