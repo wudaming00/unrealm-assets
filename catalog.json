@@ -983,6 +983,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/ribbontail-ray-v6.zip"
     },
     {
+      "id": "sevengill-shark",
+      "name_zh": "扁头哈那鲨",
+      "group": "鲨和鳐",
+      "version": 9,
+      "archive": "sevengill-shark-v9.zip",
+      "sha256": "929b7e3fcd4d71102ae2af9d5b4460248720b2a5e7bebd218e4782b7a154c19c",
+      "bytes": 54970332,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-32",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-32/sevengill-shark-v9.zip"
+    },
+    {
       "id": "shovelnose-guitarfish",
       "name_zh": "铲鼻犁头鳐",
       "group": "鲨和鳐",
