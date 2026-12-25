@@ -969,6 +969,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1.zip"
     },
     {
+      "id": "rissos-dolphin",
+      "name_zh": "灰海豚",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "rissos-dolphin-v1.zip",
+      "sha256": "b61815b88e699d32d3ed4530a2733c05e2bd6457a097e46584d743189ac49bde",
+      "bytes": 23232862,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-17",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-17/rissos-dolphin-v1.zip"
+    },
+    {
       "id": "sea-lion",
       "name_zh": "加州海狮",
       "group": "龟和海兽",
