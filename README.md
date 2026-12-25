@@ -146,7 +146,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Swell Shark | v5 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5.zip) |
 | African Penguin | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip) |
 | Black Necked Stilt | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-40/black-necked-stilt-v1.zip) |
-| Black Oystercatcher | v17 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-15/black-oystercatcher-v17.zip) |
+| Black Oystercatcher | v21 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.zip) |
 | Common Murre | v13 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.zip) |
 | Red Phalarope | v4 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip) |
 | Ruddy Turnstone | v9 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-48/ruddy-turnstone-v9.zip) |

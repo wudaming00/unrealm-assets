@@ -1378,15 +1378,15 @@
       "id": "black-oystercatcher",
       "name_zh": "黑蛎鹬",
       "group": "鸟",
-      "version": 17,
-      "archive": "black-oystercatcher-v17.zip",
-      "sha256": "fbd634e5af305a48f727b9f90b0abb0d0d16d78f1bc8f0ac73a7b0669235224e",
-      "bytes": 103380242,
+      "version": 21,
+      "archive": "black-oystercatcher-v21.zip",
+      "sha256": "7d27cdd369129beaf3ce8291b1a59b32e412132b174091d487e24b3ebb58a0a2",
+      "bytes": 104023222,
       "models": 3,
       "animations": 7,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-15",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-15/black-oystercatcher-v17.zip"
+      "tag": "2026.12.25-batch-78",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.zip"
     },
     {
       "id": "common-murre",
