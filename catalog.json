@@ -1462,15 +1462,15 @@
       "id": "bottlenose-dolphin",
       "name_zh": "宽吻海豚",
       "group": "龟和海兽",
-      "version": 1,
-      "archive": "bottlenose-dolphin-v1.zip",
-      "sha256": "ce28fddddf121001dbc650636975edf6601506f2a32c240731630b8b517dd24f",
-      "bytes": 20455901,
+      "version": 4,
+      "archive": "bottlenose-dolphin-v4.zip",
+      "sha256": "0a489b921333736dac051a181bcac6d0e104ba583c2cbfae0da29dc081c6ca2a",
+      "bytes": 20763973,
       "models": 3,
       "animations": 11,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-03",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip"
+      "tag": "2026.12.25-batch-59",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-59/bottlenose-dolphin-v4.zip"
     },
     {
       "id": "elephant-seal",
