@@ -53,6 +53,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Crystal Jelly | v3 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip) |
 | Decorator Crab | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip) |
 | Egg Yolk Jelly | v12 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12.zip) |
+| Feather Star | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-31/feather-star-v1.zip) |
 | Flamboyant Cuttlefish | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/flamboyant-cuttlefish-v4.zip) |
 | Giant Pacific Octopus | v4 | 3 | 14 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip) |
 | Green Anemone | v9 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-anemone-v9.zip) |
