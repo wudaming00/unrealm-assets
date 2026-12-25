@@ -409,6 +409,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip"
     },
     {
+      "id": "red-octopus",
+      "name_zh": "红章鱼",
+      "group": "无脊椎",
+      "version": 10,
+      "archive": "red-octopus-v10.zip",
+      "sha256": "fc925ef04e8ddac3807a00d2f1c8c46ecfb61284fac04322e89a211322e70583",
+      "bytes": 142165629,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-55",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-55/red-octopus-v10.zip"
+    },
+    {
       "id": "sea-angel",
       "name_zh": "海天使",
       "group": "无脊椎",

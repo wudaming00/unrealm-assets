@@ -77,6 +77,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Pacific Sand Crab | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip) |
 | Porcelain Crab | v1 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-27/porcelain-crab-v1.zip) |
 | Purple Striped Jelly | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip) |
+| Red Octopus | v10 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-55/red-octopus-v10.zip) |
 | Sea Angel | v1 | 4 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-46/sea-angel-v1.zip) |
 | Sea Hare | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/sea-hare-v7.zip) |
 | Sea Nettle | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip) |
