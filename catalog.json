@@ -619,6 +619,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip"
     },
     {
+      "id": "topsmelt",
+      "name_zh": "银汉鱼",
+      "group": "鱼",
+      "version": 4,
+      "archive": "topsmelt-v4.zip",
+      "sha256": "f9341084ccff00978108c36209a7eb03166da2ea141b611d2c494d883cba4ced",
+      "bytes": 38040981,
+      "models": 4,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/topsmelt-v4.zip"
+    },
+    {
+      "id": "yellowfin-tuna",
+      "name_zh": "黄鳍金枪鱼",
+      "group": "鱼",
+      "version": 12,
+      "archive": "yellowfin-tuna-v12.zip",
+      "sha256": "d67cd68361f3e3eb1155012ed96d6c8ab8371587980d2ee8d2040738ef3db7fd",
+      "bytes": 30751965,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowfin-tuna-v12.zip"
+    },
+    {
+      "id": "yellowtail-rockfish",
+      "name_zh": "黄尾平鲉",
+      "group": "鱼",
+      "version": 6,
+      "archive": "yellowtail-rockfish-v6.zip",
+      "sha256": "2aac5b3e331d7d632f4cb7c7f99ec933ca009ce81f8ba7084956631dd7fdc4a5",
+      "bytes": 29657011,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowtail-rockfish-v6.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -787,6 +829,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-dogfish-v3.zip"
     },
     {
+      "id": "swell-shark",
+      "name_zh": "绒毛鲨",
+      "group": "鲨和鳐",
+      "version": 5,
+      "archive": "swell-shark-v5.zip",
+      "sha256": "2ca2bbbcc5ef1268080026bcd1c90125ffa38eeffad60c53f0aea6dfab0fc8bb",
+      "bytes": 91591812,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5.zip"
+    },
+    {
       "id": "african-penguin",
       "name_zh": "非洲企鹅",
       "group": "鸟",
@@ -813,6 +869,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-08",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip"
+    },
+    {
+      "id": "tufted-puffin",
+      "name_zh": "簇绒海鹦",
+      "group": "鸟",
+      "version": 10,
+      "archive": "tufted-puffin-v10.zip",
+      "sha256": "0a1951234401f79ecc0e044f5bf8d1e59b1e3a7875f69ad1bf1124655acc9949",
+      "bytes": 111634878,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10.zip"
     },
     {
       "id": "bottlenose-dolphin",
@@ -855,6 +925,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-09",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip"
+    },
+    {
+      "id": "white-sided-dolphin",
+      "name_zh": "太平洋斑纹海豚",
+      "group": "龟和海兽",
+      "version": 4,
+      "archive": "white-sided-dolphin-v4.zip",
+      "sha256": "bdb0b8f2f9b1240031ea5abd17f81627c9c84f4031c0f39ff5b3a116bef1955f",
+      "bytes": 26327488,
+      "models": 3,
+      "animations": 13,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-11",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/white-sided-dolphin-v4.zip"
     }
   ]
 }

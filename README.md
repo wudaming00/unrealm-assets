@@ -70,6 +70,9 @@ The catalogue lists only published and verified packages. Each model package con
 | Senorita | señorita（加州隆头鱼） | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5.zip) |
 | Shiner Surfperch | 海鲫 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shiner-surfperch-v6.zip) |
 | Shortspine Thornyhead | 短棘叶鳍鲉 | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip) |
+| Topsmelt | 银汉鱼 | v4 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/topsmelt-v4.zip) |
+| Yellowfin Tuna | 黄鳍金枪鱼 | v12 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowfin-tuna-v12.zip) |
+| Yellowtail Rockfish | 黄尾平鲉 | v6 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowtail-rockfish-v6.zip) |
 | Bat Ray | 蝠鲼（加州鲼） | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 | Big Skate | 大鳐 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip) |
 | Elephant Fish | 象鼻银鲛 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip) |
@@ -82,11 +85,14 @@ The catalogue lists only published and verified packages. Each model package con
 | Shovelnose Guitarfish | 铲鼻犁头鳐 | v6 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/shovelnose-guitarfish-v6.zip) |
 | Southern Stingray | 南方魟 | v4 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/southern-stingray-v4.zip) |
 | Spiny Dogfish | 白斑角鲨 | v3 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-dogfish-v3.zip) |
+| Swell Shark | 绒毛鲨 | v5 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5.zip) |
 | African Penguin | 非洲企鹅 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip) |
 | Red Phalarope | 红瓣蹼鹬 | v4 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip) |
+| Tufted Puffin | 簇绒海鹦 | v10 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10.zip) |
 | Bottlenose Dolphin | 宽吻海豚 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
 | Green Turtle | 绿海龟 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |
 | Sea Otter | 南方海獭 | v10 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) |
+| White Sided Dolphin | 太平洋斑纹海豚 | v4 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/white-sided-dolphin-v4.zip) |
 <!--CATALOG_END-->
 
 ## Quality and provenance / 品质与来源
