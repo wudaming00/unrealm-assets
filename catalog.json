@@ -1000,15 +1000,15 @@
       "id": "rosy-rockfish",
       "name_zh": "玫红平鲉",
       "group": "鱼",
-      "version": 2,
-      "archive": "rosy-rockfish-v2.zip",
-      "sha256": "5258714aab232b6eb3509e13491ea98ca1cdd3ebcea60b90acd5aa77bf2fffb9",
-      "bytes": 42722492,
+      "version": 5,
+      "archive": "rosy-rockfish-v5.zip",
+      "sha256": "20f78cd4ffbbc1f4f07ae2f60294236f09461fdbd7d5217b8efa6bf68cf1d180",
+      "bytes": 33710487,
       "models": 3,
       "animations": 9,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-08",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip"
+      "tag": "2026.12.25-batch-65",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-65/rosy-rockfish-v5.zip"
     },
     {
       "id": "sablefish",
