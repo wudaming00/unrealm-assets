@@ -140,7 +140,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Pelagic Stingray | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/pelagic-stingray-v3.zip) |
 | Ribbontail Ray | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/ribbontail-ray-v6.zip) |
 | Sevengill Shark | v9 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-32/sevengill-shark-v9.zip) |
-| Shovelnose Guitarfish | v6 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/shovelnose-guitarfish-v6.zip) |
+| Shovelnose Guitarfish | v12 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-70/shovelnose-guitarfish-v12.zip) |
 | Southern Stingray | v4 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/southern-stingray-v4.zip) |
 | Spiny Dogfish | v3 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-dogfish-v3.zip) |
 | Swell Shark | v5 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5.zip) |

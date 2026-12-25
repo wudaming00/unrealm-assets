@@ -1294,15 +1294,15 @@
       "id": "shovelnose-guitarfish",
       "name_zh": "铲鼻犁头鳐",
       "group": "鲨和鳐",
-      "version": 6,
-      "archive": "shovelnose-guitarfish-v6.zip",
-      "sha256": "011f14f8950cfd3274cb345198969ddf3da98ddd61f199eea274f2e0b4831325",
-      "bytes": 52306537,
+      "version": 12,
+      "archive": "shovelnose-guitarfish-v12.zip",
+      "sha256": "238a61b68abfb1607e41ff8b931b50c22b5aca010b44f85175f4142b97ae69c2",
+      "bytes": 41684962,
       "models": 3,
       "animations": 8,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-10",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/shovelnose-guitarfish-v6.zip"
+      "tag": "2026.12.25-batch-70",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-70/shovelnose-guitarfish-v12.zip"
     },
     {
       "id": "southern-stingray",
