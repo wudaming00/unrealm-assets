@@ -101,6 +101,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip"
     },
     {
+      "id": "green-anemone",
+      "name_zh": "绿海葵",
+      "group": "无脊椎",
+      "version": 9,
+      "archive": "green-anemone-v9.zip",
+      "sha256": "a6cc979d3aae013e53eeeeb7e558a7229c98f55fb0950341c1aa6e8417a21431",
+      "bytes": 110673194,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-anemone-v9.zip"
+    },
+    {
+      "id": "gumboot-chiton",
+      "name_zh": "巨石鳖",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "gumboot-chiton-v1.zip",
+      "sha256": "8ffaf62b290a654b03cde3996605677a03aa3e21dff9df5a51fed1613553576f",
+      "bytes": 146986354,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -199,6 +227,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-kelpfish-v4.zip"
     },
     {
+      "id": "giant-sea-bass",
+      "name_zh": "巨型海鲈",
+      "group": "鱼",
+      "version": 4,
+      "archive": "giant-sea-bass-v4.zip",
+      "sha256": "7cc0c1710daf0a6949d8c49a13f48118faa8ac58b992d1dd28ab8be2e88dcf47",
+      "bytes": 42730805,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -241,6 +283,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip"
     },
     {
+      "id": "hammerhead-shark",
+      "name_zh": "路氏双髻鲨",
+      "group": "鲨和鳐",
+      "version": 12,
+      "archive": "hammerhead-shark-v12.zip",
+      "sha256": "88a34e8a7ec3bbca431139ea2158a2b045c71d0d5bd31365682e543a68a26a56",
+      "bytes": 33380455,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/hammerhead-shark-v12.zip"
+    },
+    {
+      "id": "horn-shark",
+      "name_zh": "加州虎鲨",
+      "group": "鲨和鳐",
+      "version": 4,
+      "archive": "horn-shark-v4.zip",
+      "sha256": "6f1767815b71cab6a9b7603891337f44002d433f7fd1bf87c2804de2e801643f",
+      "bytes": 59671452,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip"
+    },
+    {
       "id": "african-penguin",
       "name_zh": "非洲企鹅",
       "group": "鸟",
@@ -267,6 +337,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-03",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip"
+    },
+    {
+      "id": "green-turtle",
+      "name_zh": "绿海龟",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "green-turtle-v1.zip",
+      "sha256": "24253a8c71e6b49a397e3b11e77eff75ce931797109d67732589b744298fd9f6",
+      "bytes": 88993168,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-04",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip"
     }
   ]
 }
