@@ -185,6 +185,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/flamboyant-cuttlefish-v4.zip"
     },
     {
+      "id": "giant-clam",
+      "name_zh": "大砗磲",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "giant-clam-v1.zip",
+      "sha256": "1414f4c14777d9c6ff18b105749866056e525110b9364fea92b772723a064b37",
+      "bytes": 154295090,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-57",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-57/giant-clam-v1.zip"
+    },
+    {
       "id": "giant-isopod",
       "name_zh": "大王具足虫",
       "group": "无脊椎",
