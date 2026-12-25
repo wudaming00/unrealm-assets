@@ -92,6 +92,7 @@ The catalogue lists only published and verified packages. Each model package con
 | Tufted Puffin | 簇绒海鹦 | v10 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10.zip) |
 | Bottlenose Dolphin | 宽吻海豚 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
 | Green Turtle | 绿海龟 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |
+| Sea Lion | 加州海狮 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip) |
 | Sea Otter | 南方海獭 | v10 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) |
 | White Sided Dolphin | 太平洋斑纹海豚 | v4 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/white-sided-dolphin-v4.zip) |
 <!--CATALOG_END-->

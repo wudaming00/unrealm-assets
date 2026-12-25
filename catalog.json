@@ -927,6 +927,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip"
     },
     {
+      "id": "sea-lion",
+      "name_zh": "加州海狮",
+      "group": "龟和海兽",
+      "version": 6,
+      "archive": "sea-lion-v6.zip",
+      "sha256": "57089041472bfd933d7176ed23558c26cbb57991fb9b39bf501656951cb702d0",
+      "bytes": 62334983,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-13",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip"
+    },
+    {
       "id": "sea-otter",
       "name_zh": "南方海獭",
       "group": "龟和海兽",
