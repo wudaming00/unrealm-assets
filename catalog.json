@@ -535,6 +535,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-34/tube-anemone-v1.zip"
     },
     {
+      "id": "warty-sea-cucumber",
+      "name_zh": "疣海参",
+      "group": "无脊椎",
+      "version": 24,
+      "archive": "warty-sea-cucumber-v24.zip",
+      "sha256": "40942856b8d298fa27b53ec422e1eb877fd0a0924ea5ddba4621b50957c0708c",
+      "bytes": 118933035,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-50",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
