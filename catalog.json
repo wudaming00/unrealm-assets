@@ -591,6 +591,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip"
     },
     {
+      "id": "salmon-snailfish",
+      "name_zh": "鲑色狮子鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "salmon-snailfish-v1.zip",
+      "sha256": "120585303f356acfc6545822f47dc2c5f6714cf5ea405ee6b847922992504175",
+      "bytes": 27939028,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-20",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1.zip"
+    },
+    {
       "id": "seahorse",
       "name_zh": "大腹海马",
       "group": "鱼",
