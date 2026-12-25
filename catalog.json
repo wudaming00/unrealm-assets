@@ -479,6 +479,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip"
     },
     {
+      "id": "japanese-armorhead",
+      "name_zh": "日本五棘鲷",
+      "group": "鱼",
+      "version": 1,
+      "archive": "japanese-armorhead-v1.zip",
+      "sha256": "01872acd05cf928a57d48aeed0efdbc325e7d65b7071a3c200d8034fb14713df",
+      "bytes": 36223588,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-22",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-22/japanese-armorhead-v1.zip"
+    },
+    {
       "id": "kelp-bass",
       "name_zh": "海带鲈",
       "group": "鱼",
