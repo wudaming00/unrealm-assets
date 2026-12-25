@@ -171,6 +171,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip"
     },
     {
+      "id": "glowing-sea-cucumber",
+      "name_zh": "发光海参",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "glowing-sea-cucumber-v1.zip",
+      "sha256": "7feea3ae3d1354ef57a1debb83b3e5155a6c93bb2013ed61de2dd6783f2d8d7b",
+      "bytes": 110487996,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-47",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-47/glowing-sea-cucumber-v1.zip"
+    },
+    {
       "id": "green-anemone",
       "name_zh": "绿海葵",
       "group": "无脊椎",

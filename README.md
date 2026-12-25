@@ -60,6 +60,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Flamboyant Cuttlefish | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/flamboyant-cuttlefish-v4.zip) |
 | Giant Isopod | v5 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-36/giant-isopod-v5.zip) |
 | Giant Pacific Octopus | v4 | 3 | 14 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip) |
+| Glowing Sea Cucumber | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-47/glowing-sea-cucumber-v1.zip) |
 | Green Anemone | v9 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-anemone-v9.zip) |
 | Gumboot Chiton | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip) |
 | Hermit Crab | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-33/hermit-crab-v1.zip) |
