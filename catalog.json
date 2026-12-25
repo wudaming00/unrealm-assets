@@ -227,6 +227,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip"
     },
     {
+      "id": "purple-striped-jelly",
+      "name_zh": "紫纹水母",
+      "group": "无脊椎",
+      "version": 7,
+      "archive": "purple-striped-jelly-v7.zip",
+      "sha256": "ee8daede5aef5568b3634262acca6d2d9a7ec1186e8d5299325af7a618a42d81",
+      "bytes": 107312376,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip"
+    },
+    {
+      "id": "sea-hare",
+      "name_zh": "海兔",
+      "group": "无脊椎",
+      "version": 7,
+      "archive": "sea-hare-v7.zip",
+      "sha256": "cc54ed90b63552b8aa9c33c1572a4a5e026053593a45c56d3e9ee8b3cabe3b80",
+      "bytes": 80909195,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/sea-hare-v7.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -465,6 +493,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip"
     },
     {
+      "id": "rosy-rockfish",
+      "name_zh": "玫红平鲉",
+      "group": "鱼",
+      "version": 2,
+      "archive": "rosy-rockfish-v2.zip",
+      "sha256": "5258714aab232b6eb3509e13491ea98ca1cdd3ebcea60b90acd5aa77bf2fffb9",
+      "bytes": 42722492,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -563,6 +605,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-angel-shark-v5.zip"
     },
     {
+      "id": "pelagic-stingray",
+      "name_zh": "紫色远洋魟",
+      "group": "鲨和鳐",
+      "version": 3,
+      "archive": "pelagic-stingray-v3.zip",
+      "sha256": "5a673ada47525ec54788217f675f0fb60bf58eb19eba32310873043e23050f2c",
+      "bytes": 44057095,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/pelagic-stingray-v3.zip"
+    },
+    {
+      "id": "ribbontail-ray",
+      "name_zh": "蓝点魟",
+      "group": "鲨和鳐",
+      "version": 6,
+      "archive": "ribbontail-ray-v6.zip",
+      "sha256": "49c37bed013ff2f09f3eebea9a10f7ca985800b16a5dbd5c13da95192050d1b4",
+      "bytes": 41847513,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/ribbontail-ray-v6.zip"
+    },
+    {
       "id": "african-penguin",
       "name_zh": "非洲企鹅",
       "group": "鸟",
@@ -575,6 +645,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-03",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip"
+    },
+    {
+      "id": "red-phalarope",
+      "name_zh": "红瓣蹼鹬",
+      "group": "鸟",
+      "version": 4,
+      "archive": "red-phalarope-v4.zip",
+      "sha256": "102ad3b3c518aae838c70399f358a99699287c09d6c152e4387a467193ae90e8",
+      "bytes": 97046826,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-08",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip"
     },
     {
       "id": "bottlenose-dolphin",
