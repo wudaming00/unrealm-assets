@@ -31,6 +31,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip"
     },
     {
+      "id": "apple-anemone",
+      "name_zh": "苹果海葵",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "apple-anemone-v1.zip",
+      "sha256": "9c7c61fdc689e6479ad52bfa7f8e555e40026a7fcc941f6eaf25c919c77ec4b8",
+      "bytes": 101100447,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-44",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1.zip"
+    },
+    {
       "id": "basket-star",
       "name_zh": "篮海星",
       "group": "无脊椎",
