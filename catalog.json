@@ -17,6 +17,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip"
     },
     {
+      "id": "basket-star",
+      "name_zh": "篮海星",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "basket-star-v1.zip",
+      "sha256": "0574c9d94ad5ff8fb6ad20d2e1189daeab916eb2af5b4982ce074b0a01b817c2",
+      "bytes": 74836320,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip"
+    },
+    {
       "id": "crystal-jelly",
       "name_zh": "水晶水母",
       "group": "无脊椎",
@@ -29,6 +43,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-02",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip"
+    },
+    {
+      "id": "decorator-crab",
+      "name_zh": "装饰蟹",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "decorator-crab-v2.zip",
+      "sha256": "ed912319a83973d9948b26baea3e19fcb6de26a3bf6c9e7bbe79400e75f7145a",
+      "bytes": 122022502,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip"
     },
     {
       "id": "egg-yolk-jelly",
@@ -143,6 +171,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/dolphinfish-v3.zip"
     },
     {
+      "id": "garden-eel",
+      "name_zh": "花园鳗",
+      "group": "鱼",
+      "version": 3,
+      "archive": "garden-eel-v3.zip",
+      "sha256": "a5fcade3d7f1fe7e18a750823e2d2d72cb705de2e7dd569b7ca5d6915c82f5df",
+      "bytes": 45021018,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/garden-eel-v3.zip"
+    },
+    {
       "id": "giant-kelpfish",
       "name_zh": "巨型海带鱼",
       "group": "鱼",
@@ -183,6 +225,48 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-02",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip"
+    },
+    {
+      "id": "elephant-fish",
+      "name_zh": "象鼻银鲛",
+      "group": "鲨和鳐",
+      "version": 4,
+      "archive": "elephant-fish-v4.zip",
+      "sha256": "b2a960356e868285670b6be0d4c6281172dcc749f178a46320f94b3b16241251",
+      "bytes": 30546609,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip"
+    },
+    {
+      "id": "african-penguin",
+      "name_zh": "非洲企鹅",
+      "group": "鸟",
+      "version": 1,
+      "archive": "african-penguin-v1.zip",
+      "sha256": "64001a5d73a078202c56e85dcd1a7d2bb5a715857aae05e448956e4182fa4ea6",
+      "bytes": 61084383,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip"
+    },
+    {
+      "id": "bottlenose-dolphin",
+      "name_zh": "宽吻海豚",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "bottlenose-dolphin-v1.zip",
+      "sha256": "ce28fddddf121001dbc650636975edf6601506f2a32c240731630b8b517dd24f",
+      "bytes": 20455901,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-03",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip"
     }
   ]
 }
