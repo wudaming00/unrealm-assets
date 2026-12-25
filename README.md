@@ -49,6 +49,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Species | Version | Models / variants | Animation clips (max) | Download |
 | --- | --- | ---: | ---: | --- |
 | Blue Tang | v8 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip) |
+| Aggregating Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip) |
 | Basket Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip) |
 | Crystal Jelly | v3 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip) |
 | Decorator Crab | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip) |

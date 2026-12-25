@@ -17,6 +17,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip"
     },
     {
+      "id": "aggregating-anemone",
+      "name_zh": "聚生海葵",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "aggregating-anemone-v1.zip",
+      "sha256": "220741479278203c5d8faf57c1ba11e1e961fe49b095c14dd18800b3d825c3bb",
+      "bytes": 94137235,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-43",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip"
+    },
+    {
       "id": "basket-star",
       "name_zh": "篮海星",
       "group": "无脊椎",
