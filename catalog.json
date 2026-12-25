@@ -17,6 +17,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip"
     },
     {
+      "id": "acorn-barnacle",
+      "name_zh": "巨藤壶",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "acorn-barnacle-v1.zip",
+      "sha256": "2231e51e329801cf7d6ad7d136a0ab8dd2b8f1ad3ec7859e56337aaac9dbbfca",
+      "bytes": 151370954,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-56",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-56/acorn-barnacle-v1.zip"
+    },
+    {
       "id": "aggregating-anemone",
       "name_zh": "聚生海葵",
       "group": "无脊椎",
