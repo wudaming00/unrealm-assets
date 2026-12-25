@@ -104,7 +104,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | California Halibut | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/california-halibut-v7.zip) |
 | Clownfish | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip) |
 | Coralline Sculpin | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-28/coralline-sculpin-v1.zip) |
-| Dolphinfish | v3 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/dolphinfish-v3.zip) |
+| Dolphinfish | v4 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-69/dolphinfish-v4.zip) |
 | Garden Eel | v3 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/garden-eel-v3.zip) |
 | Garibaldi | v10 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-67/garibaldi-v10.zip) |
 | Giant Kelpfish | v6 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6.zip) |

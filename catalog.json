@@ -790,15 +790,15 @@
       "id": "dolphinfish",
       "name_zh": "鲯鳅",
       "group": "鱼",
-      "version": 3,
-      "archive": "dolphinfish-v3.zip",
-      "sha256": "5e9e95e3a9eb74ad396bfb8407b82cf065a2832bd65c2cbf55fccf6790869b32",
-      "bytes": 46974326,
+      "version": 4,
+      "archive": "dolphinfish-v4.zip",
+      "sha256": "faea6ce377d62e7b081bdbb9bfffd4027ae9026979583fae1750f3c8518dc038",
+      "bytes": 36760133,
       "models": 3,
       "animations": 8,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-01",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/dolphinfish-v3.zip"
+      "tag": "2026.12.25-batch-69",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-69/dolphinfish-v4.zip"
     },
     {
       "id": "garden-eel",
