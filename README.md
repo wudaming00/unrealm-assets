@@ -26,7 +26,13 @@ The catalogue lists only published and verified packages. Each model package con
 | Species | 中文 | Version | LODs | Animation clips (max) | Download |
 | --- | --- | --- | ---: | ---: | --- |
 <!--CATALOG_START-->
-| Blue tang | 蓝倒吊 | v8 | 3 | 6 | [Release package](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip) |
+| Blue Tang | 蓝倒吊 | v8 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip) |
+| Flamboyant Cuttlefish | 火焰乌贼 | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/flamboyant-cuttlefish-v4.zip) |
+| Giant Pacific Octopus | 太平洋巨型章鱼 | v4 | 3 | 14 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip) |
+| Bluefin Tuna | 太平洋蓝鳍金枪鱼 | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) |
+| Dolphinfish | 鲯鳅 | v3 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/dolphinfish-v3.zip) |
+| Giant Kelpfish | 巨型海带鱼 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-kelpfish-v4.zip) |
+| Bat Ray | 蝠鲼（加州鲼） | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 <!--CATALOG_END-->
 
 ## Quality and provenance / 品质与来源
