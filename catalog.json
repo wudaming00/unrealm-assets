@@ -59,6 +59,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip"
     },
     {
+      "id": "brain-coral",
+      "name_zh": "脑珊瑚",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "brain-coral-v1.zip",
+      "sha256": "0c0fe43e9874e414f382e75aee6150a69da9faea1c02f4ebd899404840a53fa4",
+      "bytes": 121476491,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-51",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.zip"
+    },
+    {
       "id": "crystal-jelly",
       "name_zh": "水晶水母",
       "group": "无脊椎",
