@@ -157,6 +157,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip"
     },
     {
+      "id": "lobed-comb-jelly",
+      "name_zh": "兜水母（栉水母）",
+      "group": "无脊椎",
+      "version": 5,
+      "archive": "lobed-comb-jelly-v5.zip",
+      "sha256": "ec890086ecc7baea191120ba46547961eb1a9a6e0b70e007332f22756a265899",
+      "bytes": 11733562,
+      "models": 3,
+      "animations": 3,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lobed-comb-jelly-v5.zip"
+    },
+    {
+      "id": "mauve-stinger",
+      "name_zh": "夜光游水母",
+      "group": "无脊椎",
+      "version": 5,
+      "archive": "mauve-stinger-v5.zip",
+      "sha256": "d146d6c010bfd907088216c78e2b726779494e703ada686865fb92d53a1c3eb4",
+      "bytes": 132831690,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip"
+    },
+    {
+      "id": "melibe",
+      "name_zh": "狮鬃海蛞蝓",
+      "group": "无脊椎",
+      "version": 3,
+      "archive": "melibe-v3.zip",
+      "sha256": "91da08e263fe00230898dc1ec8c0fb1374c7cc6d242351d8d294d01e7377dc53",
+      "bytes": 82343568,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -183,6 +225,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-05",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip"
+    },
+    {
+      "id": "long-mouth-jelly",
+      "name_zh": "长嘴萨氏水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "long-mouth-jelly-v1.zip",
+      "sha256": "c29fe354ee20b05daaa032261daeaa7502446d952006fa692f911418b0e7d2da",
+      "bytes": 83468943,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip"
     },
     {
       "id": "bluefin-tuna",
@@ -325,6 +381,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip"
     },
     {
+      "id": "lumpfish",
+      "name_zh": "圆鳍鱼",
+      "group": "鱼",
+      "version": 2,
+      "archive": "lumpfish-v2.zip",
+      "sha256": "df176e7839bc91cb6bbfe47bdb4f0a41500213c24ec753878a909b672d9f7f99",
+      "bytes": 48567030,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -393,6 +463,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-04",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip"
+    },
+    {
+      "id": "leopard-shark",
+      "name_zh": "豹纹鲨",
+      "group": "鲨和鳐",
+      "version": 3,
+      "archive": "leopard-shark-v3.zip",
+      "sha256": "7d40e114dfa6759329f5e3fde73523c403b15f7b96f2d5fdc49b89fe683e8460",
+      "bytes": 50238651,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-06",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip"
     },
     {
       "id": "african-penguin",

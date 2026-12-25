@@ -37,8 +37,12 @@ The catalogue lists only published and verified packages. Each model package con
 | Gumboot Chiton | 巨石鳖 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip) |
 | Japanese Spider Crab | 日本蜘蛛蟹 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/japanese-spider-crab-v3.zip) |
 | Jeweled Top Snail | 宝石陀螺螺 | v7 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip) |
+| Lobed Comb Jelly | 兜水母（栉水母） | v5 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lobed-comb-jelly-v5.zip) |
+| Mauve Stinger | 夜光游水母 | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
+| Melibe | 狮鬃海蛞蝓 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip) |
 | Giant Kelp | 巨藻（新海带） | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
 | Hourglass Jelly | 沙漏水母 | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip) |
+| Long Mouth Jelly | 长嘴萨氏水母 | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip) |
 | Bluefin Tuna | 太平洋蓝鳍金枪鱼 | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) |
 | California Halibut | 加州比目鱼 | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/california-halibut-v7.zip) |
 | Clownfish | 小丑鱼 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip) |
@@ -49,11 +53,13 @@ The catalogue lists only published and verified packages. Each model package con
 | Kelp Bass | 海带鲈 | v4 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip) |
 | Kelp Pipefish | 海湾海龙 | v3 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip) |
 | Leaping Blenny | 跳岩鳚 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip) |
+| Lumpfish | 圆鳍鱼 | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip) |
 | Bat Ray | 蝠鲼（加州鲼） | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 | Big Skate | 大鳐 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip) |
 | Elephant Fish | 象鼻银鲛 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip) |
 | Hammerhead Shark | 路氏双髻鲨 | v12 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/hammerhead-shark-v12.zip) |
 | Horn Shark | 加州虎鲨 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip) |
+| Leopard Shark | 豹纹鲨 | v3 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip) |
 | African Penguin | 非洲企鹅 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip) |
 | Bottlenose Dolphin | 宽吻海豚 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
 | Green Turtle | 绿海龟 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |
