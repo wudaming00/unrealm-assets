@@ -1263,6 +1263,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-15/black-oystercatcher-v17.zip"
     },
     {
+      "id": "common-murre",
+      "name_zh": "崖海鸦",
+      "group": "鸟",
+      "version": 13,
+      "archive": "common-murre-v13.zip",
+      "sha256": "cced4ca52394b8b4bbed29a04cb8be194fe99ca2158b6c5fe8bea701463f81bf",
+      "bytes": 114436988,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-49",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.zip"
+    },
+    {
       "id": "red-phalarope",
       "name_zh": "红瓣蹼鹬",
       "group": "鸟",
