@@ -185,6 +185,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-33/hermit-crab-v1.zip"
     },
     {
+      "id": "japanese-porcupine-crab",
+      "name_zh": "日本豪猪蟹",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "japanese-porcupine-crab-v1.zip",
+      "sha256": "87c55f872e6a7f40e3a872a2247d35712b233e02415e38d1b82b7ceda575ca6f",
+      "bytes": 90321761,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-42",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-42/japanese-porcupine-crab-v1.zip"
+    },
+    {
       "id": "japanese-spider-crab",
       "name_zh": "日本蜘蛛蟹",
       "group": "无脊椎",
