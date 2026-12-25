@@ -76,6 +76,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Sunflower Star | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/sunflower-star-v7.zip) |
 | Giant Kelp | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
 | Comb Jelly | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1.zip) |
+| Common Siphonophore | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-30/common-siphonophore-v1.zip) |
 | Hourglass Jelly | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip) |
 | Long Mouth Jelly | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip) |
 | Bluefin Tuna | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) |
