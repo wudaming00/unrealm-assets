@@ -353,6 +353,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1.zip"
     },
     {
+      "id": "sea-spider",
+      "name_zh": "巨型海蜘蛛",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "sea-spider-v1.zip",
+      "sha256": "e7998704c03bba2e791f08d018d79b604b95ad77f74efaed9217a9b94c191bcb",
+      "bytes": 68890392,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-37",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-37/sea-spider-v1.zip"
+    },
+    {
       "id": "snow-globe-jelly",
       "name_zh": "雪球水母",
       "group": "无脊椎",
