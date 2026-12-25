@@ -94,7 +94,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Tidepool Snails | v21 | 9 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-52/tidepool-snails-v21.zip) |
 | Tube Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-34/tube-anemone-v1.zip) |
 | Warty Sea Cucumber | v24 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip) |
-| Giant Kelp | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
+| Giant Kelp | v11 | 9 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-75/giant-kelp-v11.zip) |
 | Chandelier Jelly | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-53/chandelier-jelly-v1.zip) |
 | Comb Jelly | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1.zip) |
 | Common Siphonophore | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-30/common-siphonophore-v1.zip) |

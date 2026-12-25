@@ -650,15 +650,15 @@
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
-      "version": 5,
-      "archive": "giant-kelp-v5.zip",
-      "sha256": "51566166870ecff5be94c1a7497ddfb0df3a623a15f6365f59157776734951d3",
-      "bytes": 52882187,
-      "models": 6,
+      "version": 11,
+      "archive": "giant-kelp-v11.zip",
+      "sha256": "696b9f950f6e65a00f16b058f0422557261efaa74a59892b8e920da14f64f977",
+      "bytes": 83004032,
+      "models": 9,
       "animations": 1,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-02",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip"
+      "tag": "2026.12.25-batch-75",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-75/giant-kelp-v11.zip"
     },
     {
       "id": "chandelier-jelly",
