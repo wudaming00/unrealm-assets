@@ -1182,15 +1182,15 @@
       "id": "elephant-fish",
       "name_zh": "象鼻银鲛",
       "group": "鲨和鳐",
-      "version": 4,
-      "archive": "elephant-fish-v4.zip",
-      "sha256": "b2a960356e868285670b6be0d4c6281172dcc749f178a46320f94b3b16241251",
-      "bytes": 30546609,
+      "version": 6,
+      "archive": "elephant-fish-v6.zip",
+      "sha256": "4b85cbe9b9577c1767d64a538d47c592265f8c6cedab66869e9cca7b04359fa8",
+      "bytes": 30059089,
       "models": 3,
       "animations": 9,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-03",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip"
+      "tag": "2026.12.25-batch-61",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-61/elephant-fish-v6.zip"
     },
     {
       "id": "hammerhead-shark",

@@ -132,7 +132,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Yellowtail Rockfish | v6 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowtail-rockfish-v6.zip) |
 | Bat Ray | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 | Big Skate | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip) |
-| Elephant Fish | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip) |
+| Elephant Fish | v6 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-61/elephant-fish-v6.zip) |
 | Hammerhead Shark | v12 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/hammerhead-shark-v12.zip) |
 | Horn Shark | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip) |
 | Leopard Shark | v3 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip) |
