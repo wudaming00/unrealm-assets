@@ -1291,6 +1291,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip"
     },
     {
+      "id": "elephant-seal",
+      "name_zh": "北象海豹",
+      "group": "龟和海兽",
+      "version": 7,
+      "archive": "elephant-seal-v7.zip",
+      "sha256": "4f32e2e68bd9b7b879c69255f448184653faf442b9d10ff186e0a18008e9c8ab",
+      "bytes": 101541205,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-45",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-45/elephant-seal-v7.zip"
+    },
+    {
       "id": "green-turtle",
       "name_zh": "绿海龟",
       "group": "龟和海兽",
