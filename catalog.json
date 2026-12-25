@@ -104,15 +104,15 @@
       "id": "crystal-jelly",
       "name_zh": "水晶水母",
       "group": "无脊椎",
-      "version": 3,
-      "archive": "crystal-jelly-v3.zip",
-      "sha256": "5a6cf4544941a0d5956a7f96c45a9d57a558bc6a35377f4bc3329a61efc5b2ef",
-      "bytes": 98205106,
+      "version": 4,
+      "archive": "crystal-jelly-v4.zip",
+      "sha256": "8a0a93912833d66d2954c6d798ae289470515fbd4253289a2772fcf4b0902737",
+      "bytes": 103053139,
       "models": 3,
       "animations": 4,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-02",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip"
+      "tag": "2026.12.25-batch-77",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-77/crystal-jelly-v4.zip"
     },
     {
       "id": "decorator-crab",

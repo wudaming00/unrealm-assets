@@ -55,7 +55,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Basket Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip) |
 | Brain Coral | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.zip) |
 | California Mussel | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-54/california-mussel-v1.zip) |
-| Crystal Jelly | v3 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip) |
+| Crystal Jelly | v4 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-77/crystal-jelly-v4.zip) |
 | Decorator Crab | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip) |
 | Deep Sea Cauliflower Coral | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1.zip) |
 | Egg Yolk Jelly | v12 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12.zip) |
