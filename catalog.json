@@ -888,15 +888,15 @@
       "id": "kelp-pipefish",
       "name_zh": "海湾海龙",
       "group": "鱼",
-      "version": 3,
-      "archive": "kelp-pipefish-v3.zip",
-      "sha256": "4a60f64f1375fd8b23a547b33d6edf356a43218a03eda4478a6a8e703026e7eb",
-      "bytes": 24094341,
+      "version": 5,
+      "archive": "kelp-pipefish-v5.zip",
+      "sha256": "bba8af12b5ce50efe2657c196ab404bf7d5ae232a2356b6e253feb76dc2653ea",
+      "bytes": 23883506,
       "models": 4,
       "animations": 5,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-05",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip"
+      "tag": "2026.12.25-batch-60",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5.zip"
     },
     {
       "id": "leaping-blenny",
