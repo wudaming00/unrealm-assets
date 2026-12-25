@@ -591,6 +591,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip"
     },
     {
+      "id": "chandelier-jelly",
+      "name_zh": "吊灯水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "chandelier-jelly-v1.zip",
+      "sha256": "803e7049208ee6a928ef5b4f81a010bae0b1b28032eda7d52beffff49ca7f035",
+      "bytes": 127275626,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-53",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-53/chandelier-jelly-v1.zip"
+    },
+    {
       "id": "comb-jelly",
       "name_zh": "海醋栗",
       "group": "水母",
