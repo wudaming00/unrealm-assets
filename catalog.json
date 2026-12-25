@@ -535,6 +535,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/sunflower-star-v7.zip"
     },
     {
+      "id": "tidepool-snails",
+      "name_zh": "潮池螺类（两种螺和一种帽贝）",
+      "group": "无脊椎",
+      "version": 21,
+      "archive": "tidepool-snails-v21.zip",
+      "sha256": "d588966a44afe1a9bae393bb2fcffbd3809125ed43a1c4dc7156f595b7930679",
+      "bytes": 125176783,
+      "models": 9,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-52",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-52/tidepool-snails-v21.zip"
+    },
+    {
       "id": "tube-anemone",
       "name_zh": "管海葵",
       "group": "无脊椎",
