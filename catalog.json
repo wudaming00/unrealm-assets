@@ -297,6 +297,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip"
     },
     {
+      "id": "staghorn-coral",
+      "name_zh": "鹿角珊瑚",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "staghorn-coral-v1.zip",
+      "sha256": "0de1e37bab9b45dc38b48e49ff92620a33472e3c9638d5507a4fe60125bb49d1",
+      "bytes": 39892448,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-23",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-23/staghorn-coral-v1.zip"
+    },
+    {
       "id": "sunflower-star",
       "name_zh": "向日葵海星",
       "group": "无脊椎",
