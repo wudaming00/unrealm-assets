@@ -1,0 +1,19 @@
+{
+  "schema": "unrealm-public-assets/1",
+  "license": "CC-BY-NC-4.0",
+  "release": "2026.12.24",
+  "assets": [
+    {
+      "id": "blue-tang",
+      "name_zh": "蓝倒吊",
+      "group": "鱼",
+      "version": 8,
+      "archive": "blue-tang-v8.zip",
+      "sha256": "c4161c7ab6d90279b218f0e92910df3aa0c78ac8640574603e35dd7400553339",
+      "bytes": 34090556,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified"
+    }
+  ]
+}
