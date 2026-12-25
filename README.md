@@ -116,6 +116,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Tufted Puffin | v10 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10.zip) |
 | Bottlenose Dolphin | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
 | Green Turtle | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |
+| Long Beaked Common Dolphin | v1 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1.zip) |
 | Sea Lion | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip) |
 | Sea Otter | v10 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) |
 | White Sided Dolphin | v4 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/white-sided-dolphin-v4.zip) |

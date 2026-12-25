@@ -955,6 +955,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip"
     },
     {
+      "id": "long-beaked-common-dolphin",
+      "name_zh": "长吻真海豚",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "long-beaked-common-dolphin-v1.zip",
+      "sha256": "b08e7a878c2a52ca0368c7d96395ed32b4f587cbbba17e1e1d0ac360ba967d3d",
+      "bytes": 18852628,
+      "models": 3,
+      "animations": 13,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-16",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1.zip"
+    },
+    {
       "id": "sea-lion",
       "name_zh": "加州海狮",
       "group": "龟和海兽",
