@@ -69,6 +69,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Sea Nettle | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip) |
 | Snow Globe Jelly | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2.zip) |
 | Spiny King Crab | v11 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip) |
+| Spot Prawn | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1.zip) |
 | Staghorn Coral | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-23/staghorn-coral-v1.zip) |
 | Sunflower Star | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/sunflower-star-v7.zip) |
 | Giant Kelp | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |

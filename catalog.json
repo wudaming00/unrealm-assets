@@ -297,6 +297,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip"
     },
     {
+      "id": "spot-prawn",
+      "name_zh": "斑点虾",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "spot-prawn-v1.zip",
+      "sha256": "ed71886f8a9dcae2a49783a65605756d29368146b5c145316b0bc22fd29d6d74",
+      "bytes": 43646581,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-25",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1.zip"
+    },
+    {
       "id": "staghorn-coral",
       "name_zh": "鹿角珊瑚",
       "group": "无脊椎",
