@@ -328,15 +328,15 @@
       "id": "lobed-comb-jelly",
       "name_zh": "兜水母（栉水母）",
       "group": "无脊椎",
-      "version": 5,
-      "archive": "lobed-comb-jelly-v5.zip",
-      "sha256": "ec890086ecc7baea191120ba46547961eb1a9a6e0b70e007332f22756a265899",
-      "bytes": 11733562,
+      "version": 8,
+      "archive": "lobed-comb-jelly-v8.zip",
+      "sha256": "73cdad945dba022b61c9a96da287d75c396d3b74e9e13968312e289defe290f8",
+      "bytes": 31220739,
       "models": 3,
       "animations": 3,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-06",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lobed-comb-jelly-v5.zip"
+      "tag": "2026.12.25-batch-62",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8.zip"
     },
     {
       "id": "mauve-stinger",

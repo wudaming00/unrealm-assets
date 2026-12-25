@@ -71,7 +71,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Japanese Porcupine Crab | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-42/japanese-porcupine-crab-v1.zip) |
 | Japanese Spider Crab | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/japanese-spider-crab-v3.zip) |
 | Jeweled Top Snail | v7 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip) |
-| Lobed Comb Jelly | v5 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lobed-comb-jelly-v5.zip) |
+| Lobed Comb Jelly | v8 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8.zip) |
 | Mauve Stinger | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
 | Melibe | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip) |
 | Moon Jelly | v7 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/moon-jelly-v7.zip) |
