@@ -17,14 +17,14 @@
 
 <p align="center">
   <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip"><img src="showcase/pacific-bluefin-tuna.gif" width="48%" alt="Original Pacific bluefin tuna model swimming underwater"></a>
-  <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip"><img src="showcase/sea-otter-behaviors.gif" width="48%" alt="Original southern sea otters holding paws, handling a shell and feeding"></a>
+  <img src="showcase/sea-otter-behaviors.gif" width="48%" alt="Original southern sea otters holding paws, handling a shell and feeding">
 </p>
 
 | Pacific bluefin tuna | Southern sea otter |
 | :--- | :--- |
 | Metallic silver-blue skin, detailed finlets, and swimming cycles | Detailed fur and whiskers; paired interaction, shell handling, feeding and grooming |
 | **3 GLB models · 6 animation clips** | **3 GLB models · 16 animation clips** |
-| [Download v2](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) | [Download v10](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) · [Watch the 23-second behavior reel](showcase/sea-otter-behavior-reel.mp4?raw=true) |
+| [Download v2](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) | [Download v10](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) · [Watch / download the 23-second behavior reel](showcase/sea-otter-behavior-reel.mp4?raw=true) |
 
 <sub>Actual excerpts from our original offline Blender review films, not AI reference imagery or in-game footage. The previews and reel carry a visible Unrealm attribution mark; [signed media receipt](showcase/media-receipt.json). The linked downloads are independently verified release packages.</sub>
 
@@ -44,9 +44,10 @@ Every package is versioned. The website draws from this same catalog and updates
 
 ## Collection
 
+<!--CATALOG_START-->
+
 | Species | Version | Models / variants | Animation clips (max) | Download |
 | --- | --- | ---: | ---: | --- |
-<!--CATALOG_START-->
 | Blue Tang | v8 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip) |
 | Basket Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip) |
 | Crystal Jelly | v3 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip) |
@@ -117,6 +118,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Sea Lion | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip) |
 | Sea Otter | v10 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) |
 | White Sided Dolphin | v4 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/white-sided-dolphin-v4.zip) |
+
 <!--CATALOG_END-->
 
 ## Quality and provenance
