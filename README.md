@@ -112,7 +112,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Japanese Armorhead | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-22/japanese-armorhead-v1.zip) |
 | Kelp Bass | v4 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip) |
 | Kelp Pipefish | v5 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5.zip) |
-| Leaping Blenny | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip) |
+| Leaping Blenny | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4.zip) |
 | Longspine Thornyhead | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1.zip) |
 | Lumpfish | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip) |
 | Monkeyface Prickleback | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip) |

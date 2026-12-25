@@ -902,15 +902,15 @@
       "id": "leaping-blenny",
       "name_zh": "跳岩鳚",
       "group": "鱼",
-      "version": 3,
-      "archive": "leaping-blenny-v3.zip",
-      "sha256": "ab154158b50ec7ccfcd0680cbcd45b1523517ecbef84bf7596a4134b0ef21717",
-      "bytes": 31480474,
+      "version": 4,
+      "archive": "leaping-blenny-v4.zip",
+      "sha256": "b830e15b6e0da349fe27432383782580ae969453aad3f627f24869b4e1496ab7",
+      "bytes": 36192414,
       "models": 3,
       "animations": 7,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-05",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip"
+      "tag": "2026.12.25-batch-68",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4.zip"
     },
     {
       "id": "longspine-thornyhead",
