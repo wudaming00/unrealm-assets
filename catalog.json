@@ -216,15 +216,15 @@
       "id": "giant-pacific-octopus",
       "name_zh": "太平洋巨型章鱼",
       "group": "无脊椎",
-      "version": 4,
-      "archive": "giant-pacific-octopus-v4.zip",
-      "sha256": "7220d785af582a69f284d4d28d408bf5db4274ceb9b08744c336f2fd8d75820f",
-      "bytes": 204367980,
+      "version": 11,
+      "archive": "giant-pacific-octopus-v11.zip",
+      "sha256": "a5530f851dab915275e0d79dfc7d651696842bfa59810023a76e3bec38535d5f",
+      "bytes": 208184273,
       "models": 3,
       "animations": 14,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-01",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip"
+      "tag": "2026.12.25-batch-79",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-79/giant-pacific-octopus-v11.zip"
     },
     {
       "id": "glowing-sea-cucumber",
