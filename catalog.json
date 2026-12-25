@@ -818,15 +818,15 @@
       "id": "garibaldi",
       "name_zh": "加州雀鲷",
       "group": "鱼",
-      "version": 9,
-      "archive": "garibaldi-v9.zip",
-      "sha256": "00e6c8d5013da46dd5e97d0379e2ce40db16956da9329fa630fc04ee5638a73f",
-      "bytes": 35737471,
+      "version": 10,
+      "archive": "garibaldi-v10.zip",
+      "sha256": "503f6fe7effd242f6fd140db341ee65f7ad8251cc2a0c99c44413f3c1cf23f87",
+      "bytes": 35478204,
       "models": 3,
       "animations": 7,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-14",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-14/garibaldi-v9.zip"
+      "tag": "2026.12.25-batch-67",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-67/garibaldi-v10.zip"
     },
     {
       "id": "giant-kelpfish",
