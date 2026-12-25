@@ -5,13 +5,28 @@
 
 **原创三维生物资产库 · Original 3D wildlife studies**
 
-[🌍 Explore Unrealm](https://unrealm.org) · [📦 Download models](https://github.com/wudaming00/unrealm-assets/releases) · [📖 License](LICENSE.md)
+[🌍 Explore Unrealm](https://unrealm.org) · [🔎 Browse the live library](https://unrealm.org/assets-library/) · [📦 Download models](https://github.com/wudaming00/unrealm-assets/releases) · [📖 License](LICENSE.md)
 
 `Watermark verified`  ·  `glTF 2.0 / GLB`  ·  `Animated · Multiple LODs`  ·  `Noncommercial`
 
 </div>
 
 ---
+
+## Life in motion · 生物动态展示
+
+<p align="center">
+  <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip"><img src="showcase/pacific-bluefin-tuna.gif" width="48%" alt="Original animated Pacific bluefin tuna model swimming underwater"></a>
+  <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip"><img src="showcase/california-sea-lion.gif" width="48%" alt="Original animated California sea lion model swimming and turning underwater"></a>
+</p>
+
+| Pacific bluefin tuna · 太平洋蓝鳍金枪鱼 | California sea lion · 加州海狮 |
+| :--- | :--- |
+| Silver-blue skin, finlets and swimming cycles | Articulated flippers, wet-coat material and swimming |
+| **3 GLB models · 6 animation clips** | **3 GLB models · 7 animation clips** |
+| [Download v2](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) | [Download v6](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-13/sea-lion-v6.zip) |
+
+<sub>Actual excerpts from our original offline Blender review films, not AI reference imagery or in-game footage. Both previews carry a visible Unrealm attribution mark; [signed media receipt](showcase/media-receipt.json). The linked downloads are independently verified release packages.</sub>
 
 ## Explore nature, one species at a time
 
