@@ -143,6 +143,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip"
     },
     {
+      "id": "hermit-crab",
+      "name_zh": "蓝带寄居蟹",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "hermit-crab-v1.zip",
+      "sha256": "77f6fbac27526523d391a503083b79ed3f4ed30989cbefd9a017c870a6ad76de",
+      "bytes": 57915669,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-33",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-33/hermit-crab-v1.zip"
+    },
+    {
       "id": "japanese-spider-crab",
       "name_zh": "日本蜘蛛蟹",
       "group": "无脊椎",
