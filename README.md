@@ -68,6 +68,7 @@ The catalogue lists only published and verified packages. Each model package con
 | Rosy Rockfish | 玫红平鲉 | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip) |
 | Seahorse | 大腹海马 | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/seahorse-v2.zip) |
 | Senorita | señorita（加州隆头鱼） | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5.zip) |
+| Sheephead | 羊头鱼 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-12/sheephead-v6.zip) |
 | Shiner Surfperch | 海鲫 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shiner-surfperch-v6.zip) |
 | Shortspine Thornyhead | 短棘叶鳍鲉 | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip) |
 | Topsmelt | 银汉鱼 | v4 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/topsmelt-v4.zip) |

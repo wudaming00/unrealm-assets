@@ -591,6 +591,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5.zip"
     },
     {
+      "id": "sheephead",
+      "name_zh": "羊头鱼",
+      "group": "鱼",
+      "version": 6,
+      "archive": "sheephead-v6.zip",
+      "sha256": "e113680a337ea3ae999d87bdeb638f3251f05b01eb3d65e008072a2d0866fec9",
+      "bytes": 62019280,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-12",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-12/sheephead-v6.zip"
+    },
+    {
       "id": "shiner-surfperch",
       "name_zh": "海鲫",
       "group": "鱼",
