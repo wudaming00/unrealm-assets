@@ -451,6 +451,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip"
     },
     {
+      "id": "coralline-sculpin",
+      "name_zh": "珊瑚藻杜父鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "coralline-sculpin-v1.zip",
+      "sha256": "90b6a234dd46da422d597c8f7c79d0765b23e903b07785dee74a65c1cb7d0424",
+      "bytes": 46264758,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-28",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-28/coralline-sculpin-v1.zip"
+    },
+    {
       "id": "dolphinfish",
       "name_zh": "鲯鳅",
       "group": "鱼",
