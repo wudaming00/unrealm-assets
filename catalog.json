@@ -356,15 +356,15 @@
       "id": "melibe",
       "name_zh": "狮鬃海蛞蝓",
       "group": "无脊椎",
-      "version": 3,
-      "archive": "melibe-v3.zip",
-      "sha256": "91da08e263fe00230898dc1ec8c0fb1374c7cc6d242351d8d294d01e7377dc53",
-      "bytes": 82343568,
+      "version": 4,
+      "archive": "melibe-v4.zip",
+      "sha256": "a203fe596c55e7a8b2ae64a47af68f095dc4cb27d3ff17692594c8971c7c9715",
+      "bytes": 93953556,
       "models": 3,
       "animations": 7,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-06",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip"
+      "tag": "2026.12.25-batch-76",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip"
     },
     {
       "id": "moon-jelly",

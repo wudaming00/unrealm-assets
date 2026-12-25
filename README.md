@@ -73,7 +73,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Jeweled Top Snail | v7 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip) |
 | Lobed Comb Jelly | v8 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8.zip) |
 | Mauve Stinger | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
-| Melibe | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip) |
+| Melibe | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip) |
 | Moon Jelly | v8 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.zip) |
 | Mushroom Soft Coral | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-35/mushroom-soft-coral-v1.zip) |
 | Pacific Sand Crab | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip) |
