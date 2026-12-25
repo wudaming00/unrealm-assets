@@ -283,6 +283,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip"
     },
     {
+      "id": "sea-pen",
+      "name_zh": "橙海笔",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "sea-pen-v1.zip",
+      "sha256": "588249300820ba40c6a6a2de7ab0252e1c62340cd44d39b0e564f02fbbeed949",
+      "bytes": 53010006,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-29",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1.zip"
+    },
+    {
       "id": "snow-globe-jelly",
       "name_zh": "雪球水母",
       "group": "无脊椎",

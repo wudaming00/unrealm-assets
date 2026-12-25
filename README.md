@@ -68,6 +68,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Purple Striped Jelly | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip) |
 | Sea Hare | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/sea-hare-v7.zip) |
 | Sea Nettle | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip) |
+| Sea Pen | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1.zip) |
 | Snow Globe Jelly | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2.zip) |
 | Spiny King Crab | v11 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip) |
 | Spot Prawn | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1.zip) |
