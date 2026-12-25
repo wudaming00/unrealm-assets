@@ -325,6 +325,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip"
     },
     {
+      "id": "comb-jelly",
+      "name_zh": "海醋栗",
+      "group": "水母",
+      "version": 1,
+      "archive": "comb-jelly-v1.zip",
+      "sha256": "71271e091cae47d8bc64a0749a2ea6f0f4fa48f727e1ac75c714926ac514487e",
+      "bytes": 24271304,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-18",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1.zip"
+    },
+    {
       "id": "hourglass-jelly",
       "name_zh": "沙漏水母",
       "group": "水母",
