@@ -17,6 +17,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip"
     },
     {
+      "id": "crystal-jelly",
+      "name_zh": "水晶水母",
+      "group": "无脊椎",
+      "version": 3,
+      "archive": "crystal-jelly-v3.zip",
+      "sha256": "5a6cf4544941a0d5956a7f96c45a9d57a558bc6a35377f4bc3329a61efc5b2ef",
+      "bytes": 98205106,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/crystal-jelly-v3.zip"
+    },
+    {
+      "id": "egg-yolk-jelly",
+      "name_zh": "蛋黄水母",
+      "group": "无脊椎",
+      "version": 12,
+      "archive": "egg-yolk-jelly-v12.zip",
+      "sha256": "79bb83e686631d83486b6708302c7e3aa57386e0e9fb69798f826089c79437e3",
+      "bytes": 74073702,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12.zip"
+    },
+    {
       "id": "flamboyant-cuttlefish",
       "name_zh": "火焰乌贼",
       "group": "无脊椎",
@@ -45,6 +73,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip"
     },
     {
+      "id": "giant-kelp",
+      "name_zh": "巨藻（新海带）",
+      "group": "植物",
+      "version": 5,
+      "archive": "giant-kelp-v5.zip",
+      "sha256": "51566166870ecff5be94c1a7497ddfb0df3a623a15f6365f59157776734951d3",
+      "bytes": 52882187,
+      "models": 6,
+      "animations": 1,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip"
+    },
+    {
       "id": "bluefin-tuna",
       "name_zh": "太平洋蓝鳍金枪鱼",
       "group": "鱼",
@@ -57,6 +99,34 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-01",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip"
+    },
+    {
+      "id": "california-halibut",
+      "name_zh": "加州比目鱼",
+      "group": "鱼",
+      "version": 7,
+      "archive": "california-halibut-v7.zip",
+      "sha256": "8915da88873b64f798aed640c461416ca369be535030c80f135b0e22a30f1fb4",
+      "bytes": 70642201,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/california-halibut-v7.zip"
+    },
+    {
+      "id": "clownfish",
+      "name_zh": "小丑鱼",
+      "group": "鱼",
+      "version": 6,
+      "archive": "clownfish-v6.zip",
+      "sha256": "15d4cb44a40548f6ee63278fbc9cbbfa36af085fa5a4d8f06f02f2ca6bb63ca5",
+      "bytes": 30357524,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip"
     },
     {
       "id": "dolphinfish",
@@ -99,6 +169,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-01",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip"
+    },
+    {
+      "id": "big-skate",
+      "name_zh": "大鳐",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "big-skate-v1.zip",
+      "sha256": "abb26d3a99ee22230a6084c496927857fc0b7b9f7ce8b756c46337ce8d5f3ea9",
+      "bytes": 51782631,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-02",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip"
     }
   ]
 }
