@@ -40,6 +40,8 @@ The catalogue lists only published and verified packages. Each model package con
 | Lobed Comb Jelly | 兜水母（栉水母） | v5 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lobed-comb-jelly-v5.zip) |
 | Mauve Stinger | 夜光游水母 | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
 | Melibe | 狮鬃海蛞蝓 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip) |
+| Moon Jelly | 海月水母 | v7 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/moon-jelly-v7.zip) |
+| Pacific Sand Crab | 太平洋沙蟹 | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip) |
 | Giant Kelp | 巨藻（新海带） | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
 | Hourglass Jelly | 沙漏水母 | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip) |
 | Long Mouth Jelly | 长嘴萨氏水母 | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip) |
@@ -54,12 +56,16 @@ The catalogue lists only published and verified packages. Each model package con
 | Kelp Pipefish | 海湾海龙 | v3 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip) |
 | Leaping Blenny | 跳岩鳚 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip) |
 | Lumpfish | 圆鳍鱼 | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip) |
+| Monkeyface Prickleback | 猴脸线鳚 | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip) |
+| Northern Anchovy | 北方鳀鱼 | v8 | 4 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip) |
+| Pacific Bonito | 太平洋鲣 | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip) |
 | Bat Ray | 蝠鲼（加州鲼） | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 | Big Skate | 大鳐 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip) |
 | Elephant Fish | 象鼻银鲛 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip) |
 | Hammerhead Shark | 路氏双髻鲨 | v12 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/hammerhead-shark-v12.zip) |
 | Horn Shark | 加州虎鲨 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip) |
 | Leopard Shark | 豹纹鲨 | v3 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip) |
+| Pacific Angel Shark | 太平洋扁鲨 | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-angel-shark-v5.zip) |
 | African Penguin | 非洲企鹅 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip) |
 | Bottlenose Dolphin | 宽吻海豚 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
 | Green Turtle | 绿海龟 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |

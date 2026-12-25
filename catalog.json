@@ -199,6 +199,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/melibe-v3.zip"
     },
     {
+      "id": "moon-jelly",
+      "name_zh": "海月水母",
+      "group": "无脊椎",
+      "version": 7,
+      "archive": "moon-jelly-v7.zip",
+      "sha256": "6fa46c7480b67ccb6a07b8d8a06dd8aa4d49707a73e429637379e6218ae899aa",
+      "bytes": 30102684,
+      "models": 4,
+      "animations": 3,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/moon-jelly-v7.zip"
+    },
+    {
+      "id": "pacific-sand-crab",
+      "name_zh": "太平洋沙蟹",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "pacific-sand-crab-v1.zip",
+      "sha256": "5e45c0ee48ac83765c87bcb76485c3a8ad947ac6c014956f6498559be1a79a36",
+      "bytes": 35734784,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -395,6 +423,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip"
     },
     {
+      "id": "monkeyface-prickleback",
+      "name_zh": "猴脸线鳚",
+      "group": "鱼",
+      "version": 5,
+      "archive": "monkeyface-prickleback-v5.zip",
+      "sha256": "85169a4ff5bbbbafa2a8657b403aafcdda450978641b83d3a8cd16fdf3dd8a25",
+      "bytes": 57813653,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip"
+    },
+    {
+      "id": "northern-anchovy",
+      "name_zh": "北方鳀鱼",
+      "group": "鱼",
+      "version": 8,
+      "archive": "northern-anchovy-v8.zip",
+      "sha256": "4c6f957c71f395aa21fba7a64dc33a97a04859d3b6d27852448721956b39291e",
+      "bytes": 34445964,
+      "models": 4,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip"
+    },
+    {
+      "id": "pacific-bonito",
+      "name_zh": "太平洋鲣",
+      "group": "鱼",
+      "version": 2,
+      "archive": "pacific-bonito-v2.zip",
+      "sha256": "1e7d23c5e855037706c343a16f180a96a303b7b0a44e3dfbebc882788ff4ec4a",
+      "bytes": 31089657,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -477,6 +547,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-06",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip"
+    },
+    {
+      "id": "pacific-angel-shark",
+      "name_zh": "太平洋扁鲨",
+      "group": "鲨和鳐",
+      "version": 5,
+      "archive": "pacific-angel-shark-v5.zip",
+      "sha256": "f4620fceeb195ae0236a384b1da032e47d65182a1612314ba7d7b4720d0a9ca9",
+      "bytes": 60072581,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-07",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-angel-shark-v5.zip"
     },
     {
       "id": "african-penguin",
