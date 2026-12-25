@@ -395,6 +395,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/sunflower-star-v7.zip"
     },
     {
+      "id": "tube-anemone",
+      "name_zh": "管海葵",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "tube-anemone-v1.zip",
+      "sha256": "39831aaa4ede3351372bbf169f3f4136af367b7990a7b5456f38e9da339b5ceb",
+      "bytes": 59106874,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-34",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-34/tube-anemone-v1.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
