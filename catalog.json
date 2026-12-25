@@ -423,6 +423,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/garden-eel-v3.zip"
     },
     {
+      "id": "garibaldi",
+      "name_zh": "加州雀鲷",
+      "group": "鱼",
+      "version": 9,
+      "archive": "garibaldi-v9.zip",
+      "sha256": "00e6c8d5013da46dd5e97d0379e2ce40db16956da9329fa630fc04ee5638a73f",
+      "bytes": 35737471,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-14",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-14/garibaldi-v9.zip"
+    },
+    {
       "id": "giant-kelpfish",
       "name_zh": "巨型海带鱼",
       "group": "鱼",
