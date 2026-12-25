@@ -104,6 +104,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Monkeyface Prickleback | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip) |
 | Northern Anchovy | v8 | 4 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip) |
 | Pacific Bonito | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip) |
+| Pacific Hagfish | v1 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.zip) |
 | Rosy Rockfish | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip) |
 | Sablefish | v13 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-24/sablefish-v13.zip) |
 | Salmon Snailfish | v1 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1.zip) |

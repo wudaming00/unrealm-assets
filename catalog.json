@@ -787,6 +787,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip"
     },
     {
+      "id": "pacific-hagfish",
+      "name_zh": "太平洋盲鳗",
+      "group": "鱼",
+      "version": 1,
+      "archive": "pacific-hagfish-v1.zip",
+      "sha256": "5eedd19d24e23a58452ae76979d7d9ab7114648567b565beefba2f111da08c3d",
+      "bytes": 79700570,
+      "models": 4,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-39",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.zip"
+    },
+    {
       "id": "rosy-rockfish",
       "name_zh": "玫红平鲉",
       "group": "鱼",
