@@ -748,15 +748,15 @@
       "id": "california-halibut",
       "name_zh": "加州比目鱼",
       "group": "鱼",
-      "version": 7,
-      "archive": "california-halibut-v7.zip",
-      "sha256": "8915da88873b64f798aed640c461416ca369be535030c80f135b0e22a30f1fb4",
-      "bytes": 70642201,
+      "version": 12,
+      "archive": "california-halibut-v12.zip",
+      "sha256": "98dc59f36a512a9ef9363f46016fa595e28da186357585a76843202cff5a334a",
+      "bytes": 69661682,
       "models": 3,
       "animations": 6,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-02",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/california-halibut-v7.zip"
+      "tag": "2026.12.25-batch-74",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-74/california-halibut-v12.zip"
     },
     {
       "id": "clownfish",
