@@ -73,6 +73,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.zip"
     },
     {
+      "id": "california-mussel",
+      "name_zh": "加州贻贝",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "california-mussel-v1.zip",
+      "sha256": "3f245494d854e9dee55a0cc84548e1fff11fd086966be8e849ecd6e6381d86cd",
+      "bytes": 142141495,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-54",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-54/california-mussel-v1.zip"
+    },
+    {
       "id": "crystal-jelly",
       "name_zh": "水晶水母",
       "group": "无脊椎",
