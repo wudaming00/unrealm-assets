@@ -35,7 +35,10 @@ The catalogue lists only published and verified packages. Each model package con
 | Giant Pacific Octopus | 太平洋巨型章鱼 | v4 | 3 | 14 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-pacific-octopus-v4.zip) |
 | Green Anemone | 绿海葵 | v9 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-anemone-v9.zip) |
 | Gumboot Chiton | 巨石鳖 | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip) |
+| Japanese Spider Crab | 日本蜘蛛蟹 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/japanese-spider-crab-v3.zip) |
+| Jeweled Top Snail | 宝石陀螺螺 | v7 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip) |
 | Giant Kelp | 巨藻（新海带） | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
+| Hourglass Jelly | 沙漏水母 | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip) |
 | Bluefin Tuna | 太平洋蓝鳍金枪鱼 | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) |
 | California Halibut | 加州比目鱼 | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/california-halibut-v7.zip) |
 | Clownfish | 小丑鱼 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip) |
@@ -43,6 +46,9 @@ The catalogue lists only published and verified packages. Each model package con
 | Garden Eel | 花园鳗 | v3 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/garden-eel-v3.zip) |
 | Giant Kelpfish | 巨型海带鱼 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-kelpfish-v4.zip) |
 | Giant Sea Bass | 巨型海鲈 | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip) |
+| Kelp Bass | 海带鲈 | v4 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip) |
+| Kelp Pipefish | 海湾海龙 | v3 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip) |
+| Leaping Blenny | 跳岩鳚 | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip) |
 | Bat Ray | 蝠鲼（加州鲼） | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
 | Big Skate | 大鳐 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip) |
 | Elephant Fish | 象鼻银鲛 | v4 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/elephant-fish-v4.zip) |

@@ -129,6 +129,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip"
     },
     {
+      "id": "japanese-spider-crab",
+      "name_zh": "日本蜘蛛蟹",
+      "group": "无脊椎",
+      "version": 3,
+      "archive": "japanese-spider-crab-v3.zip",
+      "sha256": "08361e03eeab4f2517334d5c1f5334b669dbc905f2a373f782e060fa8f0dcd44",
+      "bytes": 83261480,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/japanese-spider-crab-v3.zip"
+    },
+    {
+      "id": "jeweled-top-snail",
+      "name_zh": "宝石陀螺螺",
+      "group": "无脊椎",
+      "version": 7,
+      "archive": "jeweled-top-snail-v7.zip",
+      "sha256": "04984eb9fcc8af6d2fc86873e63efbbb892c8674acc99d4e7cbe3a4b1a1148aa",
+      "bytes": 140599570,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -141,6 +169,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-02",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip"
+    },
+    {
+      "id": "hourglass-jelly",
+      "name_zh": "沙漏水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "hourglass-jelly-v1.zip",
+      "sha256": "aad0cecd747bfb90413f79b226bf6eef7038d0bc745225cc80c680b2d3f3f3d3",
+      "bytes": 79870643,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip"
     },
     {
       "id": "bluefin-tuna",
@@ -239,6 +281,48 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-04",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip"
+    },
+    {
+      "id": "kelp-bass",
+      "name_zh": "海带鲈",
+      "group": "鱼",
+      "version": 4,
+      "archive": "kelp-bass-v4.zip",
+      "sha256": "fce8394b5fc3deecfb9fef1c31a63d809da9726b9828eb66b563971d17ef301a",
+      "bytes": 40620632,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip"
+    },
+    {
+      "id": "kelp-pipefish",
+      "name_zh": "海湾海龙",
+      "group": "鱼",
+      "version": 3,
+      "archive": "kelp-pipefish-v3.zip",
+      "sha256": "4a60f64f1375fd8b23a547b33d6edf356a43218a03eda4478a6a8e703026e7eb",
+      "bytes": 24094341,
+      "models": 4,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip"
+    },
+    {
+      "id": "leaping-blenny",
+      "name_zh": "跳岩鳚",
+      "group": "鱼",
+      "version": 3,
+      "archive": "leaping-blenny-v3.zip",
+      "sha256": "ab154158b50ec7ccfcd0680cbcd45b1523517ecbef84bf7596a4134b0ef21717",
+      "bytes": 31480474,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-05",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip"
     },
     {
       "id": "bat-ray",
