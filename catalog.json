@@ -59,6 +59,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip"
     },
     {
+      "id": "deep-sea-cauliflower-coral",
+      "name_zh": "深海花椰菜珊瑚",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "deep-sea-cauliflower-coral-v1.zip",
+      "sha256": "e2b8d2357e5256e8789322ae31a156224b097366dd88fe9bef01700de74ab793",
+      "bytes": 74988313,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-38",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1.zip"
+    },
+    {
       "id": "egg-yolk-jelly",
       "name_zh": "蛋黄水母",
       "group": "无脊椎",
