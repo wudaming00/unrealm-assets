@@ -1207,6 +1207,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip"
     },
     {
+      "id": "snowy-plover",
+      "name_zh": "西方雪鸻",
+      "group": "鸟",
+      "version": 7,
+      "archive": "snowy-plover-v7.zip",
+      "sha256": "ba590b04241e4281a3ca24158e943a603250ecb8ff507aee1e1dc5cd40bbec8e",
+      "bytes": 88996556,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-41",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-41/snowy-plover-v7.zip"
+    },
+    {
       "id": "tufted-puffin",
       "name_zh": "簇绒海鹦",
       "group": "鸟",
