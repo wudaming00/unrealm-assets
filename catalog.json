@@ -874,15 +874,15 @@
       "id": "kelp-bass",
       "name_zh": "海带鲈",
       "group": "鱼",
-      "version": 4,
-      "archive": "kelp-bass-v4.zip",
-      "sha256": "fce8394b5fc3deecfb9fef1c31a63d809da9726b9828eb66b563971d17ef301a",
-      "bytes": 40620632,
+      "version": 5,
+      "archive": "kelp-bass-v5.zip",
+      "sha256": "60ba72e3c86d2e12cc5446959fb121585afbbfff500b54bfa12955ce06facf59",
+      "bytes": 42925168,
       "models": 3,
       "animations": 6,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-05",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip"
+      "tag": "2026.12.25-batch-71",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-71/kelp-bass-v5.zip"
     },
     {
       "id": "kelp-pipefish",

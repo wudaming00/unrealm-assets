@@ -110,7 +110,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Giant Kelpfish | v6 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6.zip) |
 | Giant Sea Bass | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip) |
 | Japanese Armorhead | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-22/japanese-armorhead-v1.zip) |
-| Kelp Bass | v4 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip) |
+| Kelp Bass | v5 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-71/kelp-bass-v5.zip) |
 | Kelp Pipefish | v5 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5.zip) |
 | Leaping Blenny | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4.zip) |
 | Longspine Thornyhead | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1.zip) |
