@@ -1084,15 +1084,15 @@
       "id": "shiner-surfperch",
       "name_zh": "海鲫",
       "group": "鱼",
-      "version": 6,
-      "archive": "shiner-surfperch-v6.zip",
-      "sha256": "062d3ae604a8f62522c6bd098c27e985f3ee96041a2bcd6c7944a8432d1238a9",
-      "bytes": 31412027,
+      "version": 8,
+      "archive": "shiner-surfperch-v8.zip",
+      "sha256": "8cecc495e59b9857bb5d21ca78b5bcfdf3442c99881a8173385be161a54f591c",
+      "bytes": 31411247,
       "models": 3,
       "animations": 7,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-09",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shiner-surfperch-v6.zip"
+      "tag": "2026.12.25-batch-63",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8.zip"
     },
     {
       "id": "shortspine-thornyhead",
