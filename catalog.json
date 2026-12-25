@@ -832,15 +832,15 @@
       "id": "giant-kelpfish",
       "name_zh": "巨型海带鱼",
       "group": "鱼",
-      "version": 4,
-      "archive": "giant-kelpfish-v4.zip",
-      "sha256": "8da6582c6a70220f64731a0c6ab1d920b63d108a7e68e9e0ae298dc2d5048bca",
-      "bytes": 34985988,
+      "version": 6,
+      "archive": "giant-kelpfish-v6.zip",
+      "sha256": "06d8f443896ddfe9358ef7d5df40636a9d5be612788e79eb5cf4a6e2efdd0b8c",
+      "bytes": 33640080,
       "models": 3,
       "animations": 9,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-01",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/giant-kelpfish-v4.zip"
+      "tag": "2026.12.25-batch-64",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6.zip"
     },
     {
       "id": "giant-sea-bass",
