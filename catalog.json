@@ -437,6 +437,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip"
     },
     {
+      "id": "red-abalone",
+      "name_zh": "红鲍",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "red-abalone-v1.zip",
+      "sha256": "cdcc9c1a44f770897c2be6fab26ae23fc6f98d81971b4459f4288d8943a2c42a",
+      "bytes": 160066750,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-58",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-58/red-abalone-v1.zip"
+    },
+    {
       "id": "red-octopus",
       "name_zh": "红章鱼",
       "group": "无脊椎",
