@@ -101,6 +101,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/flamboyant-cuttlefish-v4.zip"
     },
     {
+      "id": "giant-isopod",
+      "name_zh": "大王具足虫",
+      "group": "无脊椎",
+      "version": 5,
+      "archive": "giant-isopod-v5.zip",
+      "sha256": "fec32e86f4586fe392dab233f3a35265661f1f2a8b173e8cc60c2a75d2fec72d",
+      "bytes": 65001663,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-36",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-36/giant-isopod-v5.zip"
+    },
+    {
       "id": "giant-pacific-octopus",
       "name_zh": "太平洋巨型章鱼",
       "group": "无脊椎",
