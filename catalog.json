@@ -367,6 +367,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip"
     },
     {
+      "id": "sea-angel",
+      "name_zh": "海天使",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "sea-angel-v1.zip",
+      "sha256": "87f85c162def6514113295edf07c240fc5085059fb10f92ae97186aa873b124e",
+      "bytes": 109536708,
+      "models": 4,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-46",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-46/sea-angel-v1.zip"
+    },
+    {
       "id": "sea-hare",
       "name_zh": "海兔",
       "group": "无脊椎",
