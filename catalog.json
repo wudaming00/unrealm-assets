@@ -227,6 +227,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip"
     },
     {
+      "id": "porcelain-crab",
+      "name_zh": "瓷蟹",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "porcelain-crab-v1.zip",
+      "sha256": "72058073b3c601c75b4c540120f9b57cc24d5fdadee6806e0d9afe64ed65bc28",
+      "bytes": 45022342,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-27",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-27/porcelain-crab-v1.zip"
+    },
+    {
       "id": "purple-striped-jelly",
       "name_zh": "紫纹水母",
       "group": "无脊椎",
