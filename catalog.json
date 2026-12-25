@@ -370,15 +370,15 @@
       "id": "moon-jelly",
       "name_zh": "海月水母",
       "group": "无脊椎",
-      "version": 7,
-      "archive": "moon-jelly-v7.zip",
-      "sha256": "6fa46c7480b67ccb6a07b8d8a06dd8aa4d49707a73e429637379e6218ae899aa",
-      "bytes": 30102684,
+      "version": 8,
+      "archive": "moon-jelly-v8.zip",
+      "sha256": "5fb314670834f1f0a019358cd27b4888f2ee13440ef74c628685561571e7ef1b",
+      "bytes": 44065285,
       "models": 4,
       "animations": 3,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-07",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/moon-jelly-v7.zip"
+      "tag": "2026.12.25-batch-72",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.zip"
     },
     {
       "id": "mushroom-soft-coral",
