@@ -1165,6 +1165,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip"
     },
     {
+      "id": "black-necked-stilt",
+      "name_zh": "黑颈长脚鹬",
+      "group": "鸟",
+      "version": 1,
+      "archive": "black-necked-stilt-v1.zip",
+      "sha256": "c8aaffccd2dd2aef46518e1eac785936981472da415e884ecb3d656d890c7197",
+      "bytes": 88032281,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-40",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-40/black-necked-stilt-v1.zip"
+    },
+    {
       "id": "black-oystercatcher",
       "name_zh": "黑蛎鹬",
       "group": "鸟",
