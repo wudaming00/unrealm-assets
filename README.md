@@ -17,16 +17,16 @@
 
 <p align="center">
   <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip"><img src="showcase/pacific-bluefin-tuna.gif" width="48%" alt="Original Pacific bluefin tuna model swimming underwater"></a>
-  <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip"><img src="showcase/southern-sea-otter.gif" width="48%" alt="Original southern sea otter model grooming its face"></a>
+  <a href="https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip"><img src="showcase/sea-otter-behaviors.gif" width="48%" alt="Original southern sea otters holding paws, handling a shell and feeding"></a>
 </p>
 
 | Pacific bluefin tuna | Southern sea otter |
 | :--- | :--- |
-| Metallic silver-blue skin, detailed finlets, and swimming cycles | Detailed fur and whiskers, expressive grooming and natural behavior studies |
+| Metallic silver-blue skin, detailed finlets, and swimming cycles | Detailed fur and whiskers; paired interaction, shell handling, feeding and grooming |
 | **3 GLB models · 6 animation clips** | **3 GLB models · 16 animation clips** |
-| [Download v2](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) | [Download v10](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) |
+| [Download v2](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2.zip) | [Download v10](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip) · [Watch the 23-second behavior reel](showcase/sea-otter-behavior-reel.mp4?raw=true) |
 
-<sub>Actual excerpts from our original offline Blender review films, not AI reference imagery or in-game footage. Both previews carry a visible Unrealm attribution mark; [signed media receipt](showcase/media-receipt.json). The linked downloads are independently verified release packages.</sub>
+<sub>Actual excerpts from our original offline Blender review films, not AI reference imagery or in-game footage. The previews and reel carry a visible Unrealm attribution mark; [signed media receipt](showcase/media-receipt.json). The linked downloads are independently verified release packages.</sub>
 
 ## Explore nature, one species at a time
 
@@ -123,7 +123,7 @@ Every package is versioned. The website draws from this same catalog and updates
 - Each released asset is marked complete in the producer registry and pinned by version and source checksum. An offline review is not the same as final gameplay acceptance.
 - The Unrealm mesh watermark embeds a signed provenance mark. Our release checks verify the mark and unchanged normalized geometry, materials, rigs, and animations.
 - Every archive is independently downloaded and its SHA-256 checked before publication. Each includes its signed receipt, public verification key and license. See [VERIFY.md](VERIFY.md).
-- Showcase GIFs are original offline render excerpts with visible attribution and signed media hashes. They are illustrative, not a guarantee of exact render-to-export version identity.
+- Showcase GIFs and video reels are original offline render excerpts with visible attribution and signed media hashes. They are illustrative, not a guarantee of exact render-to-export version identity.
 
 ## License
 
