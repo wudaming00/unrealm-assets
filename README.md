@@ -127,7 +127,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Sheephead | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-12/sheephead-v6.zip) |
 | Shiner Surfperch | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8.zip) |
 | Shortspine Thornyhead | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip) |
-| Topsmelt | v4 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/topsmelt-v4.zip) |
+| Topsmelt | v5 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.zip) |
 | Yellowfin Tuna | v12 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowfin-tuna-v12.zip) |
 | Yellowtail Rockfish | v6 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowtail-rockfish-v6.zip) |
 | Bat Ray | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |

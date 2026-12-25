@@ -1112,15 +1112,15 @@
       "id": "topsmelt",
       "name_zh": "银汉鱼",
       "group": "鱼",
-      "version": 4,
-      "archive": "topsmelt-v4.zip",
-      "sha256": "f9341084ccff00978108c36209a7eb03166da2ea141b611d2c494d883cba4ced",
-      "bytes": 38040981,
+      "version": 5,
+      "archive": "topsmelt-v5.zip",
+      "sha256": "f7952a82e7ba957b7d3ed7b348562a21353a3f9a27d699be718af3a2d34e333e",
+      "bytes": 33845033,
       "models": 4,
       "animations": 11,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-11",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/topsmelt-v4.zip"
+      "tag": "2026.12.25-batch-66",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.zip"
     },
     {
       "id": "yellowfin-tuna",
