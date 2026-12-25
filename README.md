@@ -88,6 +88,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Kelp Bass | v4 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-bass-v4.zip) |
 | Kelp Pipefish | v3 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/kelp-pipefish-v3.zip) |
 | Leaping Blenny | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip) |
+| Longspine Thornyhead | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1.zip) |
 | Lumpfish | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip) |
 | Monkeyface Prickleback | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip) |
 | Northern Anchovy | v8 | 4 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip) |

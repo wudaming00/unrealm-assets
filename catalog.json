@@ -563,6 +563,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/leaping-blenny-v3.zip"
     },
     {
+      "id": "longspine-thornyhead",
+      "name_zh": "长棘喉须鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "longspine-thornyhead-v1.zip",
+      "sha256": "949971d3687c5198824b0e3ca475168278c470fd69ec054225b4af296d07368c",
+      "bytes": 44410849,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-26",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1.zip"
+    },
+    {
       "id": "lumpfish",
       "name_zh": "圆鳍鱼",
       "group": "鱼",
