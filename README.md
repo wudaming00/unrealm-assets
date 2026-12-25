@@ -45,6 +45,9 @@ The catalogue lists only published and verified packages. Each model package con
 | Purple Striped Jelly | 紫纹水母 | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip) |
 | Sea Hare | 海兔 | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/sea-hare-v7.zip) |
 | Sea Nettle | 海刺水母 | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip) |
+| Snow Globe Jelly | 雪球水母 | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2.zip) |
+| Spiny King Crab | 多刺帝王蟹 | v11 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip) |
+| Sunflower Star | 向日葵海星 | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/sunflower-star-v7.zip) |
 | Giant Kelp | 巨藻（新海带） | v5 | 6 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/giant-kelp-v5.zip) |
 | Hourglass Jelly | 沙漏水母 | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip) |
 | Long Mouth Jelly | 长嘴萨氏水母 | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip) |
@@ -76,6 +79,9 @@ The catalogue lists only published and verified packages. Each model package con
 | Pacific Angel Shark | 太平洋扁鲨 | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-angel-shark-v5.zip) |
 | Pelagic Stingray | 紫色远洋魟 | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/pelagic-stingray-v3.zip) |
 | Ribbontail Ray | 蓝点魟 | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/ribbontail-ray-v6.zip) |
+| Shovelnose Guitarfish | 铲鼻犁头鳐 | v6 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/shovelnose-guitarfish-v6.zip) |
+| Southern Stingray | 南方魟 | v4 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/southern-stingray-v4.zip) |
+| Spiny Dogfish | 白斑角鲨 | v3 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-dogfish-v3.zip) |
 | African Penguin | 非洲企鹅 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip) |
 | Red Phalarope | 红瓣蹼鹬 | v4 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip) |
 | Bottlenose Dolphin | 宽吻海豚 | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/bottlenose-dolphin-v1.zip) |
