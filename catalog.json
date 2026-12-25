@@ -255,6 +255,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/sea-hare-v7.zip"
     },
     {
+      "id": "sea-nettle",
+      "name_zh": "海刺水母",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "sea-nettle-v1.zip",
+      "sha256": "08fad8f8969efa038fc3b30ff5753b4e056cfd2c952e3de76ffb328d175d32fc",
+      "bytes": 121061641,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-nettle-v1.zip"
+    },
+    {
       "id": "giant-kelp",
       "name_zh": "巨藻（新海带）",
       "group": "植物",
@@ -507,6 +521,62 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/rosy-rockfish-v2.zip"
     },
     {
+      "id": "seahorse",
+      "name_zh": "大腹海马",
+      "group": "鱼",
+      "version": 2,
+      "archive": "seahorse-v2.zip",
+      "sha256": "cb8188758052d78137e3d3d4ebec1a571a5e35574db9166921d054fdce302ee6",
+      "bytes": 43161024,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/seahorse-v2.zip"
+    },
+    {
+      "id": "senorita",
+      "name_zh": "señorita（加州隆头鱼）",
+      "group": "鱼",
+      "version": 5,
+      "archive": "senorita-v5.zip",
+      "sha256": "f539e612a79bbac1371af827aba64fda699cad4573088459a0c32f785995c519",
+      "bytes": 31614887,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5.zip"
+    },
+    {
+      "id": "shiner-surfperch",
+      "name_zh": "海鲫",
+      "group": "鱼",
+      "version": 6,
+      "archive": "shiner-surfperch-v6.zip",
+      "sha256": "062d3ae604a8f62522c6bd098c27e985f3ee96041a2bcd6c7944a8432d1238a9",
+      "bytes": 31412027,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shiner-surfperch-v6.zip"
+    },
+    {
+      "id": "shortspine-thornyhead",
+      "name_zh": "短棘叶鳍鲉",
+      "group": "鱼",
+      "version": 8,
+      "archive": "shortspine-thornyhead-v8.zip",
+      "sha256": "36da101e18e71097620d4f3165a3946838df3b9f058b636f72e9d42ab5715ab9",
+      "bytes": 42234290,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip"
+    },
+    {
       "id": "bat-ray",
       "name_zh": "蝠鲼（加州鲼）",
       "group": "鲨和鳐",
@@ -687,6 +757,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-04",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip"
+    },
+    {
+      "id": "sea-otter",
+      "name_zh": "南方海獭",
+      "group": "龟和海兽",
+      "version": 10,
+      "archive": "sea-otter-v10.zip",
+      "sha256": "4f4d37db278ef926c26c73f873194cea6a928b7a16d6fca274379b780dfe1f3d",
+      "bytes": 102389726,
+      "models": 3,
+      "animations": 16,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.24-batch-09",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10.zip"
     }
   ]
 }
