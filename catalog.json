@@ -241,6 +241,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/moon-jelly-v7.zip"
     },
     {
+      "id": "mushroom-soft-coral",
+      "name_zh": "蘑菇软珊瑚",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "mushroom-soft-coral-v1.zip",
+      "sha256": "a455614f2ae194517acc03c913e2b9cc442408d865fdb6de7980a3c76a485421",
+      "bytes": 61281570,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.25-batch-35",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-35/mushroom-soft-coral-v1.zip"
+    },
+    {
       "id": "pacific-sand-crab",
       "name_zh": "太平洋沙蟹",
       "group": "无脊椎",
