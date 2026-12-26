@@ -87,6 +87,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.zip"
     },
     {
+      "id": "bubblegum-coral",
+      "name_zh": "泡泡糖珊瑚",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "bubblegum-coral-v1.zip",
+      "sha256": "7490663f45119906d9585e352cb633b69b88490525da5db71dabeb35a461d3b1",
+      "bytes": 58014313,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.26-reviewed-01",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/bubblegum-coral-v1.zip"
+    },
+    {
       "id": "california-mussel",
       "name_zh": "加州贻贝",
       "group": "无脊椎",
@@ -99,6 +113,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-54",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-54/california-mussel-v1.zip"
+    },
+    {
+      "id": "carpet-anemone",
+      "name_zh": "地毯海葵",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "carpet-anemone-v1.zip",
+      "sha256": "7142d748f71762723b5b4a0fd04008c4e38161593f9a09f7dfc6765446449aa8",
+      "bytes": 49386444,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.26-reviewed-01",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/carpet-anemone-v1.zip"
     },
     {
       "id": "crystal-jelly",
@@ -169,6 +197,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-31",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-31/feather-star-v1.zip"
+    },
+    {
+      "id": "fire-star",
+      "name_zh": "火海星",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "fire-star-v2.zip",
+      "sha256": "660091cc54751378e80dffb341ad9527ee82e19376dbc430ea99aec9132f7c64",
+      "bytes": 70883339,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2026.12.26-reviewed-01",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/fire-star-v2.zip"
     },
     {
       "id": "flamboyant-cuttlefish",
@@ -1168,15 +1210,15 @@
       "id": "big-skate",
       "name_zh": "大鳐",
       "group": "鲨和鳐",
-      "version": 1,
-      "archive": "big-skate-v1.zip",
-      "sha256": "abb26d3a99ee22230a6084c496927857fc0b7b9f7ce8b756c46337ce8d5f3ea9",
-      "bytes": 51782631,
+      "version": 2,
+      "archive": "big-skate-v2.zip",
+      "sha256": "a04bdd1398f27718fcd470bbe09a4d39808a6fdb50e9cc1a9c920dcd498bceab",
+      "bytes": 46600191,
       "models": 3,
       "animations": 11,
       "status": "watermarked_and_verified",
-      "tag": "2026.12.24-batch-02",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/big-skate-v1.zip"
+      "tag": "2026.12.26-reviewed-01",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/big-skate-v2.zip"
     },
     {
       "id": "elephant-fish",
