@@ -1,0 +1,25 @@
+{
+  "schema": "unrealm-web-preview/1",
+  "assets": {
+    "blue-tang": {
+      "version": 8,
+      "archiveSHA256": "c4161c7ab6d90279b218f0e92910df3aa0c78ac8640574603e35dd7400553339",
+      "sha256": "dc73066df8fa70ced46a934ae553c22e098e126f8b117c47de7345f41508637f",
+      "bytes": 3082424,
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8-lod2.glb",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.webp",
+      "thumbnailSha256": "ff76049c9da6f87286dfcddf90927718c8182bc020d65847796462c1a32a3c31",
+      "thumbnailBytes": 39168,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Graze",
+        "FinDisplay"
+      ],
+      "selectedLod": 2,
+      "license": "CC-BY-NC-4.0"
+    }
+  }
+}
