@@ -1,5 +1,25 @@
 {
   "assets": {
+    "acorn-barnacle": {
+      "archiveSHA256": "2231e51e329801cf7d6ad7d136a0ab8dd2b8f1ad3ec7859e56337aaac9dbbfca",
+      "bytes": 18005084,
+      "clips": [
+        "StillFeed",
+        "CurrentHold",
+        "WaveSurge",
+        "ShadowSnap",
+        "ClosedIdle",
+        "ReOpen"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "2e0d02510eee4e08ce7bc621cced579c5d5efa18270b1b08818ed318ed9584d9",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-56/acorn-barnacle-v1.webp",
+      "thumbnailBytes": 37406,
+      "thumbnailSha256": "d83e58673bf10c7e4d38435c718eba7398f416fca557a0a01320b275a24a5c25",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-56/acorn-barnacle-v1-lod2.glb",
+      "version": 1
+    },
     "african-penguin": {
       "archiveSHA256": "64001a5d73a078202c56e85dcd1a7d2bb5a715857aae05e448956e4182fa4ea6",
       "bytes": 5114736,
@@ -23,6 +43,44 @@
       "thumbnailBytes": 9730,
       "thumbnailSha256": "7ceb056642c467c4013cf33f7b060b35e7dfc18793e4de970b3783b2ab803cbe",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1-lod2.glb",
+      "version": 1
+    },
+    "aggregating-anemone": {
+      "archiveSHA256": "220741479278203c5d8faf57c1ba11e1e961fe49b095c14dd18800b3d825c3bb",
+      "bytes": 13756292,
+      "clips": [
+        "Sway",
+        "Touch",
+        "Feed",
+        "Close",
+        "Open"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "e8334cc3d6ec043ba2de7070f740c5262837f150f431ce977a6a32f4dc9a7ff6",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.webp",
+      "thumbnailBytes": 53126,
+      "thumbnailSha256": "a6eaf8eae36f43db368977b783adb2ac98663fdd341a8abafeb2294278f958d6",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1-lod2.glb",
+      "version": 1
+    },
+    "apple-anemone": {
+      "archiveSHA256": "9c7c61fdc689e6479ad52bfa7f8e555e40026a7fcc941f6eaf25c919c77ec4b8",
+      "bytes": 20878452,
+      "clips": [
+        "Idle",
+        "Feed",
+        "Close",
+        "Open",
+        "Escape"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "1b29586ea11cdd3578d6c96432fdcb6fe414b6892082d05d8bec34c5d389ec22",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1.webp",
+      "thumbnailBytes": 38412,
+      "thumbnailSha256": "feb0e1973cd26ca50cc4b313d8e31ae8a37ac17a8e7810a143de04b8d7f4c94c",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1-lod2.glb",
       "version": 1
     },
     "basket-star": {
@@ -91,6 +149,48 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/big-skate-v2-lod2.glb",
       "version": 2
     },
+    "black-necked-stilt": {
+      "archiveSHA256": "c8aaffccd2dd2aef46518e1eac785936981472da415e884ecb3d656d890c7197",
+      "bytes": 7599584,
+      "clips": [
+        "Stand",
+        "Walk",
+        "Peck",
+        "OneLeg",
+        "Preen",
+        "Alarm",
+        "Flight"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "1509ab7c25a336ad9127be609986b793eb74bb8456f1a4bb751d3f97b839a437",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-40/black-necked-stilt-v1.webp",
+      "thumbnailBytes": 7596,
+      "thumbnailSha256": "1dcf371b585f1aabc53c11df62c1fd652f1f81ef3611a9e939c74eedf6abe965",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-40/black-necked-stilt-v1-lod2.glb",
+      "version": 1
+    },
+    "black-oystercatcher": {
+      "archiveSHA256": "7d27cdd369129beaf3ce8291b1a59b32e412132b174091d487e24b3ebb58a0a2",
+      "bytes": 9424168,
+      "clips": [
+        "Stand",
+        "Walk",
+        "Run",
+        "Probe",
+        "Preen",
+        "Call",
+        "WingStretch"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "1193140063829ed0d6fca1766afcf36bfb887807b7a8a3651da97543a289755d",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.webp",
+      "thumbnailBytes": 13502,
+      "thumbnailSha256": "505aa9b77c5e1baa19c078ba7deb966e6c789e72fb61e113a5d323531d5012d5",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21-lod2.glb",
+      "version": 21
+    },
     "blue-tang": {
       "archiveSHA256": "c4161c7ab6d90279b218f0e92910df3aa0c78ac8640574603e35dd7400553339",
       "bytes": 3082424,
@@ -131,6 +231,51 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bluefin-tuna-v2-lod2.glb",
       "version": 2
     },
+    "bottlenose-dolphin": {
+      "archiveSHA256": "0a489b921333736dac051a181bcac6d0e104ba583c2cbfae0da29dc081c6ca2a",
+      "bytes": 2529288,
+      "clips": [
+        "Cruise",
+        "SwimFast",
+        "SlowRest",
+        "Glide",
+        "Breath",
+        "Roll",
+        "Leap",
+        "TurnLeft",
+        "TurnRight",
+        "LookAtVisitor",
+        "GapeFeed"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "982449e086e85be24634888458e36439dbf85484c4e85e17c5dc96ed793921f1",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-59/bottlenose-dolphin-v4.webp",
+      "thumbnailBytes": 8700,
+      "thumbnailSha256": "2d72afc73deb7748a5d3b6d875abbd56ea120fbe33a7a96dfa2b10922b9a11a9",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-59/bottlenose-dolphin-v4-lod2.glb",
+      "version": 4
+    },
+    "brain-coral": {
+      "archiveSHA256": "0c0fe43e9874e414f382e75aee6150a69da9faea1c02f4ebd899404840a53fa4",
+      "bytes": 17939932,
+      "clips": [
+        "DaySwell",
+        "NightFeedIdle",
+        "DuskOpen",
+        "DawnClose",
+        "FeedPrey",
+        "TouchRetract"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "88abd0e2fd0707dd8bd7c5a0e77c46e8e20fe5e28057a25b96116a297d59128b",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.webp",
+      "thumbnailBytes": 45424,
+      "thumbnailSha256": "c78afde06eba47ea8de5b69d9b584f2acc0b217e13618c83a936647959b2e831",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1-lod2.glb",
+      "version": 1
+    },
     "bubblegum-coral": {
       "archiveSHA256": "7490663f45119906d9585e352cb633b69b88490525da5db71dabeb35a461d3b1",
       "bytes": 4971208,
@@ -151,6 +296,46 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/bubblegum-coral-v1-lod2.glb",
       "version": 1
     },
+    "california-halibut": {
+      "archiveSHA256": "98dc59f36a512a9ef9363f46016fa595e28da186357585a76843202cff5a334a",
+      "bytes": 5635868,
+      "clips": [
+        "Rest",
+        "Bury",
+        "Rise",
+        "Glide",
+        "Lunge",
+        "Settle"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "1065a4d935a79b3e0c6acc9757ab8334856a3d997f0a95d5de1f3a13a0878bc4",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-74/california-halibut-v12.webp",
+      "thumbnailBytes": 50058,
+      "thumbnailSha256": "914b62071f9b7330ffbe4686c8f47aa992bd810f10d9e967cd10fc78461eaa2d",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-74/california-halibut-v12-lod2.glb",
+      "version": 12
+    },
+    "california-mussel": {
+      "archiveSHA256": "3f245494d854e9dee55a0cc84548e1fff11fd086966be8e849ecd6e6381d86cd",
+      "bytes": 15373532,
+      "clips": [
+        "Feed",
+        "Surge",
+        "SnapClose",
+        "ClosedIdle",
+        "ReOpen",
+        "MicroClap"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "587297037ea7a57a4d663cce740965e0a9876b6e77e1f10d53a5d4bffc4a4a9c",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-54/california-mussel-v1.webp",
+      "thumbnailBytes": 36198,
+      "thumbnailSha256": "23bec05808e7c2baff6753a28f9a733fe3de9beac68fd09ce7814b8229360082",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-54/california-mussel-v1-lod2.glb",
+      "version": 1
+    },
     "carpet-anemone": {
       "archiveSHA256": "7142d748f71762723b5b4a0fd04008c4e38161593f9a09f7dfc6765446449aa8",
       "bytes": 9667804,
@@ -168,6 +353,27 @@
       "thumbnailBytes": 44792,
       "thumbnailSha256": "5d89ada82ddb0e5d1fad416324d68c8cdbbcfe01d166cf3494639de7e877108a",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/carpet-anemone-v1-lod2.glb",
+      "version": 1
+    },
+    "chandelier-jelly": {
+      "archiveSHA256": "803e7049208ee6a928ef5b4f81a010bae0b1b28032eda7d52beffff49ca7f035",
+      "bytes": 16978636,
+      "clips": [
+        "Drift",
+        "Pulse",
+        "FeedPull",
+        "Turn",
+        "SwimUp",
+        "EscapeBurst",
+        "Settle"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "92f29d6dc4e884b6c089007c755826f2346edbfddef26139976cece7519ed119",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-53/chandelier-jelly-v1.webp",
+      "thumbnailBytes": 10696,
+      "thumbnailSha256": "789a1d83a5bb0456c4e08859bde0f7fe78b9e8271188345a8d06ab6b3386156b",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-53/chandelier-jelly-v1-lod2.glb",
       "version": 1
     },
     "clownfish": {
@@ -190,6 +396,89 @@
       "thumbnailSha256": "64e8df9456c00b56a26478b1b25e571486b170a4ff1612913bcd1202a6a26709",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6-lod2.glb",
       "version": 6
+    },
+    "comb-jelly": {
+      "archiveSHA256": "71271e091cae47d8bc64a0749a2ea6f0f4fa48f727e1ac75c714926ac514487e",
+      "bytes": 6926372,
+      "clips": [
+        "Drift",
+        "Cruise",
+        "TurnOver",
+        "InOut",
+        "Feed"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "2bfe293f946a5fe2d859180afe2604b427c5ee02587b2e54df3e5484ab1e95d1",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1.webp",
+      "thumbnailBytes": 14546,
+      "thumbnailSha256": "dfc835175ad4bc4cfabf06e23b1441430425f86815fb07984f2a097af04167ba",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1-lod2.glb",
+      "version": 1
+    },
+    "common-murre": {
+      "archiveSHA256": "cced4ca52394b8b4bbed29a04cb8be194fe99ca2158b6c5fe8bea701463f81bf",
+      "bytes": 13480408,
+      "clips": [
+        "Stand",
+        "Walk",
+        "Run",
+        "Bow",
+        "Preen",
+        "WingShake",
+        "SwimSurface",
+        "DiveSwim",
+        "TurnLeft",
+        "TurnRight",
+        "Glide"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "331aad67bb397fb25bd57af0ffecaf65d80c6f649217aa1e1d7eff97081f34a0",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.webp",
+      "thumbnailBytes": 10032,
+      "thumbnailSha256": "924cbdf3632f18968ae9412ba86392ff85d26590105a4406d2475c37d3089c24",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13-lod2.glb",
+      "version": 13
+    },
+    "coralline-sculpin": {
+      "archiveSHA256": "90b6a234dd46da422d597c8f7c79d0765b23e903b07785dee74a65c1cb7d0424",
+      "bytes": 3989752,
+      "clips": [
+        "Rest",
+        "Crawl",
+        "Hop",
+        "TurnLeft",
+        "TurnRight",
+        "Snap",
+        "Threat"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "641aceb3952eff0a4923862e461c036df101164410983603a2151ebf0a782a59",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-28/coralline-sculpin-v1.webp",
+      "thumbnailBytes": 37280,
+      "thumbnailSha256": "794f929de7c8309d6bee5a3f198f4aecd6c8a36896925f7ce7104697568acf6c",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-28/coralline-sculpin-v1-lod2.glb",
+      "version": 1
+    },
+    "crystal-jelly": {
+      "archiveSHA256": "8a0a93912833d66d2954c6d798ae289470515fbd4253289a2772fcf4b0902737",
+      "bytes": 19542708,
+      "clips": [
+        "Pulse",
+        "SwimUp",
+        "Turn",
+        "Drift"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "221bb97de4c48f02ad6121c469f8412be7fdcf98b2f7cb1582cc17b76e69d9da",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-77/crystal-jelly-v4.webp",
+      "thumbnailBytes": 10382,
+      "thumbnailSha256": "40f2067bbcf8f0b0a62baa280c6947415702793560b46f462c8a694904ce9555",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-77/crystal-jelly-v4-lod2.glb",
+      "version": 4
     },
     "decorator-crab": {
       "archiveSHA256": "ed912319a83973d9948b26baea3e19fcb6de26a3bf6c9e7bbe79400e75f7145a",
@@ -214,6 +503,46 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2-lod2.glb",
       "version": 2
     },
+    "deep-sea-cauliflower-coral": {
+      "archiveSHA256": "e2b8d2357e5256e8789322ae31a156224b097366dd88fe9bef01700de74ab793",
+      "bytes": 8892256,
+      "clips": [
+        "Sway",
+        "PolypsOpen",
+        "OpenSway",
+        "TouchShut"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "afb18c86066b2bd352f82c10f8abae8f3a873f296c8bb6ad968706f05499a6f3",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1.webp",
+      "thumbnailBytes": 25992,
+      "thumbnailSha256": "a0c8647a1658b0bb7b4a1ba944fe0a2d8bb228ab2404d433a5858be6efa234d9",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1-lod2.glb",
+      "version": 1
+    },
+    "dolphinfish": {
+      "archiveSHA256": "faea6ce377d62e7b081bdbb9bfffd4027ae9026979583fae1750f3c8518dc038",
+      "bytes": 4319492,
+      "clips": [
+        "Cruise",
+        "Glide",
+        "Burst",
+        "TurnLeft",
+        "TurnRight",
+        "Strike",
+        "Yawn",
+        "Lean"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "eed8c805576d5a93151af2c7696befc564121dc50245bc8d6bed8bdb1828b0f9",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-69/dolphinfish-v4.webp",
+      "thumbnailBytes": 24308,
+      "thumbnailSha256": "11c9f20303991cd5aaa0c54e32ff4343695e3479bb329bcc83ca7b641f9598ba",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-69/dolphinfish-v4-lod2.glb",
+      "version": 4
+    },
     "egg-yolk-jelly": {
       "archiveSHA256": "79bb83e686631d83486b6708302c7e3aa57386e0e9fb69798f826089c79437e3",
       "bytes": 14073164,
@@ -231,6 +560,72 @@
       "thumbnailSha256": "cf17cafb7caa4becb657172cce694c75b23c0e6de73fdf28cebe4ab5b63107e6",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12-lod2.glb",
       "version": 12
+    },
+    "elephant-fish": {
+      "archiveSHA256": "4b85cbe9b9577c1767d64a538d47c592265f8c6cedab66869e9cca7b04359fa8",
+      "bytes": 4113188,
+      "clips": [
+        "Cruise",
+        "Glide",
+        "TurnLeft",
+        "TurnRight",
+        "UTurnLeft",
+        "UTurnRight",
+        "Search",
+        "Rest",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "5e7203c342355dc60e604c9d840bee3d641f8b2801256676409c9aad95fce2b9",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-61/elephant-fish-v6.webp",
+      "thumbnailBytes": 13796,
+      "thumbnailSha256": "5ffe95c46b338e5151b79b616c0391277c4bf9d94d9259d73ccdc5567d77d4bf",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-61/elephant-fish-v6-lod2.glb",
+      "version": 6
+    },
+    "elephant-seal": {
+      "archiveSHA256": "4f32e2e68bd9b7b879c69255f448184653faf442b9d10ff186e0a18008e9c8ab",
+      "bytes": 23112904,
+      "clips": [
+        "LieBreathe",
+        "LieStill",
+        "SandFlip",
+        "LookUp",
+        "Trumpet",
+        "CrawlIn",
+        "Crawl",
+        "CrawlOut",
+        "Swim",
+        "Glide"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "b0d3fc85f1c88b3d8007afdbbb7676fc1a48c9b0fe51de7fa154e464bcfd9c9f",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-45/elephant-seal-v7.webp",
+      "thumbnailBytes": 13938,
+      "thumbnailSha256": "8a06013f3934cd180e621f4ef222dcab4f7b4302674be2d4cedceeb4284f22e0",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-45/elephant-seal-v7-lod2.glb",
+      "version": 7
+    },
+    "feather-star": {
+      "archiveSHA256": "b23d5e0495c1e062323b6adba33a42e15ce6274e64acab456245b118ef761c1a",
+      "bytes": 6060756,
+      "clips": [
+        "Feed",
+        "Curl",
+        "Crawl",
+        "Swim",
+        "Fist"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "64acac79250680b4c728fc4805ccc38b916007744e77bdb212318df278a8bffe",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-31/feather-star-v1.webp",
+      "thumbnailBytes": 33878,
+      "thumbnailSha256": "fcdb87368ec229a09ca1c183149dda426fc1f85e0290d39647aa91fe2012cd89",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-31/feather-star-v1-lod2.glb",
+      "version": 1
     },
     "fire-star": {
       "archiveSHA256": "660091cc54751378e80dffb341ad9527ee82e19376dbc430ea99aec9132f7c64",
@@ -298,6 +693,144 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/garden-eel-v3-lod2.glb",
       "version": 3
     },
+    "garibaldi": {
+      "archiveSHA256": "503f6fe7effd242f6fd140db341ee65f7ad8251cc2a0c99c44413f3c1cf23f87",
+      "bytes": 3261232,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Pick",
+        "Guard",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "ede4a78e9b07e96616d8e9d22b94130719fa0d72f1f7007c90a3be471d71bb33",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-67/garibaldi-v10.webp",
+      "thumbnailBytes": 31148,
+      "thumbnailSha256": "3eedee22da4ba2450653859ba34f9d3b359779fc3a7845bf34e19d2880acaec0",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-67/garibaldi-v10-lod2.glb",
+      "version": 10
+    },
+    "giant-clam": {
+      "archiveSHA256": "1414f4c14777d9c6ff18b105749866056e525110b9364fea92b772723a064b37",
+      "bytes": 19173480,
+      "clips": [
+        "IdleBask",
+        "EdgeTwitch",
+        "ShadowFlint",
+        "ShadowDeep",
+        "ValveClap",
+        "NightRest",
+        "DawnOpen"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "ed9bb12b2d1fa68a5e9df5a71055d0a81dda0e715512ad810d5d96b3e831951a",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-57/giant-clam-v1.webp",
+      "thumbnailBytes": 35820,
+      "thumbnailSha256": "b1edd4ab10e79ccebdcc4a8c2f7bfe5617615827a1f7fd5fbcd94c0835afdf38",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-57/giant-clam-v1-lod2.glb",
+      "version": 1
+    },
+    "giant-isopod": {
+      "archiveSHA256": "fec32e86f4586fe392dab233f3a35265661f1f2a8b173e8cc60c2a75d2fec72d",
+      "bytes": 9958128,
+      "clips": [
+        "Rest",
+        "Walk",
+        "Feed",
+        "TakeOff",
+        "Swim",
+        "SwimBack",
+        "Land",
+        "Curl"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "7f5c959ad3e753879afbfdd678fa27c4bcf98e5c9b6ddd39eb2be72d80816123",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-36/giant-isopod-v5.webp",
+      "thumbnailBytes": 22258,
+      "thumbnailSha256": "16d45e0aebe724b5c64e2eb0eafbe73802f82c54c9ac9a381a3ead04fe3309b3",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-36/giant-isopod-v5-lod2.glb",
+      "version": 5
+    },
+    "giant-kelp": {
+      "allPrimaryMembers": [
+        "giant-kelp-lod2.glb",
+        "giant-kelp-frond-lod2.glb",
+        "giant-kelp-plant-7m8-a-lod2.glb"
+      ],
+      "archiveSHA256": "696b9f950f6e65a00f16b058f0422557261efaa74a59892b8e920da14f64f977",
+      "assetKind": "MULTI_VARIANT_SPECIES",
+      "bytes": 5887088,
+      "clips": [
+        "Sway"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "representativeMember": "giant-kelp-lod2.glb",
+      "representativeSubject": "Canonical giant kelp",
+      "selectedLod": 2,
+      "sha256": "5b6ef9702454a6e0ae0fdfb0398cf553689e61e90c4c494b077fa91cd9c33036",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-75/giant-kelp-v11.webp",
+      "thumbnailBytes": 16504,
+      "thumbnailSha256": "6cb5f57336cb11370a43a41a3250fb048b5dcbde7bfab0ac774f7e0a4cbcf2dd",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-75/giant-kelp-v11-lod2.glb",
+      "version": 11
+    },
+    "giant-kelpfish": {
+      "archiveSHA256": "06d8f443896ddfe9358ef7d5df40636a9d5be612788e79eb5cf4a6e2efdd0b8c",
+      "bytes": 4523036,
+      "clips": [
+        "Hang",
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Strike",
+        "Dart",
+        "Dash",
+        "Guard"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "2c51b615a320b84e1e569112547071e3553b7e837c71fca3965f39dd4d7949f7",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6.webp",
+      "thumbnailBytes": 23554,
+      "thumbnailSha256": "cd336a69226525942b06fcd7fda31c868d663de184d9ffbf8e91d8c4fea3dd8e",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6-lod2.glb",
+      "version": 6
+    },
+    "giant-pacific-octopus": {
+      "archiveSHA256": "a5530f851dab915275e0d79dfc7d651696842bfa59810023a76e3bec38535d5f",
+      "bytes": 43507376,
+      "clips": [
+        "Rest",
+        "Crawl",
+        "Reach",
+        "Glass",
+        "Jet",
+        "Turn",
+        "Papillae",
+        "Explore",
+        "Groom",
+        "Pounce",
+        "Climb",
+        "Den",
+        "Alarm",
+        "Sleep"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "9624fc34852a17b17906b0cafe94b4d5cf0a6b2f58485d5d03f3bf410207670f",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-79/giant-pacific-octopus-v11.webp",
+      "thumbnailBytes": 22952,
+      "thumbnailSha256": "fb1ffd62ec5f745727917a843d139d35e2052dfc6fc20a08ebfcd3641dacdaed",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-79/giant-pacific-octopus-v11-lod2.glb",
+      "version": 11
+    },
     "giant-sea-bass": {
       "archiveSHA256": "7cc0c1710daf0a6949d8c49a13f48118faa8ac58b992d1dd28ab8be2e88dcf47",
       "bytes": 4013440,
@@ -318,6 +851,25 @@
       "thumbnailSha256": "1f9a2b3096b621ba2f1e3e582191d4e21d3fcd9d48dd311742fbd6894f2a5071",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4-lod2.glb",
       "version": 4
+    },
+    "glowing-sea-cucumber": {
+      "archiveSHA256": "7feea3ae3d1354ef57a1debb83b3e5155a6c93bb2013ed61de2dd6783f2d8d7b",
+      "bytes": 14292172,
+      "clips": [
+        "Walk",
+        "Feed",
+        "Rest",
+        "LiftHead",
+        "BiolumFlash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "a7f48084d784a414dd0b703b5de3a1481a9d052aed6930bdabe53c98e01caaba",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-47/glowing-sea-cucumber-v1.webp",
+      "thumbnailBytes": 19418,
+      "thumbnailSha256": "b902196f102f22150cab9191b3bf5d6a56325ca7a176d89ba9d0d90b4d6fa258",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-47/glowing-sea-cucumber-v1-lod2.glb",
+      "version": 1
     },
     "green-anemone": {
       "archiveSHA256": "a6cc979d3aae013e53eeeeb7e558a7229c98f55fb0950341c1aa6e8417a21431",
@@ -399,6 +951,25 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/hammerhead-shark-v12-lod2.glb",
       "version": 12
     },
+    "hermit-crab": {
+      "archiveSHA256": "77f6fbac27526523d391a503083b79ed3f4ed30989cbefd9a017c870a6ad76de",
+      "bytes": 5654644,
+      "clips": [
+        "Rest",
+        "WalkForward",
+        "FeedGraze",
+        "RetractClose",
+        "PeekEmerge"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "006815560a4f0df94c43cfe89b421302e930d7a75673f195017b498e772a969e",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-33/hermit-crab-v1.webp",
+      "thumbnailBytes": 23780,
+      "thumbnailSha256": "7f5140da87a70631f53fbc6d9b6bd4ab74d63b36a0e8899cdb4f6cdf21b4a4ec",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-33/hermit-crab-v1-lod2.glb",
+      "version": 1
+    },
     "horn-shark": {
       "archiveSHA256": "6f1767815b71cab6a9b7603891337f44002d433f7fd1bf87c2804de2e801643f",
       "bytes": 5843268,
@@ -438,6 +1009,70 @@
       "thumbnailBytes": 8436,
       "thumbnailSha256": "3d9df1acec5e448bcc81036c2399e8bdd156e4474e23426c1f320af75ac7cdc3",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1-lod2.glb",
+      "version": 1
+    },
+    "humpback-whale": {
+      "archiveSHA256": "c55d984e73abb0985ebba93af13fb26fe70b90603524587858c9f750f9e27dba",
+      "bytes": 3198048,
+      "clips": [
+        "Cruise",
+        "Glide",
+        "TurnLeft",
+        "TurnRight",
+        "Breath",
+        "Dive",
+        "Roll",
+        "Breach"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "6edd734c2d2f391935109923a264aa2f09bbf77a789a695cc7642fc617ebbc3d",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-21/humpback-whale-v1.webp",
+      "thumbnailBytes": 14870,
+      "thumbnailSha256": "3515a865dadb11a8aab776870c28badec7372ca00a1830cfa6cae74d330982bf",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-21/humpback-whale-v1-lod2.glb",
+      "version": 1
+    },
+    "japanese-armorhead": {
+      "archiveSHA256": "01872acd05cf928a57d48aeed0efdbc325e7d65b7071a3c200d8034fb14713df",
+      "bytes": 3524564,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Guard",
+        "Pick",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "5dc6a8a4ddfe62c54a909a1479e603b5f6759cc4092f4bda3f28aa086b703049",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-22/japanese-armorhead-v1.webp",
+      "thumbnailBytes": 25560,
+      "thumbnailSha256": "76404991a4e25c09d022cdf0f0b6e130f650f53da4d59870757a9a335fa3ab3d",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-22/japanese-armorhead-v1-lod2.glb",
+      "version": 1
+    },
+    "japanese-porcupine-crab": {
+      "archiveSHA256": "87c55f872e6a7f40e3a872a2247d35712b233e02415e38d1b82b7ceda575ca6f",
+      "bytes": 9921140,
+      "clips": [
+        "Rest",
+        "WalkForward",
+        "WalkLeft",
+        "WalkRight",
+        "Pick",
+        "RaiseClaws",
+        "Tuck"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "ae9fbb0978603031ada0bdb196d52cdb0fe867b42a406fa91bc1902dcdee9636",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-42/japanese-porcupine-crab-v1.webp",
+      "thumbnailBytes": 41212,
+      "thumbnailSha256": "d41b6e9fe2ee26d21fd4c68866ecb0c52d525b525a494ce006e8fac4721fdb4e",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-42/japanese-porcupine-crab-v1-lod2.glb",
       "version": 1
     },
     "japanese-spider-crab": {
@@ -480,6 +1115,66 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/jeweled-top-snail-v7-lod2.glb",
       "version": 7
     },
+    "kelp-bass": {
+      "archiveSHA256": "60ba72e3c86d2e12cc5446959fb121585afbbfff500b54bfa12955ce06facf59",
+      "bytes": 3334124,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Dash",
+        "Gulp"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "086ba13e54603624ef96c4ebd84a11ed8c8bbe1bbd4bbbfc6181d9beeff5400c",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-71/kelp-bass-v5.webp",
+      "thumbnailBytes": 37572,
+      "thumbnailSha256": "c102186ef038a1554a06a5c3a1079b427bb8ffb4b6ebd4e8e69f640c42ac3566",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-71/kelp-bass-v5-lod2.glb",
+      "version": 5
+    },
+    "kelp-pipefish": {
+      "archiveSHA256": "bba8af12b5ce50efe2657c196ab404bf7d5ae232a2356b6e253feb76dc2653ea",
+      "bytes": 3416548,
+      "clips": [
+        "Hover",
+        "Glide",
+        "Look",
+        "Snap",
+        "Turn"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "8acb55b3cc7c941508c7ce66f9b034601202c2e61fcdb221bcbf1363580c26ee",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5.webp",
+      "thumbnailBytes": 11832,
+      "thumbnailSha256": "3ad9269503d5cb51431eed6b4a52cea88c298cb7c8774e89f00bf1fefd2ac55f",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5-lod2.glb",
+      "version": 5
+    },
+    "leaping-blenny": {
+      "archiveSHA256": "b830e15b6e0da349fe27432383782580ae969453aad3f627f24869b4e1496ab7",
+      "bytes": 3338200,
+      "clips": [
+        "Sit",
+        "HopLeft",
+        "HopRight",
+        "Jump",
+        "Walk",
+        "Display",
+        "Graze"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "d80b9915e5c1e73f8c7e13360895b34133c475fd28b1b21abcc18f514dbee9d9",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4.webp",
+      "thumbnailBytes": 22482,
+      "thumbnailSha256": "c1c550d70739f63962b0c1f11f691fa0f96e766c93f424d1ccda792d863280e8",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4-lod2.glb",
+      "version": 4
+    },
     "leopard-shark": {
       "archiveSHA256": "7d40e114dfa6759329f5e3fde73523c403b15f7b96f2d5fdc49b89fe683e8460",
       "bytes": 4624392,
@@ -503,6 +1198,50 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3-lod2.glb",
       "version": 3
     },
+    "lobed-comb-jelly": {
+      "archiveSHA256": "73cdad945dba022b61c9a96da287d75c396d3b74e9e13968312e289defe290f8",
+      "bytes": 8724660,
+      "clips": [
+        "Drift",
+        "Turn",
+        "Close"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "09faa16159c038dcb81bee25f85710c5d0e73353c7e9d3e2dbb4fc319b7bc683",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8.webp",
+      "thumbnailBytes": 12348,
+      "thumbnailSha256": "efdf1d952fb79bd636a347192300e76e0760f97c9832e379bbb7f90a5b097931",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8-lod2.glb",
+      "version": 8
+    },
+    "long-beaked-common-dolphin": {
+      "archiveSHA256": "b08e7a878c2a52ca0368c7d96395ed32b4f587cbbba17e1e1d0ac360ba967d3d",
+      "bytes": 2326124,
+      "clips": [
+        "Cruise",
+        "SwimFast",
+        "SlowGlide",
+        "BowRide",
+        "QuickStart",
+        "Burst",
+        "PorpoiseLeap",
+        "Breath",
+        "TurnLeft",
+        "TurnRight",
+        "PodPairA",
+        "PodPairB",
+        "Snap"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "da111b7855d111180348394ee28b02aedcaff3e07d599b63f4dd26c8ff71879b",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1.webp",
+      "thumbnailBytes": 8998,
+      "thumbnailSha256": "b9e381e86db471e71f5e0aa7ce8e50d26ee5cfe3d0317fe68aebdfc6d4af7d3d",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1-lod2.glb",
+      "version": 1
+    },
     "long-mouth-jelly": {
       "archiveSHA256": "c29fe354ee20b05daaa032261daeaa7502446d952006fa692f911418b0e7d2da",
       "bytes": 9318488,
@@ -521,6 +1260,29 @@
       "thumbnailBytes": 7404,
       "thumbnailSha256": "53aab9f44a42422747326509a4ff4dcbb7de6093efc834b9d10d105c84dc8bd3",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1-lod2.glb",
+      "version": 1
+    },
+    "longspine-thornyhead": {
+      "archiveSHA256": "949971d3687c5198824b0e3ca475168278c470fd69ec054225b4af296d07368c",
+      "bytes": 4915288,
+      "clips": [
+        "Rest",
+        "Alert",
+        "Hop",
+        "Swim",
+        "SwimLoop",
+        "Burst",
+        "Snap",
+        "TurnLeft",
+        "TurnRight"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "4ff07a70a1d763fabee34ba3ddde8dc9a6aadfeafde95e386589d6be3b562d7b",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1.webp",
+      "thumbnailBytes": 36650,
+      "thumbnailSha256": "80131218c0d47683db448a845afc1c1adb6cf7b881e2cee26991f969e79d2150",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-26/longspine-thornyhead-v1-lod2.glb",
       "version": 1
     },
     "lumpfish": {
@@ -566,6 +1328,27 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5-lod2.glb",
       "version": 5
     },
+    "melibe": {
+      "archiveSHA256": "a203fe596c55e7a8b2ae64a47af68f095dc4cb27d3ff17692594c8971c7c9715",
+      "bytes": 18014212,
+      "clips": [
+        "Rest",
+        "Feed",
+        "Swim",
+        "TakeOff",
+        "Land",
+        "Crawl",
+        "Sweep"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "66691ea8863b7172fee124f1f24263ff285a3387f14237d44f03db5aaf9cfc53",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.webp",
+      "thumbnailBytes": 35406,
+      "thumbnailSha256": "a1201753766330196cfc9597349c95e03c36afa06b72ccc1a749143e95c3fa81",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4-lod2.glb",
+      "version": 4
+    },
     "monkeyface-prickleback": {
       "archiveSHA256": "85169a4ff5bbbbafa2a8657b403aafcdda450978641b83d3a8cd16fdf3dd8a25",
       "bytes": 7524520,
@@ -591,6 +1374,42 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5-lod2.glb",
       "version": 5
     },
+    "moon-jelly": {
+      "archiveSHA256": "5fb314670834f1f0a019358cd27b4888f2ee13440ef74c628685561571e7ef1b",
+      "bytes": 7720204,
+      "clips": [
+        "Pulse",
+        "Drift",
+        "Turn"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "db7d0c369c60a45051f899eb3e34eecd6f5107c5e52444e8b898d6ff807e14e9",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.webp",
+      "thumbnailBytes": 27838,
+      "thumbnailSha256": "0d09d9d9ff803f94435cc02bf3b73187bec2c8bd2ee089f8917beaf1ed6833b9",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8-lod2.glb",
+      "version": 8
+    },
+    "mushroom-soft-coral": {
+      "archiveSHA256": "a455614f2ae194517acc03c913e2b9cc442408d865fdb6de7980a3c76a485421",
+      "bytes": 15625376,
+      "clips": [
+        "Idle",
+        "Feed",
+        "Close",
+        "Closed",
+        "Open"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "c470645b44bba55877811c76d5f18d611653a2d16c804dab8021062b023f3ffe",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-35/mushroom-soft-coral-v1.webp",
+      "thumbnailBytes": 33094,
+      "thumbnailSha256": "7e1c72a5e12f3acba50e568ea5b92973ba5e481cc3bffaf7008b8213c40446f0",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-35/mushroom-soft-coral-v1-lod2.glb",
+      "version": 1
+    },
     "northern-anchovy": {
       "archiveSHA256": "4c6f957c71f395aa21fba7a64dc33a97a04859d3b6d27852448721956b39291e",
       "bytes": 2500736,
@@ -611,6 +1430,30 @@
       "thumbnailSha256": "5f60ee732e0334f624069b058e36f0fde4ef373cd5fcb367a4ba0065e80a9aac",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8-lod2.glb",
       "version": 8
+    },
+    "orca": {
+      "archiveSHA256": "620f5893972534434e990c3da3bbe911514ad6e599b9adee868fbabf5dff9857",
+      "bytes": 3261196,
+      "clips": [
+        "Cruise",
+        "SwimFast",
+        "Glide",
+        "Breath",
+        "Spyhop",
+        "TailSlap",
+        "Roll",
+        "TurnLeft",
+        "TurnRight",
+        "Gape"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "936e7002d8869155c9e98fbe40fc97d8bf40d9160a4386f039e3d302af8e0a17",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-19/orca-v1.webp",
+      "thumbnailBytes": 9464,
+      "thumbnailSha256": "945fd7603b240e19858b000e6a185cb1fbdc778498b678da2f827f662cc39c09",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-19/orca-v1-lod2.glb",
+      "version": 1
     },
     "pacific-angel-shark": {
       "archiveSHA256": "f4620fceeb195ae0236a384b1da032e47d65182a1612314ba7d7b4720d0a9ca9",
@@ -652,6 +1495,25 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2-lod2.glb",
       "version": 2
     },
+    "pacific-hagfish": {
+      "archiveSHA256": "5eedd19d24e23a58452ae76979d7d9ab7114648567b565beefba2f111da08c3d",
+      "bytes": 9004632,
+      "clips": [
+        "BurrowIn",
+        "KnotWipe",
+        "RestCoil",
+        "SlimeBurst",
+        "SwimSlow"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "a69abb008ef85844addb0741212a6569770b07634d6a1b8b48012a68ca0a21e8",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.webp",
+      "thumbnailBytes": 9734,
+      "thumbnailSha256": "ddd0f390ab0795dcdf084a6beb8ceaa19d2db3205233aef5225e0a061660d007",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1-lod2.glb",
+      "version": 1
+    },
     "pacific-sand-crab": {
       "archiveSHA256": "5e45c0ee48ac83765c87bcb76485c3a8ad947ac6c014956f6498559be1a79a36",
       "bytes": 4558496,
@@ -692,6 +1554,28 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/pelagic-stingray-v3-lod2.glb",
       "version": 3
     },
+    "porcelain-crab": {
+      "archiveSHA256": "72058073b3c601c75b4c540120f9b57cc24d5fdadee6806e0d9afe64ed65bc28",
+      "bytes": 5537812,
+      "clips": [
+        "Rest",
+        "FeedFans",
+        "ScuttleBack",
+        "ScuttleLeft",
+        "ScuttleRight",
+        "SqueezeFlat",
+        "ClawDisplay",
+        "TailFlip"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "0dde4565d748c1604110bfe1d8bfc0bf3c0715161eb4a6a75990d529b959190f",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-27/porcelain-crab-v1.webp",
+      "thumbnailBytes": 21350,
+      "thumbnailSha256": "60395d59c430d89b5e133d6f0b04435e1043088434faf92ec663745178cffa5c",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-27/porcelain-crab-v1-lod2.glb",
+      "version": 1
+    },
     "purple-striped-jelly": {
       "archiveSHA256": "ee8daede5aef5568b3634262acca6d2d9a7ec1186e8d5299325af7a618a42d81",
       "bytes": 9385240,
@@ -709,6 +1593,49 @@
       "thumbnailSha256": "f2980986f2fad8eba9cb8bc59906cf94fe1d4f49ba168ea6eba5afa5a9f9a79c",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7-lod2.glb",
       "version": 7
+    },
+    "red-abalone": {
+      "archiveSHA256": "cdcc9c1a44f770897c2be6fab26ae23fc6f98d81971b4459f4288d8943a2c42a",
+      "bytes": 16598344,
+      "clips": [
+        "Rest",
+        "Creep",
+        "ClampDown",
+        "ClampIdle",
+        "TrapKelp",
+        "SurgeTurn"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "9f0812989967882146432f3b233025eb1bca8addf8d3cfa51fe2b49fc4d54e76",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-58/red-abalone-v1.webp",
+      "thumbnailBytes": 38640,
+      "thumbnailSha256": "d95dec4ebc85e4e8fe96b5f860896491b869c1c253bf6b09eb05e62737fd11f3",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-58/red-abalone-v1-lod2.glb",
+      "version": 1
+    },
+    "red-octopus": {
+      "archiveSHA256": "fc925ef04e8ddac3807a00d2f1c8c46ecfb61284fac04322e89a211322e70583",
+      "bytes": 23147956,
+      "clips": [
+        "Rest",
+        "Crawl",
+        "Reach",
+        "Glass",
+        "Jet",
+        "Turn",
+        "SkinRaise",
+        "Groom",
+        "DenPeek"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "6187b0befac6dcd267b6ca594abc3a40ab9d70f28d9bba934be93121fd4aa1e7",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-55/red-octopus-v10.webp",
+      "thumbnailBytes": 22994,
+      "thumbnailSha256": "cd5e07da603be446544168869811650608f30c7f32f9cda87c76672479a2ac9b",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-55/red-octopus-v10-lod2.glb",
+      "version": 10
     },
     "red-phalarope": {
       "archiveSHA256": "102ad3b3c518aae838c70399f358a99699287c09d6c152e4387a467193ae90e8",
@@ -756,6 +1683,147 @@
       "thumbnailSha256": "961f03650c16e31ad722cbaddb5bd1b0270f968ffa310b1b7000aef350e818b8",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/ribbontail-ray-v6-lod2.glb",
       "version": 6
+    },
+    "rissos-dolphin": {
+      "archiveSHA256": "b61815b88e699d32d3ed4530a2733c05e2bd6457a097e46584d743189ac49bde",
+      "bytes": 3283684,
+      "clips": [
+        "Cruise",
+        "SlowRest",
+        "Glide",
+        "TurnLeft",
+        "TurnRight",
+        "Breath",
+        "SpyHop",
+        "TailSlap",
+        "LeapSide",
+        "HeadStand",
+        "DeepDive",
+        "SquidSuction"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "89488b96e313dc1257a62147de9fe9fd6fbb6adff80db6cadd8c2dd05e09ed29",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-17/rissos-dolphin-v1.webp",
+      "thumbnailBytes": 16638,
+      "thumbnailSha256": "fdd7b4ba0ef2afe9ef4107c351ff2916e2f588d5e41a40f909ef76a7b3a596bd",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-17/rissos-dolphin-v1-lod2.glb",
+      "version": 1
+    },
+    "rosy-rockfish": {
+      "archiveSHA256": "20f78cd4ffbbc1f4f07ae2f60294236f09461fdbd7d5217b8efa6bf68cf1d180",
+      "bytes": 4505856,
+      "clips": [
+        "Hover",
+        "Rest",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Guard",
+        "Gulp",
+        "Burst",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "4cc0a827d5ed5f04d385d5ab0a6692175189e713beaab5d37ca1f3d061156bf0",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-65/rosy-rockfish-v5.webp",
+      "thumbnailBytes": 41418,
+      "thumbnailSha256": "28316ef212d90fbac0c2cfa91d6b98fbd5cf2f28172271245c31754392f8ba2e",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-65/rosy-rockfish-v5-lod2.glb",
+      "version": 5
+    },
+    "ruddy-turnstone": {
+      "archiveSHA256": "95bbd90e2121eddedc6232436e21cb4d053416ccb94ec6dd9fb528fa372fa06d",
+      "bytes": 11348708,
+      "clips": [
+        "Stand",
+        "Walk",
+        "Run",
+        "RunStop",
+        "Peck",
+        "FlipStone",
+        "TossWeed",
+        "Preen",
+        "WingStretch"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "49e737965b25db4c5f3fceacabf53379c8ffb734ce6b6331615cf14c551e1a1f",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-48/ruddy-turnstone-v9.webp",
+      "thumbnailBytes": 21730,
+      "thumbnailSha256": "5ca0233bd87990cd73c6229aba86c7532d862fa0806a30b1ee9406ef8a84ef56",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-48/ruddy-turnstone-v9-lod2.glb",
+      "version": 9
+    },
+    "sablefish": {
+      "archiveSHA256": "4e78860f3e882760fd79bf21f00f4d71f54ad386da0187dbb99b11d3ef343244",
+      "bytes": 4402348,
+      "clips": [
+        "Cruise",
+        "Glide",
+        "SearchFloor",
+        "Rest",
+        "Descend",
+        "TurnLeft",
+        "TurnRight",
+        "Burst",
+        "Strike"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "7d124d0a81685e17099c3e6cb1e3262bb68f422fafd026f3d766a5e05fc4bf54",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-24/sablefish-v13.webp",
+      "thumbnailBytes": 19012,
+      "thumbnailSha256": "cbb256c28d1f93d2e492c6176741493176aa134c46c404e994961b9eb97684c7",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-24/sablefish-v13-lod2.glb",
+      "version": 13
+    },
+    "salmon-snailfish": {
+      "archiveSHA256": "120585303f356acfc6545822f47dc2c5f6714cf5ea405ee6b847922992504175",
+      "bytes": 4450912,
+      "clips": [
+        "ForageHover",
+        "Cruise",
+        "Hold",
+        "SmallLift",
+        "CurlUp",
+        "RestCurl",
+        "Drift",
+        "FeedStrike",
+        "TurnLeft",
+        "TurnRight"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "dc84f85333afd03921f31335adc362caf6c94eec6e4a8a9156af3b15dfba4736",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1.webp",
+      "thumbnailBytes": 15480,
+      "thumbnailSha256": "c82c55cf8e0c9472ad5724361f0cb8fc13ab132f066e33d58e10da2f8228a25e",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1-lod2.glb",
+      "version": 1
+    },
+    "sea-angel": {
+      "archiveSHA256": "87f85c162def6514113295edf07c240fc5085059fb10f92ae97186aa873b124e",
+      "bytes": 11145000,
+      "clips": [
+        "Hover",
+        "SwimUp",
+        "Sink",
+        "TurnLeft",
+        "TurnRight",
+        "Strike",
+        "Feed",
+        "ConesIn"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "69473371f76ba46787bd24ce1fa887b16cade9c767cbb15356393a9a003bc30a",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-46/sea-angel-v1.webp",
+      "thumbnailBytes": 19820,
+      "thumbnailSha256": "f065c21a1b58ea900b4512b5562293af588ab473f59368686c11b1e84df0c057",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-46/sea-angel-v1-lod2.glb",
+      "version": 1
     },
     "sea-hare": {
       "archiveSHA256": "cc54ed90b63552b8aa9c33c1572a4a5e026053593a45c56d3e9ee8b3cabe3b80",
@@ -846,6 +1914,48 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/sea-otter-v10-lod2.glb",
       "version": 10
     },
+    "sea-pen": {
+      "archiveSHA256": "588249300820ba40c6a6a2de7ab0252e1c62340cd44d39b0e564f02fbbeed949",
+      "bytes": 12766984,
+      "clips": [
+        "IdleSway",
+        "CurrentBend",
+        "Turn",
+        "Touch",
+        "Retract",
+        "Emerge"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "02759957f8fe1f077eb1feb1a127f6f610547c2062d2d6b11bd11a829d6fc4e0",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1.webp",
+      "thumbnailBytes": 11628,
+      "thumbnailSha256": "74fedc0c9fbeb82df492f934cfc195311a321e7d31d1e03b9f2767192c1a96de",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1-lod2.glb",
+      "version": 1
+    },
+    "sea-spider": {
+      "archiveSHA256": "e7998704c03bba2e791f08d018d79b604b95ad77f74efaed9217a9b94c191bcb",
+      "bytes": 14258924,
+      "clips": [
+        "Rest",
+        "WalkForward",
+        "WalkTurnLeft",
+        "WalkTurnRight",
+        "Probe",
+        "Feed",
+        "Groom",
+        "DriftSwim"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "5e99de03e62e44428be24542beecc2adada2e1f51d1a77d5760efc0d03acad10",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-37/sea-spider-v1.webp",
+      "thumbnailBytes": 17886,
+      "thumbnailSha256": "b4b6a0d1ac9c0d8d4d9b739aaa0e81bcef4ae86687424586add1515f1415c57a",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-37/sea-spider-v1-lod2.glb",
+      "version": 1
+    },
     "seahorse": {
       "archiveSHA256": "cb8188758052d78137e3d3d4ebec1a571a5e35574db9166921d054fdce302ee6",
       "bytes": 7015900,
@@ -889,6 +1999,72 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/senorita-v5-lod2.glb",
       "version": 5
     },
+    "sevengill-shark": {
+      "archiveSHA256": "929b7e3fcd4d71102ae2af9d5b4460248720b2a5e7bebd218e4782b7a154c19c",
+      "bytes": 6516500,
+      "clips": [
+        "Cruise",
+        "Glide",
+        "TurnLeft",
+        "TurnRight",
+        "UTurnLeft",
+        "UTurnRight",
+        "Breathe",
+        "Pass",
+        "Rush",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "279427971fb19a3d208b180c552dc853d6c21dff19365eafa20e5b517d6703ec",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-32/sevengill-shark-v9.webp",
+      "thumbnailBytes": 12900,
+      "thumbnailSha256": "c398da9f4902d048d8aab5337556b34525f43022fa30aa1788e99c14a5a78be3",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-32/sevengill-shark-v9-lod2.glb",
+      "version": 9
+    },
+    "sheephead": {
+      "archiveSHA256": "2b775eccf5ca8815c8d19d58084b7ee41ee626e6808ee2f1ed80dd72b758fada",
+      "bytes": 3548584,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Pick",
+        "Guard",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "ad12c9d28fba75e7f794cfce4b569232d45b06171ff117c9412970df4fd48364",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-73/sheephead-v7.webp",
+      "thumbnailBytes": 29714,
+      "thumbnailSha256": "f7b82cf7840befffba74b57cace0a964c0a5047463ece987524cec44dd83b1e8",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-73/sheephead-v7-lod2.glb",
+      "version": 7
+    },
+    "shiner-surfperch": {
+      "archiveSHA256": "8cecc495e59b9857bb5d21ca78b5bcfdf3442c99881a8173385be161a54f591c",
+      "bytes": 2599664,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "CruiseFast",
+        "TurnLeft",
+        "TurnRight",
+        "Pick",
+        "Dash"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "e47aa15a299061f9db6017dd70a6ebe0137cf71c37f5fb50fd4092fb90661e79",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8.webp",
+      "thumbnailBytes": 32380,
+      "thumbnailSha256": "85c5081cfac4d069a0f0649df0a70e975ae7623612e8c61a0340046901e7814c",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8-lod2.glb",
+      "version": 8
+    },
     "shortspine-thornyhead": {
       "archiveSHA256": "36da101e18e71097620d4f3165a3946838df3b9f058b636f72e9d42ab5715ab9",
       "bytes": 4380120,
@@ -910,6 +2086,28 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8-lod2.glb",
       "version": 8
     },
+    "shovelnose-guitarfish": {
+      "archiveSHA256": "238a61b68abfb1607e41ff8b931b50c22b5aca010b44f85175f4142b97ae69c2",
+      "bytes": 4057140,
+      "clips": [
+        "Cruise",
+        "TurnLeft",
+        "TurnRight",
+        "Rest",
+        "Settle",
+        "Bury",
+        "Buried",
+        "Feed"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "a981467a4104ea56c340d07609c1638644f571ce2ba37bb3ccefef0846fbe22d",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-70/shovelnose-guitarfish-v12.webp",
+      "thumbnailBytes": 14124,
+      "thumbnailSha256": "08a4346773f010a4aca9214df15c05a26db4ade4454eebd4f4d90f805694f5f5",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-70/shovelnose-guitarfish-v12-lod2.glb",
+      "version": 12
+    },
     "snow-globe-jelly": {
       "archiveSHA256": "cd02c9965117eeafd31563e538a7fca0a9bdba3ed4ab06cd6881af4abd4672a1",
       "bytes": 9262896,
@@ -928,6 +2126,28 @@
       "thumbnailSha256": "84bf3c5b74545974998e7d28d37a16867e384f747d9c2723f92506474f7ab9ca",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2-lod2.glb",
       "version": 2
+    },
+    "snowy-plover": {
+      "archiveSHA256": "ba590b04241e4281a3ca24158e943a603250ecb8ff507aee1e1dc5cd40bbec8e",
+      "bytes": 8351364,
+      "clips": [
+        "Stand",
+        "Walk",
+        "Run",
+        "RunStopPeck",
+        "FootTremble",
+        "Preen",
+        "WingStretch",
+        "Crouch"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "813349141f9cd9db11e451783b6a6fd8fa76c418dd84d016fd6481d48bb4f313",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-41/snowy-plover-v7.webp",
+      "thumbnailBytes": 19764,
+      "thumbnailSha256": "7e76ba4aba3c2850a5b63a2c15a93f9263c61f59e4f8df706be80c0d7ef64be4",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-41/snowy-plover-v7-lod2.glb",
+      "version": 7
     },
     "southern-stingray": {
       "archiveSHA256": "60fef9666d720a7f62f8e2f5a8fe7a852da19b18000756e2da5a43051d5dd9bd",
@@ -997,6 +2217,46 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11-lod2.glb",
       "version": 11
     },
+    "spot-prawn": {
+      "archiveSHA256": "ed71886f8a9dcae2a49783a65605756d29368146b5c145316b0bc22fd29d6d74",
+      "bytes": 7646988,
+      "clips": [
+        "RestPerch",
+        "Walk",
+        "WalkTurn",
+        "FeedPick",
+        "SwimCruise",
+        "Groom",
+        "TailFlip"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "fe9bd0e7127a8489b5ee94d3a2bae7c7fd5b7218247310649f47329352256177",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1.webp",
+      "thumbnailBytes": 13618,
+      "thumbnailSha256": "fac367673f4b9886d7f4edc10edc4bb6aa6b7c8a2ff72acc1b504976bca66ef7",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1-lod2.glb",
+      "version": 1
+    },
+    "staghorn-coral": {
+      "archiveSHA256": "0de1e37bab9b45dc38b48e49ff92620a33472e3c9638d5507a4fe60125bb49d1",
+      "bytes": 5707948,
+      "clips": [
+        "DayIdle",
+        "DuskOpen",
+        "NightFeed",
+        "TouchWave",
+        "DawnClose"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "ce92c8fdfd3eb07d0d3243f8fa06a9b79a51a189b735510c2167eaf28b7740f5",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-23/staghorn-coral-v1.webp",
+      "thumbnailBytes": 45942,
+      "thumbnailSha256": "17f455d80c5212ea484fdc8085331b6288139ddca236f8c6fb45d1821d57e5da",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-23/staghorn-coral-v1-lod2.glb",
+      "version": 1
+    },
     "sunflower-star": {
       "archiveSHA256": "73b96ed24a5655c01f3318aad1093c93dc46aec4b34561fe83534cffbf27eaed",
       "bytes": 16100876,
@@ -1038,6 +2298,76 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5-lod2.glb",
       "version": 5
     },
+    "tidepool-snails": {
+      "allPrimaryMembers": [
+        "brown-turban-snail-lod2.glb",
+        "hooked-slipper-snail-lod2.glb",
+        "rough-limpet-lod2.glb"
+      ],
+      "archiveSHA256": "d588966a44afe1a9bae393bb2fcffbd3809125ed43a1c4dc7156f595b7930679",
+      "assetKind": "MULTI_SPECIES_GROUP",
+      "bytes": 13405200,
+      "clips": [
+        "Crawl",
+        "PullIn",
+        "ComeOut",
+        "TurnUpright"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "representativeMember": "brown-turban-snail-lod2.glb",
+      "representativeSubject": "Brown turban snail",
+      "selectedLod": 2,
+      "sha256": "342d8307317201f9714d39c3cace17f4a529d7ef57a336f196a1abaee47f303f",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-52/tidepool-snails-v21.webp",
+      "thumbnailBytes": 17174,
+      "thumbnailSha256": "2dff3b77321647b6e0df7c6b7700a2ce9819597271ec89137a5094cbc7ad2ec6",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-52/tidepool-snails-v21-lod2.glb",
+      "version": 21
+    },
+    "topsmelt": {
+      "archiveSHA256": "f7952a82e7ba957b7d3ed7b348562a21353a3f9a27d699be718af3a2d34e333e",
+      "bytes": 3028692,
+      "clips": [
+        "Hover",
+        "Cruise",
+        "CruiseFast",
+        "Glide",
+        "SchoolTurnLeft",
+        "SchoolTurnRight",
+        "Flash",
+        "SurfaceSip",
+        "Pick",
+        "Startle",
+        "Leap"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "d4e428ffc16c27a9ea1b9ed29401dea60c23dba15bc775f4e31d9ca4319ad8ab",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.webp",
+      "thumbnailBytes": 19746,
+      "thumbnailSha256": "35895727e417d1536304ed1bfebdf190eea710b25f66f8833240365d451f1f6a",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5-lod2.glb",
+      "version": 5
+    },
+    "tube-anemone": {
+      "archiveSHA256": "39831aaa4ede3351372bbf169f3f4136af367b7990a7b5456f38e9da339b5ceb",
+      "bytes": 13584420,
+      "clips": [
+        "Sway",
+        "Feed",
+        "Withdraw",
+        "Closed",
+        "Emerge"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "d0fff7e851e1968363babc69307a252b3e99465064baed879063d2b6a1bc6a28",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-34/tube-anemone-v1.webp",
+      "thumbnailBytes": 23140,
+      "thumbnailSha256": "54e84dbf9a05d34dc9c3c57160db8d40ce458fe8317907ab35e6df0da681b23e",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-34/tube-anemone-v1-lod2.glb",
+      "version": 1
+    },
     "tufted-puffin": {
       "archiveSHA256": "0a1951234401f79ecc0e044f5bf8d1e59b1e3a7875f69ad1bf1124655acc9949",
       "bytes": 10752084,
@@ -1058,6 +2388,26 @@
       "thumbnailSha256": "5c325bb396d52a138404975a827e39f8e6c306f44070be0301277ff6422cbf75",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10-lod2.glb",
       "version": 10
+    },
+    "warty-sea-cucumber": {
+      "archiveSHA256": "40942856b8d298fa27b53ec422e1eb877fd0a0924ea5ddba4621b50957c0708c",
+      "bytes": 17985284,
+      "clips": [
+        "Rest",
+        "Creep",
+        "Feed",
+        "Contract",
+        "LiftHead",
+        "OnRock"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "selectedLod": 2,
+      "sha256": "a62503348c78f495bb0fefd1cc8154c2ef1f55c0b89ca8fe08cb33125b940c1b",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.webp",
+      "thumbnailBytes": 31128,
+      "thumbnailSha256": "6d218485ec34006eadb6ec9e0d5db602d9c265ab9566de13159488878e95b218",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24-lod2.glb",
+      "version": 24
     },
     "white-sided-dolphin": {
       "archiveSHA256": "bdb0b8f2f9b1240031ea5abd17f81627c9c84f4031c0f39ff5b3a116bef1955f",
