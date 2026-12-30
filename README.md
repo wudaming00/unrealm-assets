@@ -53,6 +53,8 @@ Every package is versioned. The website draws from this same catalog and updates
 | Aggregating Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip) |
 | Apple Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1.zip) |
 | Basket Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/basket-star-v1.zip) |
+| Bat Star | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/bat-star-v2.zip) |
+| Bay Ghost Shrimp | v1 | 5 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/bay-ghost-shrimp-v1.zip) |
 | Brain Coral | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-51/brain-coral-v1.zip) |
 | Bubblegum Coral | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/bubblegum-coral-v1.zip) |
 | California Mussel | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-83/california-mussel-v3.zip) |
@@ -61,9 +63,11 @@ Every package is versioned. The website draws from this same catalog and updates
 | Decorator Crab | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/decorator-crab-v2.zip) |
 | Deep Sea Cauliflower Coral | v1 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1.zip) |
 | Egg Yolk Jelly | v12 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12.zip) |
+| Fat Innkeeper Worm | v1 | 5 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/fat-innkeeper-worm-v1.zip) |
 | Feather Star | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-31/feather-star-v1.zip) |
 | Fire Star | v3 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-82/fire-star-v3.zip) |
 | Flamboyant Cuttlefish | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-83/flamboyant-cuttlefish-v5.zip) |
+| Fragile Pink Sea Urchin | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/fragile-pink-sea-urchin-v2.zip) |
 | Giant Clam | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-57/giant-clam-v1.zip) |
 | Giant Isopod | v5 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-36/giant-isopod-v5.zip) |
 | Giant Pacific Octopus | v11 | 3 | 14 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-79/giant-pacific-octopus-v11.zip) |
@@ -80,15 +84,19 @@ Every package is versioned. The website draws from this same catalog and updates
 | Moon Jelly | v8 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.zip) |
 | Mushroom Soft Coral | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/mushroom-soft-coral-v2.zip) |
 | Pacific Sand Crab | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip) |
+| Pom Pom Anemone | v3 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/pom-pom-anemone-v3.zip) |
 | Porcelain Crab | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/porcelain-crab-v2.zip) |
+| Purple Sea Urchin | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/purple-sea-urchin-v1.zip) |
 | Purple Striped Jelly | v7 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/purple-striped-jelly-v7.zip) |
 | Red Abalone | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/red-abalone-v2.zip) |
 | Red Octopus | v11 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-82/red-octopus-v11.zip) |
+| Red Sea Fan | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/red-sea-fan-v2.zip) |
 | Sea Angel | v1 | 4 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-46/sea-angel-v1.zip) |
 | Sea Hare | v8 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-81/sea-hare-v8.zip) |
 | Sea Nettle | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-81/sea-nettle-v5.zip) |
 | Sea Pen | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-29/sea-pen-v1.zip) |
 | Sea Spider | v1 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-37/sea-spider-v1.zip) |
+| Skeleton Shrimp | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/skeleton-shrimp-v1.zip) |
 | Snow Globe Jelly | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2.zip) |
 | Spiny King Crab | v11 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip) |
 | Spot Prawn | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-25/spot-prawn-v1.zip) |
@@ -97,7 +105,10 @@ Every package is versioned. The website draws from this same catalog and updates
 | Tidepool Snails | v22 | 9 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/tidepool-snails-v22.zip) |
 | Tube Anemone | v2 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-81/tube-anemone-v2.zip) |
 | Warty Sea Cucumber | v24 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip) |
+| American Dune Grass | v1 | 9 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/american-dune-grass-v1.zip) |
+| Dead Mans Fingers | v2 | 3 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/dead-mans-fingers-v2.zip) |
 | Giant Kelp | v11 | 9 | 1 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-75/giant-kelp-v11.zip) |
+| Red Coralline Algae | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/red-coralline-algae-v1.zip) |
 | Chandelier Jelly | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-53/chandelier-jelly-v1.zip) |
 | Comb Jelly | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-18/comb-jelly-v1.zip) |
 | Common Siphonophore | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-30/common-siphonophore-v1.zip) |
@@ -122,6 +133,8 @@ Every package is versioned. The website draws from this same catalog and updates
 | Northern Anchovy | v8 | 4 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip) |
 | Pacific Bonito | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-bonito-v2.zip) |
 | Pacific Hagfish | v1 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.zip) |
+| Pacific Sanddab | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/pacific-sanddab-v1.zip) |
+| Pacific Sardine | v3 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/pacific-sardine-v3.zip) |
 | Rosy Rockfish | v5 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-65/rosy-rockfish-v5.zip) |
 | Sablefish | v13 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-24/sablefish-v13.zip) |
 | Salmon Snailfish | v1 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-20/salmon-snailfish-v1.zip) |
@@ -131,6 +144,7 @@ Every package is versioned. The website draws from this same catalog and updates
 | Shiner Surfperch | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-63/shiner-surfperch-v8.zip) |
 | Shortspine Thornyhead | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-09/shortspine-thornyhead-v8.zip) |
 | Topsmelt | v5 | 4 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.zip) |
+| Wolf Eel | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2.zip) |
 | Yellowfin Tuna | v12 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowfin-tuna-v12.zip) |
 | Yellowtail Rockfish | v6 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/yellowtail-rockfish-v6.zip) |
 | Bat Ray | v8 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-01/bat-ray-v8.zip) |
@@ -151,10 +165,13 @@ Every package is versioned. The website draws from this same catalog and updates
 | Black Necked Stilt | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/black-necked-stilt-v2.zip) |
 | Black Oystercatcher | v21 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.zip) |
 | Common Murre | v13 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.zip) |
+| Killdeer | v11 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/killdeer-v11.zip) |
+| Red Necked Phalarope | v1 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/red-necked-phalarope-v1.zip) |
 | Red Phalarope | v4 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-08/red-phalarope-v4.zip) |
 | Ruddy Turnstone | v9 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-48/ruddy-turnstone-v9.zip) |
 | Snowy Plover | v7 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-41/snowy-plover-v7.zip) |
 | Tufted Puffin | v10 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/tufted-puffin-v10.zip) |
+| Blue Whale | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/blue-whale-v1.zip) |
 | Bottlenose Dolphin | v4 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-59/bottlenose-dolphin-v4.zip) |
 | Elephant Seal | v7 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-45/elephant-seal-v7.zip) |
 | Green Turtle | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |
