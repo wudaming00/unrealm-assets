@@ -59,6 +59,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1.zip"
     },
     {
+      "id": "atlantic-horseshoe-crab",
+      "name_zh": "美洲鲎",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "atlantic-horseshoe-crab-v1.zip",
+      "sha256": "d4a1769ce45f16ab94edc72a8b41bb54406a02bb158b94f5a7fe1b03a00ec3ef",
+      "bytes": 25571301,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/atlantic-horseshoe-crab-v1.zip"
+    },
+    {
+      "id": "banded-shrimp",
+      "name_zh": "美人虾",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "banded-shrimp-v1.zip",
+      "sha256": "6c43d35333b9d3f4987688db975c9e9cda5c182fe3be3d92c5c8761bef165111",
+      "bytes": 27833401,
+      "models": 3,
+      "animations": 16,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/banded-shrimp-v1.zip"
+    },
+    {
       "id": "basket-star",
       "name_zh": "篮海星",
       "group": "无脊椎",
@@ -99,6 +127,48 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-88",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-88/bay-ghost-shrimp-v2.zip"
+    },
+    {
+      "id": "blue-glaucus",
+      "name_zh": "大西洋海神海蛞蝓",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "blue-glaucus-v2.zip",
+      "sha256": "4b43b74a87e40afcf175b4e0602b9fca92b5948962a7e7fbc19afae241420f99",
+      "bytes": 33728187,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/blue-glaucus-v2.zip"
+    },
+    {
+      "id": "blue-linckia",
+      "name_zh": "蓝指海星",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "blue-linckia-v1.zip",
+      "sha256": "8bf6f3f9ca875fef3abe712737aaef32ec89dfd41733bd2b518c3911d7dcf28d",
+      "bytes": 26462987,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/blue-linckia-v1.zip"
+    },
+    {
+      "id": "blue-ringed-octopus",
+      "name_zh": "蓝环章鱼",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "blue-ringed-octopus-v2.zip",
+      "sha256": "43b5ef7fc40942cc39a45c2b7344ebb8194a33758bc4c279128d9bcccf9d4726",
+      "bytes": 33624861,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/blue-ringed-octopus-v2.zip"
     },
     {
       "id": "brain-coral",
@@ -171,6 +241,62 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/carpet-anemone-v1.zip"
     },
     {
+      "id": "chambered-nautilus",
+      "name_zh": "鹦鹉螺",
+      "group": "无脊椎",
+      "version": 5,
+      "archive": "chambered-nautilus-v5.zip",
+      "sha256": "6e8666f2ecd3f4293f2f782a062c3aaef24d4f0a6d22529f70849e37bfa9fed1",
+      "bytes": 29359427,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/chambered-nautilus-v5.zip"
+    },
+    {
+      "id": "christmas-tree",
+      "name_zh": "圣诞树管虫",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "christmas-tree-v1.zip",
+      "sha256": "7bea94f69e60b4be914eb8ac27a656749ad2dd1312e4b5fdf483d558e20ea1ea",
+      "bytes": 13598825,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/christmas-tree-v1.zip"
+    },
+    {
+      "id": "coconut-crab",
+      "name_zh": "椰子蟹",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "coconut-crab-v2.zip",
+      "sha256": "85b7edad405aa09c667239711edbc9354c9496ede557a44055e22a4c6b160a3f",
+      "bytes": 47307256,
+      "models": 6,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/coconut-crab-v2.zip"
+    },
+    {
+      "id": "crown-of-thorns",
+      "name_zh": "太平洋棘冠海星",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "crown-of-thorns-v1.zip",
+      "sha256": "d1ea850f02af4e13b574294d21dd499152f2b7fb6013828002ef036f8c828d6f",
+      "bytes": 26921578,
+      "models": 3,
+      "animations": 4,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/crown-of-thorns-v1.zip"
+    },
+    {
       "id": "crystal-jelly",
       "name_zh": "水晶水母",
       "group": "无脊椎",
@@ -227,6 +353,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-38/deep-sea-cauliflower-coral-v1.zip"
     },
     {
+      "id": "dumbo-octopus",
+      "name_zh": "小飞象章鱼",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "dumbo-octopus-v1.zip",
+      "sha256": "96ceb2f386916b5c6fdaf510a7c336109565f395cbc9e38fe726db7db704fa4d",
+      "bytes": 28558259,
+      "models": 3,
+      "animations": 13,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/dumbo-octopus-v1.zip"
+    },
+    {
       "id": "egg-yolk-jelly",
       "name_zh": "蛋黄水母",
       "group": "无脊椎",
@@ -239,6 +379,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-02",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/egg-yolk-jelly-v12.zip"
+    },
+    {
+      "id": "elegant-feather",
+      "name_zh": "红羽海百合",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "elegant-feather-v1.zip",
+      "sha256": "24601e7e6050f74d663df45c3cc8977008a37d2136dc537fab13f75512c74e1a",
+      "bytes": 28672008,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/elegant-feather-v1.zip"
     },
     {
       "id": "fat-innkeeper-worm",
@@ -297,6 +451,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-83/flamboyant-cuttlefish-v5.zip"
     },
     {
+      "id": "flower-urchin",
+      "name_zh": "喇叭毒棘海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "flower-urchin-v1.zip",
+      "sha256": "88c9530033e640f4bdb937b406da8d782f396f636244b4204e5fa71b297341c0",
+      "bytes": 27473735,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/flower-urchin-v1.zip"
+    },
+    {
       "id": "fragile-pink-sea-urchin",
       "name_zh": "脆粉海胆",
       "group": "无脊椎",
@@ -353,6 +521,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-79/giant-pacific-octopus-v11.zip"
     },
     {
+      "id": "giant-squid",
+      "name_zh": "大王乌贼",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "giant-squid-v1.zip",
+      "sha256": "a869e88602e7be14d5c4eeccb07ca111e6ea4b6da1e8da9dfd899960f69dd1b5",
+      "bytes": 27330404,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/giant-squid-v1.zip"
+    },
+    {
       "id": "glowing-sea-cucumber",
       "name_zh": "发光海参",
       "group": "无脊椎",
@@ -365,6 +547,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-47",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-47/glowing-sea-cucumber-v1.zip"
+    },
+    {
+      "id": "golden-ascidian",
+      "name_zh": "金口海鞘",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "golden-ascidian-v1.zip",
+      "sha256": "ba89f2df4ed1cb9f0bd9d89c5d5593006f6d2d82aca1dff1962110fb93ddec46",
+      "bytes": 23718873,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/golden-ascidian-v1.zip"
     },
     {
       "id": "green-anemone",
@@ -393,6 +589,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-04",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/gumboot-chiton-v1.zip"
+    },
+    {
+      "id": "harlequin-shrimp",
+      "name_zh": "油彩蜡膜虾（小丑虾）",
+      "group": "无脊椎",
+      "version": 3,
+      "archive": "harlequin-shrimp-v3.zip",
+      "sha256": "39f19d5b022ddae3614542d34ac54f086374a371ee435d8dda6f8ef2ad299b5d",
+      "bytes": 31160301,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/harlequin-shrimp-v3.zip"
     },
     {
       "id": "hermit-crab",
@@ -465,6 +675,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-62/lobed-comb-jelly-v8.zip"
     },
     {
+      "id": "longspine",
+      "name_zh": "刺冠海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "longspine-v1.zip",
+      "sha256": "39bcf069b6e4bde401cbbfe1bd78dfcacc063130793d8ab693140b3d2f116f69",
+      "bytes": 26240737,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/longspine-v1.zip"
+    },
+    {
+      "id": "market-squid",
+      "name_zh": "加州市场鱿",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "market-squid-v2.zip",
+      "sha256": "7a9b6c1f95df6aff981aea3a5c8b93650d195a876ab24dd71758f9fc2e093951",
+      "bytes": 22966581,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/market-squid-v2.zip"
+    },
+    {
       "id": "mauve-stinger",
       "name_zh": "夜光游水母",
       "group": "无脊椎",
@@ -535,6 +773,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/pacific-sand-crab-v1.zip"
     },
     {
+      "id": "peacock-mantis",
+      "name_zh": "孔雀螳螂虾",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "peacock-mantis-v1.zip",
+      "sha256": "34737e6cedaa1713e80beafdc63b035598f04e2ba27cecc62cb6f18fce3db6ed",
+      "bytes": 28987326,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/peacock-mantis-v1.zip"
+    },
+    {
+      "id": "pencil-urchin",
+      "name_zh": "石笔海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "pencil-urchin-v1.zip",
+      "sha256": "057c6ecabc49fac5f651d75c18a41a856eb2727f5eaedd83db8e0f8f21fa9abf",
+      "bytes": 18057733,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/pencil-urchin-v1.zip"
+    },
+    {
       "id": "pom-pom-anemone",
       "name_zh": "绒球海葵",
       "group": "无脊椎",
@@ -603,6 +869,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-80",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/red-abalone-v2.zip"
+    },
+    {
+      "id": "red-heart",
+      "name_zh": "深海心形海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "red-heart-v1.zip",
+      "sha256": "715b07d37db9032ee9d48bdc3145f0f83f0b0ada2e2e21aaaea3dcb561141c01",
+      "bytes": 23502159,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/red-heart-v1.zip"
     },
     {
       "id": "red-octopus",
@@ -703,6 +983,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-37/sea-spider-v1.zip"
     },
     {
+      "id": "sheep-crab",
+      "name_zh": "加州羊蟹",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "sheep-crab-v1.zip",
+      "sha256": "7cc95b5b4c15faf7d1643027e4d4276e261eda721720ef7e3b6e236650da227d",
+      "bytes": 14636805,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/sheep-crab-v1.zip"
+    },
+    {
       "id": "skeleton-shrimp",
       "name_zh": "麦秆虫",
       "group": "无脊椎",
@@ -731,6 +1025,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/snow-globe-jelly-v2.zip"
     },
     {
+      "id": "solar-slug",
+      "name_zh": "黑岛叶羊",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "solar-slug-v1.zip",
+      "sha256": "785e8cfa67167f89e337c9ff61aeb34fbbb96f80d2c2d77731a60b6903b596d5",
+      "bytes": 35711138,
+      "models": 3,
+      "animations": 16,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/solar-slug-v1.zip"
+    },
+    {
+      "id": "spanish-dancer",
+      "name_zh": "裂缘六鳃海蛞蝓（西班牙舞娘）",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "spanish-dancer-v1.zip",
+      "sha256": "62a2ac9b94bf3ad11fe6e8985a2abc9cbbc0c6731e07f6aefd3fcbb62e644bf4",
+      "bytes": 23052165,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/spanish-dancer-v1.zip"
+    },
+    {
       "id": "spiny-king-crab",
       "name_zh": "多刺帝王蟹",
       "group": "无脊椎",
@@ -743,6 +1065,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-10",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-10/spiny-king-crab-v11.zip"
+    },
+    {
+      "id": "spiny-lobster",
+      "name_zh": "加州刺龙虾",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "spiny-lobster-v2.zip",
+      "sha256": "c85b0d78e54f6f660808e8d2c8332917934ac5708980f6be5ac9e4e11a49556d",
+      "bytes": 27844459,
+      "models": 3,
+      "animations": 19,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/spiny-lobster-v2.zip"
     },
     {
       "id": "spot-prawn",
@@ -773,6 +1109,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-23/staghorn-coral-v1.zip"
     },
     {
+      "id": "strawberry-squid",
+      "name_zh": "草莓鱿",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "strawberry-squid-v1.zip",
+      "sha256": "c3934a2e5266989c3d4eae6825e6830d515f3e99fbee64bd71f8994af8f7dc03",
+      "bytes": 25584600,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/strawberry-squid-v1.zip"
+    },
+    {
       "id": "sunflower-star",
       "name_zh": "向日葵海星",
       "group": "无脊椎",
@@ -785,6 +1135,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-82",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-82/sunflower-star-v9.zip"
+    },
+    {
+      "id": "textile",
+      "name_zh": "织锦芋螺",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "textile-v1.zip",
+      "sha256": "fe372f8dfca55462fd2aee9742a001a2187251d3493f9d4cbab7ee3376ce53aa",
+      "bytes": 27284816,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/textile-v1.zip"
     },
     {
       "id": "tidepool-snails",
@@ -801,6 +1165,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/tidepool-snails-v22.zip"
     },
     {
+      "id": "tiger-cowrie",
+      "name_zh": "虎斑宝贝",
+      "group": "无脊椎",
+      "version": 3,
+      "archive": "tiger-cowrie-v3.zip",
+      "sha256": "98cf94bafc15b8d1691bc621a94edee6ebcf23a4c9c176c0c44edef677150fa7",
+      "bytes": 23585139,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v3.zip"
+    },
+    {
       "id": "tube-anemone",
       "name_zh": "管海葵",
       "group": "无脊椎",
@@ -813,6 +1191,34 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-81",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-81/tube-anemone-v2.zip"
+    },
+    {
+      "id": "tuxedo",
+      "name_zh": "蓝礼服海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "tuxedo-v1.zip",
+      "sha256": "9d968d43e4ba703ba248d7181b0d1212f2b818ed78a9e34bda620c2f90acaa1b",
+      "bytes": 23752582,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1.zip"
+    },
+    {
+      "id": "two-spot",
+      "name_zh": "加州双斑蛸",
+      "group": "无脊椎",
+      "version": 2,
+      "archive": "two-spot-v2.zip",
+      "sha256": "c3cb15ef32c0b0f32115179bf78f588fcb1d305a3dca52f2d31e91b8fc9b2be6",
+      "bytes": 29516734,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.zip"
     },
     {
       "id": "warty-sea-cucumber",
@@ -829,6 +1235,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip"
     },
     {
+      "id": "white-urchin",
+      "name_zh": "白海胆",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "white-urchin-v1.zip",
+      "sha256": "5d83e58d425575c2311150cb88c31fed1617bb474650b87ff171f74da69e77fa",
+      "bytes": 23281996,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/white-urchin-v1.zip"
+    },
+    {
+      "id": "winged-snail",
+      "name_zh": "花冠翼足螺",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "winged-snail-v1.zip",
+      "sha256": "4723326975076ec161454ce5d238dcd6ac8278d8abfe6354f70273ba79a628b4",
+      "bytes": 23359782,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-96",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/winged-snail-v1.zip"
+    },
+    {
+      "id": "yeti-crab",
+      "name_zh": "多毛基瓦蟹（雪人蟹）",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "yeti-crab-v1.zip",
+      "sha256": "0ce9e96d628e4712dd86aeb57dfb3293afd0fbc5ea336037020926fd5bb1cd9e",
+      "bytes": 19346943,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-97",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/yeti-crab-v1.zip"
+    },
+    {
       "id": "american-dune-grass",
       "name_zh": "美洲沙丘草",
       "group": "植物",
@@ -841,6 +1289,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-85",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-85/american-dune-grass-v1.zip"
+    },
+    {
+      "id": "bull-kelp",
+      "name_zh": "公牛海带",
+      "group": "植物",
+      "version": 2,
+      "archive": "bull-kelp-v2.zip",
+      "sha256": "46f8ca1403aac6adafb5c3539767e0a34e9671511da64880e7e0de3abcd9ba3e",
+      "bytes": 68700598,
+      "models": 9,
+      "animations": 3,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-98",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/bull-kelp-v2.zip"
     },
     {
       "id": "dead-mans-fingers",
@@ -941,6 +1403,62 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-30/common-siphonophore-v1.zip"
     },
     {
+      "id": "cross-jelly",
+      "name_zh": "十字水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "cross-jelly-v1.zip",
+      "sha256": "4ec4229a4b52b0572e7a882e9c5367d13c5835710060b4ae5e883b49b5e4ec97",
+      "bytes": 15886269,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/cross-jelly-v1.zip"
+    },
+    {
+      "id": "dinner-plate",
+      "name_zh": "裂缘水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "dinner-plate-v1.zip",
+      "sha256": "e802f2502088bdc27c3560fc97d3db2a6a9cbe8ad7724082f3a221550407d9af",
+      "bytes": 15157419,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/dinner-plate-v1.zip"
+    },
+    {
+      "id": "firework-jelly",
+      "name_zh": "烟花水母",
+      "group": "水母",
+      "version": 2,
+      "archive": "firework-jelly-v2.zip",
+      "sha256": "a2a574213dfac38308919621d6d5656091e43a17be716d97b81d8a46c967f8ec",
+      "bytes": 13101699,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/firework-jelly-v2.zip"
+    },
+    {
+      "id": "flower-hat-jelly",
+      "name_zh": "花笠水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "flower-hat-jelly-v1.zip",
+      "sha256": "0afbb77137eb224e9b383a29a151f16a23e0e275fc975a1fd338672e22460453",
+      "bytes": 31908868,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/flower-hat-jelly-v1.zip"
+    },
+    {
       "id": "hourglass-jelly",
       "name_zh": "沙漏水母",
       "group": "水母",
@@ -953,6 +1471,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-05",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-05/hourglass-jelly-v1.zip"
+    },
+    {
+      "id": "lions-mane-jelly",
+      "name_zh": "狮鬃水母",
+      "group": "水母",
+      "version": 2,
+      "archive": "lions-mane-jelly-v2.zip",
+      "sha256": "217686ea1fddac53798ce3676ec7b5d232706b92f9dec6589a4071f77e76db5e",
+      "bytes": 29594044,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/lions-mane-jelly-v2.zip"
     },
     {
       "id": "long-mouth-jelly",
@@ -969,6 +1501,132 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/long-mouth-jelly-v1.zip"
     },
     {
+      "id": "mitre-jelly",
+      "name_zh": "佛氏瓜水母",
+      "group": "水母",
+      "version": 2,
+      "archive": "mitre-jelly-v2.zip",
+      "sha256": "f51bccbeb5bf956c7d83126e830225bc604094e95333634f4e2da6191bfe953e",
+      "bytes": 9216411,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/mitre-jelly-v2.zip"
+    },
+    {
+      "id": "pacific-jelly",
+      "name_zh": "太平洋斯氏水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "pacific-jelly-v1.zip",
+      "sha256": "49e3dd264a8f5a12757b1fe2cccd164a4d751955f141ab30f719ed0830805d7a",
+      "bytes": 29727899,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/pacific-jelly-v1.zip"
+    },
+    {
+      "id": "phantom-jelly",
+      "name_zh": "巨型幽灵水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "phantom-jelly-v1.zip",
+      "sha256": "647569c2986a1ad5426048f2587c5c5ceb390a072360d6b33bfefd7360058eab",
+      "bytes": 22628000,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/phantom-jelly-v1.zip"
+    },
+    {
+      "id": "red-eye-jelly",
+      "name_zh": "红眼水母",
+      "group": "水母",
+      "version": 1,
+      "archive": "red-eye-jelly-v1.zip",
+      "sha256": "e65eac61067b88cdabc3a60c3de4432e2e3f4df6c91fe78d772dd937b8fa2613",
+      "bytes": 23933782,
+      "models": 3,
+      "animations": 5,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/red-eye-jelly-v1.zip"
+    },
+    {
+      "id": "venus-girdle",
+      "name_zh": "维纳斯带",
+      "group": "水母",
+      "version": 1,
+      "archive": "venus-girdle-v1.zip",
+      "sha256": "bdea8f0963e6d3efc1e88261093032ebfd57ec1b6df6f057cbb508a78f0c1e5a",
+      "bytes": 12930243,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-95",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/venus-girdle-v1.zip"
+    },
+    {
+      "id": "archerfish",
+      "name_zh": "横带射水鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "archerfish-v1.zip",
+      "sha256": "f7fb27fcbf57514c7ccaedc5af1d9aec01ab42e222b9aa911c3d0ee6afbe9d2e",
+      "bytes": 15043524,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/archerfish-v1.zip"
+    },
+    {
+      "id": "axolotl",
+      "name_zh": "墨西哥钝口螈（美西螈）",
+      "group": "鱼",
+      "version": 1,
+      "archive": "axolotl-v1.zip",
+      "sha256": "a4120cb2f68a8239fb9043bd6d7f4fa8d880deb184b44461fc7fdcdf26dca025",
+      "bytes": 29261126,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/axolotl-v1.zip"
+    },
+    {
+      "id": "barreleye",
+      "name_zh": "大鳍后肛鱼（透明头）",
+      "group": "鱼",
+      "version": 2,
+      "archive": "barreleye-v2.zip",
+      "sha256": "a6b1e2b9871d6d4ff77d2c8be40c8d6d9d38addc3075a33933f0c663dee79f40",
+      "bytes": 23846689,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/barreleye-v2.zip"
+    },
+    {
+      "id": "black-seadevil",
+      "name_zh": "约氏黑角鮟鱇",
+      "group": "鱼",
+      "version": 1,
+      "archive": "black-seadevil-v1.zip",
+      "sha256": "f7a6a2b48d0fd69d4e9ffe84dd63621f543816451e91efa51ed0029ee8b54426",
+      "bytes": 30468197,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/black-seadevil-v1.zip"
+    },
+    {
       "id": "bluefin-tuna",
       "name_zh": "太平洋蓝鳍金枪鱼",
       "group": "鱼",
@@ -981,6 +1639,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-83",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-83/bluefin-tuna-v3.zip"
+    },
+    {
+      "id": "california-barracuda",
+      "name_zh": "加州梭鱼",
+      "group": "鱼",
+      "version": 3,
+      "archive": "california-barracuda-v3.zip",
+      "sha256": "3535bb7e58574107980946ee59dfa7b73564ea84aa67698bb6094c6bbbb3c881",
+      "bytes": 27267981,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/california-barracuda-v3.zip"
     },
     {
       "id": "california-halibut",
@@ -997,6 +1669,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-74/california-halibut-v12.zip"
     },
     {
+      "id": "clown-triggerfish",
+      "name_zh": "花斑拟鳞鲀",
+      "group": "鱼",
+      "version": 1,
+      "archive": "clown-triggerfish-v1.zip",
+      "sha256": "7f741aca92198dd9b2dff1903e237345afe7679b8b86f33b23e051c1e5dc2fdc",
+      "bytes": 30206274,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/clown-triggerfish-v1.zip"
+    },
+    {
       "id": "clownfish",
       "name_zh": "小丑鱼",
       "group": "鱼",
@@ -1009,6 +1695,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-02",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-02/clownfish-v6.zip"
+    },
+    {
+      "id": "coelacanth",
+      "name_zh": "矛尾鱼",
+      "group": "鱼",
+      "version": 2,
+      "archive": "coelacanth-v2.zip",
+      "sha256": "b824b3d86082b654afdcfbed23ab6f3dd3207fac75bf974c32d280e9e26c6819",
+      "bytes": 28169434,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/coelacanth-v2.zip"
     },
     {
       "id": "copper-rockfish",
@@ -1051,6 +1751,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-69",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-69/dolphinfish-v4.zip"
+    },
+    {
+      "id": "emperor-angelfish",
+      "name_zh": "皇帝神仙鱼（主刺盖鱼）",
+      "group": "鱼",
+      "version": 1,
+      "archive": "emperor-angelfish-v1.zip",
+      "sha256": "ac491b9f71c4a47d89d374c9e9eb023bb596e7d0a8c521a03dedb78d954785d0",
+      "bytes": 21375972,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/emperor-angelfish-v1.zip"
     },
     {
       "id": "garden-eel",
@@ -1109,6 +1823,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/giant-sea-bass-v4.zip"
     },
     {
+      "id": "humphead-wrasse",
+      "name_zh": "波纹唇鱼（苏眉）",
+      "group": "鱼",
+      "version": 4,
+      "archive": "humphead-wrasse-v4.zip",
+      "sha256": "25e08058b4924e30245ac9cbe58a0ced9518bda878fcdfbd7eef78d5bd50965a",
+      "bytes": 27672802,
+      "models": 3,
+      "animations": 17,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/humphead-wrasse-v4.zip"
+    },
+    {
       "id": "japanese-armorhead",
       "name_zh": "日本五棘鲷",
       "group": "鱼",
@@ -1151,6 +1879,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-60/kelp-pipefish-v5.zip"
     },
     {
+      "id": "leafy-seadragon",
+      "name_zh": "枝叶海龙",
+      "group": "鱼",
+      "version": 1,
+      "archive": "leafy-seadragon-v1.zip",
+      "sha256": "a35f90e09c3ccc4d1454323a5a923faf7bb03393382ce5fb7491458290eff88b",
+      "bytes": 31337751,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/leafy-seadragon-v1.zip"
+    },
+    {
       "id": "leaping-blenny",
       "name_zh": "跳岩鳚",
       "group": "鱼",
@@ -1163,6 +1905,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-68",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-68/leaping-blenny-v4.zip"
+    },
+    {
+      "id": "longspine-porcupinefish",
+      "name_zh": "六斑刺鲀",
+      "group": "鱼",
+      "version": 2,
+      "archive": "longspine-porcupinefish-v2.zip",
+      "sha256": "4e317b73d3f373a32e8cc3c5fec9ab5097ee2e4452dff5f1719eee165e3ed8c6",
+      "bytes": 27749510,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/longspine-porcupinefish-v2.zip"
     },
     {
       "id": "longspine-thornyhead",
@@ -1193,6 +1949,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/lumpfish-v2.zip"
     },
     {
+      "id": "mandarinfish",
+      "name_zh": "五彩青蛙鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "mandarinfish-v1.zip",
+      "sha256": "5b20a0408905676f258bae55d51b4f6662211fdac2ffb1f3bf9fb4e189c84742",
+      "bytes": 34956451,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/mandarinfish-v1.zip"
+    },
+    {
       "id": "monkeyface-prickleback",
       "name_zh": "猴脸线鳚",
       "group": "鱼",
@@ -1207,6 +1977,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip"
     },
     {
+      "id": "moorish-idol",
+      "name_zh": "镰鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "moorish-idol-v1.zip",
+      "sha256": "184edd766eea0836dba07b0c6dabb6ab9251cae55cdeaff7bc203ee6a27014df",
+      "bytes": 16648767,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/moorish-idol-v1.zip"
+    },
+    {
       "id": "northern-anchovy",
       "name_zh": "北方鳀鱼",
       "group": "鱼",
@@ -1219,6 +2003,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-07",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/northern-anchovy-v8.zip"
+    },
+    {
+      "id": "opaleye",
+      "name_zh": "黑鱾",
+      "group": "鱼",
+      "version": 1,
+      "archive": "opaleye-v1.zip",
+      "sha256": "488a13d9636635c6bc40bfc6956b58dc664761dc200a3b9fefaecbb0f933575a",
+      "bytes": 12670487,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/opaleye-v1.zip"
     },
     {
       "id": "pacific-bonito",
@@ -1249,6 +2047,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.zip"
     },
     {
+      "id": "pacific-mackerel",
+      "name_zh": "太平洋鲭",
+      "group": "鱼",
+      "version": 2,
+      "archive": "pacific-mackerel-v2.zip",
+      "sha256": "4737b7655707cbbcb20685a01c5a66a774c5f3ea7a5f94e3caba84b9820de181",
+      "bytes": 26594228,
+      "models": 3,
+      "animations": 14,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/pacific-mackerel-v2.zip"
+    },
+    {
       "id": "pacific-sanddab",
       "name_zh": "太平洋沙鲽",
       "group": "鱼",
@@ -1277,6 +2089,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-88/pacific-sardine-v4.zip"
     },
     {
+      "id": "painted-frogfish",
+      "name_zh": "彩绘躄鱼",
+      "group": "鱼",
+      "version": 2,
+      "archive": "painted-frogfish-v2.zip",
+      "sha256": "4f87cbda31f1566540bcd9abdf938dc56813950a5f0d8d27188634492fd52ff6",
+      "bytes": 29880452,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/painted-frogfish-v2.zip"
+    },
+    {
       "id": "rosy-rockfish",
       "name_zh": "玫红平鲉",
       "group": "鱼",
@@ -1303,6 +2129,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-24",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-24/sablefish-v13.zip"
+    },
+    {
+      "id": "sailfish",
+      "name_zh": "印太旗鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "sailfish-v1.zip",
+      "sha256": "32171a774409e9f0e79a17236b85755b6dce7136ad9acd1d7d8e78e08ccc4baf",
+      "bytes": 27234876,
+      "models": 3,
+      "animations": 17,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/sailfish-v1.zip"
     },
     {
       "id": "salmon-snailfish",
@@ -1403,6 +2243,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-66/topsmelt-v5.zip"
     },
     {
+      "id": "treefish",
+      "name_zh": "树平鲉",
+      "group": "鱼",
+      "version": 1,
+      "archive": "treefish-v1.zip",
+      "sha256": "1262becbc82551315d3b6c28cff3021436b961a445ca9bf224a53a89adc6ccb0",
+      "bytes": 21267721,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/treefish-v1.zip"
+    },
+    {
+      "id": "viperfish",
+      "name_zh": "斯氏蝰鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "viperfish-v1.zip",
+      "sha256": "d2b9d19fd61ba7369ac448dcc1e905ba59770869386e4107a37ce50bfb7c68ae",
+      "bytes": 18005563,
+      "models": 3,
+      "animations": 7,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-94",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/viperfish-v1.zip"
+    },
+    {
+      "id": "weedy-seadragon",
+      "name_zh": "草海龙",
+      "group": "鱼",
+      "version": 1,
+      "archive": "weedy-seadragon-v1.zip",
+      "sha256": "e944dfd3d5ec2ddc8248963ed90e6de2670da7f503a4e67db637b1cc30f52d54",
+      "bytes": 21448436,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-93",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/weedy-seadragon-v1.zip"
+    },
+    {
       "id": "wolf-eel",
       "name_zh": "狼鳗",
       "group": "鱼",
@@ -1473,6 +2355,48 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.26-reviewed-01/big-skate-v2.zip"
     },
     {
+      "id": "blue-shark",
+      "name_zh": "大青鲨",
+      "group": "鲨和鳐",
+      "version": 2,
+      "archive": "blue-shark-v2.zip",
+      "sha256": "bf52c2c24950b42c8d13fec6ca21b76664b4ed384ac33d9ab8503c1a61a1d389",
+      "bytes": 27704367,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/blue-shark-v2.zip"
+    },
+    {
+      "id": "bowmouth-guitarfish",
+      "name_zh": "波口鲎头鳐",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "bowmouth-guitarfish-v1.zip",
+      "sha256": "5f8e5eda0711b8ce4fe4e079edcd3800f70acf9d02d17663fd7b18f4c5bdadad",
+      "bytes": 15621150,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/bowmouth-guitarfish-v1.zip"
+    },
+    {
+      "id": "common-thresher",
+      "name_zh": "长尾鲨（浅海长尾鲨）",
+      "group": "鲨和鳐",
+      "version": 2,
+      "archive": "common-thresher-v2.zip",
+      "sha256": "9d67620e2d49fc4d55f36fa115d0f9e8c25f6cf5e318459e2fbd0d57a0c507cb",
+      "bytes": 20897119,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/common-thresher-v2.zip"
+    },
+    {
       "id": "elephant-fish",
       "name_zh": "象鼻银鲛",
       "group": "鲨和鳐",
@@ -1485,6 +2409,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-61",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-61/elephant-fish-v6.zip"
+    },
+    {
+      "id": "goblin-shark",
+      "name_zh": "欧氏尖吻鲨",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "goblin-shark-v1.zip",
+      "sha256": "0cc3266cea3fe35dfd14ff080a8dc884360eeedd7ae93afb08ac28d67bd72e24",
+      "bytes": 26205882,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/goblin-shark-v1.zip"
     },
     {
       "id": "hammerhead-shark",
@@ -1515,6 +2453,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/horn-shark-v4.zip"
     },
     {
+      "id": "largetooth-sawfish",
+      "name_zh": "大齿锯鳐",
+      "group": "鲨和鳐",
+      "version": 2,
+      "archive": "largetooth-sawfish-v2.zip",
+      "sha256": "15cea1e2d395f66bc4fc65c250bfc2adefde684e53715eb0b2bd4a7bc0bf49e3",
+      "bytes": 29113131,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/largetooth-sawfish-v2.zip"
+    },
+    {
       "id": "leopard-shark",
       "name_zh": "豹纹鲨",
       "group": "鲨和鳐",
@@ -1527,6 +2479,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-06",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/leopard-shark-v3.zip"
+    },
+    {
+      "id": "ocean-manta",
+      "name_zh": "巨型前口蝠鲼",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "ocean-manta-v1.zip",
+      "sha256": "542487795e464559bda5768df925e7b8c6449172857b0f05991f0a44c30a0148",
+      "bytes": 8197437,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/ocean-manta-v1.zip"
     },
     {
       "id": "pacific-angel-shark",
@@ -1641,6 +2607,34 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-11/swell-shark-v5.zip"
     },
     {
+      "id": "tiger-shark",
+      "name_zh": "鼬鲨",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "tiger-shark-v1.zip",
+      "sha256": "df3adf6d0c6c62780abbc4ce3c1bf3807a7345a8c68e701fceb68b6003cd9ac3",
+      "bytes": 24679982,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/tiger-shark-v1.zip"
+    },
+    {
+      "id": "whale-shark",
+      "name_zh": "鲸鲨",
+      "group": "鲨和鳐",
+      "version": 1,
+      "archive": "whale-shark-v1.zip",
+      "sha256": "3fd6abe28d1cef9b904ffa74e293d39b1bae6bb40b53451a248ce6f523f3500b",
+      "bytes": 9164044,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-91",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-91/whale-shark-v1.zip"
+    },
+    {
       "id": "african-penguin",
       "name_zh": "非洲企鹅",
       "group": "鸟",
@@ -1653,6 +2647,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.24-batch-03",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-03/african-penguin-v1.zip"
+    },
+    {
+      "id": "atlantic-puffin",
+      "name_zh": "北极海鹦",
+      "group": "鸟",
+      "version": 2,
+      "archive": "atlantic-puffin-v2.zip",
+      "sha256": "fe2458851242d4ce8cb54fcfde4f5e6785d20dfb6f9e352ebd558ef4dfe2d9eb",
+      "bytes": 26415126,
+      "models": 3,
+      "animations": 25,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/atlantic-puffin-v2.zip"
     },
     {
       "id": "black-necked-stilt",
@@ -1681,6 +2689,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-78",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.zip"
+    },
+    {
+      "id": "blue-footed-booby",
+      "name_zh": "蓝脚鲣鸟",
+      "group": "鸟",
+      "version": 1,
+      "archive": "blue-footed-booby-v1.zip",
+      "sha256": "0c25caa1da04daa302ca6b20209985aa0a708d7c725c0e9b27348777b1a9f7ad",
+      "bytes": 23869050,
+      "models": 3,
+      "animations": 15,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/blue-footed-booby-v1.zip"
     },
     {
       "id": "common-murre",
@@ -1823,6 +2845,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-90/western-gull-v2.zip"
     },
     {
+      "id": "beluga",
+      "name_zh": "白鲸",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "beluga-v1.zip",
+      "sha256": "53ed48c85a69fd2f0ecdd5810a137c21387ca0d1d8fd343d9ff38e7a15ffff7e",
+      "bytes": 17303802,
+      "models": 3,
+      "animations": 16,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/beluga-v1.zip"
+    },
+    {
       "id": "blue-whale",
       "name_zh": "蓝鲸",
       "group": "龟和海兽",
@@ -1865,6 +2901,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-45/elephant-seal-v7.zip"
     },
     {
+      "id": "gray-whale",
+      "name_zh": "灰鲸",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "gray-whale-v1.zip",
+      "sha256": "9aed6a2fcc8a23e173c93898ddaf7e6f3fb1f13d7446033de35c3ad3c5544440",
+      "bytes": 14906263,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/gray-whale-v1.zip"
+    },
+    {
       "id": "green-turtle",
       "name_zh": "绿海龟",
       "group": "龟和海兽",
@@ -1893,6 +2943,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-21/humpback-whale-v1.zip"
     },
     {
+      "id": "leatherback-turtle",
+      "name_zh": "棱皮龟",
+      "group": "龟和海兽",
+      "version": 3,
+      "archive": "leatherback-turtle-v3.zip",
+      "sha256": "c0e296b1aa092b0b835926821b20c349d0526a3ddbb7877ea351ceb3607fc927",
+      "bytes": 28193918,
+      "models": 3,
+      "animations": 10,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/leatherback-turtle-v3.zip"
+    },
+    {
       "id": "long-beaked-common-dolphin",
       "name_zh": "长吻真海豚",
       "group": "龟和海兽",
@@ -1905,6 +2969,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.25-batch-16",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-16/long-beaked-common-dolphin-v1.zip"
+    },
+    {
+      "id": "marine-iguana",
+      "name_zh": "海鬣蜥",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "marine-iguana-v1.zip",
+      "sha256": "344b3347e2be519a64a08122848a4b90ff5c603fdfca42e8460895c8a5751445",
+      "bytes": 24676104,
+      "models": 3,
+      "animations": 18,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/marine-iguana-v1.zip"
     },
     {
       "id": "orca",
@@ -1961,6 +3039,34 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-83",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-83/sea-otter-v11.zip"
+    },
+    {
+      "id": "sperm-whale",
+      "name_zh": "抹香鲸",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "sperm-whale-v1.zip",
+      "sha256": "6e4731b3bf9ba18a4ad45b64a1dcdce067f2a90b3e1ab533d1ee7bad0eec7096",
+      "bytes": 33953540,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/sperm-whale-v1.zip"
+    },
+    {
+      "id": "walrus",
+      "name_zh": "海象",
+      "group": "龟和海兽",
+      "version": 2,
+      "archive": "walrus-v2.zip",
+      "sha256": "73a076e4e57195a940371d8d1cada7ffd31a1d2ede8e0c8f38a4499f1d102a98",
+      "bytes": 31958827,
+      "models": 3,
+      "animations": 15,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-92",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/walrus-v2.zip"
     },
     {
       "id": "white-sided-dolphin",
