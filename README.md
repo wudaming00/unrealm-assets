@@ -71,6 +71,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Blue Tang | v8 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24/blue-tang-v8.zip) |
 | Acorn Barnacle | v2 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-81/acorn-barnacle-v2.zip) |
 | Aggregating Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip) |
+| American Lobster | v1 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/american-lobster-v1.zip) |
 | Apple Anemone | v1 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-44/apple-anemone-v1.zip) |
 | Atlantic Horseshoe Crab | v1 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/atlantic-horseshoe-crab-v1.zip) |
 | Banded Shrimp | v1 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-97/banded-shrimp-v1.zip) |
@@ -157,6 +158,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Tube Anemone | v3 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-103/tube-anemone-v3.zip) |
 | Tuxedo | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1.zip) |
 | Two Spot | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.zip) |
+| Vermilion Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/vermilion-star-v1.zip) |
 | Warty Sea Cucumber | v24 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip) |
 | White Urchin | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/white-urchin-v1.zip) |
 | Winged Snail | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/winged-snail-v1.zip) |
@@ -200,6 +202,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Garibaldi | v11 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/garibaldi-v11.zip) |
 | Giant Kelpfish | v6 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-64/giant-kelpfish-v6.zip) |
 | Giant Sea Bass | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/giant-sea-bass-v5.zip) |
+| Halfmoon | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/halfmoon-v1.zip) |
 | Humphead Wrasse | v4 | 3 | 17 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/humphead-wrasse-v4.zip) |
 | Japanese Armorhead | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/japanese-armorhead-v2.zip) |
 | Kelp Bass | v5 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-71/kelp-bass-v5.zip) |
@@ -213,6 +216,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Monkeyface Prickleback | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-07/monkeyface-prickleback-v5.zip) |
 | Moorish Idol | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/moorish-idol-v1.zip) |
 | Northern Anchovy | v10 | 4 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/northern-anchovy-v10.zip) |
+| Olm | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/olm-v1.zip) |
 | Opaleye | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/opaleye-v1.zip) |
 | Pacific Bonito | v6 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/pacific-bonito-v6.zip) |
 | Pacific Hagfish | v1 | 4 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-39/pacific-hagfish-v1.zip) |
@@ -234,6 +238,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Viperfish | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/viperfish-v1.zip) |
 | Weedy Seadragon | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/weedy-seadragon-v1.zip) |
 | Wolf Eel | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2.zip) |
+| Yellow Boxfish | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1.zip) |
 | Yellowfin Tuna | v14 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/yellowfin-tuna-v14.zip) |
 | Yellowtail Rockfish | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/yellowtail-rockfish-v7.zip) |
 | Bat Ray | v9 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/bat-ray-v9.zip) |

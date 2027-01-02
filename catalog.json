@@ -45,6 +45,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-43/aggregating-anemone-v1.zip"
     },
     {
+      "id": "american-lobster",
+      "name_zh": "美洲螯龙虾",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "american-lobster-v1.zip",
+      "sha256": "a78e67deef0de0c3a32e5345273a5e695183d62aa2017d289b77e4589d3f7b60",
+      "bytes": 28150878,
+      "models": 3,
+      "animations": 8,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-107",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/american-lobster-v1.zip"
+    },
+    {
       "id": "apple-anemone",
       "name_zh": "苹果海葵",
       "group": "无脊椎",
@@ -1249,6 +1263,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.zip"
     },
     {
+      "id": "vermilion-star",
+      "name_zh": "朱红海星",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "vermilion-star-v1.zip",
+      "sha256": "984228e2b6dff13d72b7e4ad3168c7bc68558812ebd1e7da8ccb68579ac8cbed",
+      "bytes": 29470547,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-107",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/vermilion-star-v1.zip"
+    },
+    {
       "id": "warty-sea-cucumber",
       "name_zh": "疣海参",
       "group": "无脊椎",
@@ -1851,6 +1879,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/giant-sea-bass-v5.zip"
     },
     {
+      "id": "halfmoon",
+      "name_zh": "半月鱼",
+      "group": "鱼",
+      "version": 1,
+      "archive": "halfmoon-v1.zip",
+      "sha256": "df0cbc406debd1db68f8c538653ae8229c38c916c98bdcc4af24f88dc7ff8111",
+      "bytes": 13444472,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-107",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/halfmoon-v1.zip"
+    },
+    {
       "id": "humphead-wrasse",
       "name_zh": "波纹唇鱼（苏眉）",
       "group": "鱼",
@@ -2031,6 +2073,20 @@
       "status": "watermarked_and_verified",
       "tag": "2027.01.01-batch-100",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/northern-anchovy-v10.zip"
+    },
+    {
+      "id": "olm",
+      "name_zh": "洞螈",
+      "group": "鱼",
+      "version": 1,
+      "archive": "olm-v1.zip",
+      "sha256": "9212a2171450c12749db088736b406ec491e11fbd4b645af6476a14451651e36",
+      "bytes": 12906951,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-107",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/olm-v1.zip"
     },
     {
       "id": "opaleye",
@@ -2325,6 +2381,20 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-86",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2.zip"
+    },
+    {
+      "id": "yellow-boxfish",
+      "name_zh": "粒突箱鲀",
+      "group": "鱼",
+      "version": 1,
+      "archive": "yellow-boxfish-v1.zip",
+      "sha256": "16c48ec9790eddc728aed7ab54bdfb413bc57b4ba8df5d805ea4f90149d98da7",
+      "bytes": 18904813,
+      "models": 3,
+      "animations": 9,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-107",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1.zip"
     },
     {
       "id": "yellowfin-tuna",
