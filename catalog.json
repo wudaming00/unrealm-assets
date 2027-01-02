@@ -1249,20 +1249,6 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1.zip"
     },
     {
-      "id": "two-spot",
-      "name_zh": "加州双斑蛸",
-      "group": "无脊椎",
-      "version": 2,
-      "archive": "two-spot-v2.zip",
-      "sha256": "c3cb15ef32c0b0f32115179bf78f588fcb1d305a3dca52f2d31e91b8fc9b2be6",
-      "bytes": 29516734,
-      "models": 3,
-      "animations": 9,
-      "status": "watermarked_and_verified",
-      "tag": "2027.01.01-batch-96",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.zip"
-    },
-    {
       "id": "vermilion-star",
       "name_zh": "朱红海星",
       "group": "无脊椎",

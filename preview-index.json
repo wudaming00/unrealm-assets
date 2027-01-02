@@ -6110,36 +6110,6 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1-lod2.glb",
       "version": 1
     },
-    "two-spot": {
-      "archiveSHA256": "c3cb15ef32c0b0f32115179bf78f588fcb1d305a3dca52f2d31e91b8fc9b2be6",
-      "bytes": 4546172,
-      "clips": [
-        "m_Rest",
-        "m_Crawl",
-        "m_Explore",
-        "m_Reach",
-        "m_Feed",
-        "m_Den",
-        "m_Sleep",
-        "m_Alarm",
-        "m_Jet"
-      ],
-      "license": "CC-BY-NC-4.0",
-      "motion": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2-animated.webp",
-      "motionBytes": 121544,
-      "motionClip": "m_Crawl",
-      "motionMode": "once",
-      "motionPosterSHA256": "2685b012d07a328d33df48ab93fd033604853583f1bf474d7f331f908a202843",
-      "motionSha256": "779275946d83be98122a5be17c6be858d24ee100dcd0ee6d002dc946ab191807",
-      "motionSourceSHA256": "b59ea07b85e7a40d452ea9cdb0701cb250d4c125900b93ac7d6e0fa2d9abf3ce",
-      "selectedLod": 2,
-      "sha256": "b59ea07b85e7a40d452ea9cdb0701cb250d4c125900b93ac7d6e0fa2d9abf3ce",
-      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.webp",
-      "thumbnailBytes": 39908,
-      "thumbnailSha256": "2685b012d07a328d33df48ab93fd033604853583f1bf474d7f331f908a202843",
-      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2-lod2.glb",
-      "version": 2
-    },
     "venus-girdle": {
       "archiveSHA256": "bdea8f0963e6d3efc1e88261093032ebfd57ec1b6df6f057cbb508a78f0c1e5a",
       "bytes": 1487888,

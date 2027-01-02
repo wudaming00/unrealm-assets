@@ -157,7 +157,6 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Tiger Cowrie | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v3.zip) |
 | Tube Anemone | v3 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-103/tube-anemone-v3.zip) |
 | Tuxedo | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1.zip) |
-| Two Spot | v2 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/two-spot-v2.zip) |
 | Vermilion Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/vermilion-star-v1.zip) |
 | Warty Sea Cucumber | v24 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-50/warty-sea-cucumber-v24.zip) |
 | White Urchin | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/white-urchin-v1.zip) |
