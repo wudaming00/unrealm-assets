@@ -759,20 +759,6 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip"
     },
     {
-      "id": "mimic-octopus",
-      "name_zh": "拟态章鱼",
-      "group": "无脊椎",
-      "version": 1,
-      "archive": "mimic-octopus-v1.zip",
-      "sha256": "9aad77873569adc221d4c26c0e12ec7b5a9fce919f8e1a05c031d98c38f37707",
-      "bytes": 21512089,
-      "models": 3,
-      "animations": 6,
-      "status": "watermarked_and_verified",
-      "tag": "2027.01.01-batch-108",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.zip"
-    },
-    {
       "id": "moon-jelly",
       "name_zh": "海月水母",
       "group": "无脊椎",
@@ -2395,20 +2381,6 @@
       "status": "watermarked_and_verified",
       "tag": "2026.12.29-batch-86",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2.zip"
-    },
-    {
-      "id": "yellow-boxfish",
-      "name_zh": "粒突箱鲀",
-      "group": "鱼",
-      "version": 1,
-      "archive": "yellow-boxfish-v1.zip",
-      "sha256": "16c48ec9790eddc728aed7ab54bdfb413bc57b4ba8df5d805ea4f90149d98da7",
-      "bytes": 18904813,
-      "models": 3,
-      "animations": 9,
-      "status": "watermarked_and_verified",
-      "tag": "2027.01.01-batch-107",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1.zip"
     },
     {
       "id": "yellowfin-tuna",

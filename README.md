@@ -122,7 +122,6 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Market Squid | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/market-squid-v2.zip) |
 | Mauve Stinger | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
 | Melibe | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip) |
-| Mimic Octopus | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.zip) |
 | Moon Jelly | v8 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.zip) |
 | Mushroom Soft Coral | v4 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-103/mushroom-soft-coral-v4.zip) |
 | Pacific Sand Crab | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-102/pacific-sand-crab-v3.zip) |
@@ -239,7 +238,6 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Viperfish | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/viperfish-v1.zip) |
 | Weedy Seadragon | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/weedy-seadragon-v1.zip) |
 | Wolf Eel | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2.zip) |
-| Yellow Boxfish | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1.zip) |
 | Yellowfin Tuna | v14 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/yellowfin-tuna-v14.zip) |
 | Yellowtail Rockfish | v7 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-100/yellowtail-rockfish-v7.zip) |
 | Bat Ray | v9 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/bat-ray-v9.zip) |

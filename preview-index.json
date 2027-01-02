@@ -3674,33 +3674,6 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4-lod2.glb",
       "version": 4
     },
-    "mimic-octopus": {
-      "archiveSHA256": "9aad77873569adc221d4c26c0e12ec7b5a9fce919f8e1a05c031d98c38f37707",
-      "bytes": 2651304,
-      "clips": [
-        "m_Rest",
-        "m_Crawl",
-        "m_Jet",
-        "m_Flatfish",
-        "m_Lionfish",
-        "m_Peek"
-      ],
-      "license": "CC-BY-NC-4.0",
-      "motion": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1-animated.webp",
-      "motionBytes": 106118,
-      "motionClip": "m_Crawl",
-      "motionMode": "once",
-      "motionPosterSHA256": "75bef13fde9909ffaed2230c553f78c2b371af49ca4d7ceb653c5eba7af8ef0c",
-      "motionSha256": "916d585697c3f2adf3a00251969edab91dfb88b7511ba02a198d05cb5f67509b",
-      "motionSourceSHA256": "0b88aef1c7fc6e6589369e26686636caac6386f6f42dc1118c965ca6bbde57f7",
-      "selectedLod": 2,
-      "sha256": "0b88aef1c7fc6e6589369e26686636caac6386f6f42dc1118c965ca6bbde57f7",
-      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.webp",
-      "thumbnailBytes": 29490,
-      "thumbnailSha256": "75bef13fde9909ffaed2230c553f78c2b371af49ca4d7ceb653c5eba7af8ef0c",
-      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1-lod2.glb",
-      "version": 1
-    },
     "mitre-jelly": {
       "archiveSHA256": "f51bccbeb5bf956c7d83126e830225bc604094e95333634f4e2da6191bfe953e",
       "bytes": 757044,
@@ -6516,36 +6489,6 @@
       "thumbnailSha256": "358c931b13479295564adb7f4589e3843a6410dbca15dd101c81f9d43cf28f8e",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/wolf-eel-v2-lod2.glb",
       "version": 2
-    },
-    "yellow-boxfish": {
-      "archiveSHA256": "16c48ec9790eddc728aed7ab54bdfb413bc57b4ba8df5d805ea4f90149d98da7",
-      "bytes": 1639352,
-      "clips": [
-        "m_Hover",
-        "m_Cruise",
-        "m_TurnLeft",
-        "m_TurnRight",
-        "m_Look",
-        "m_Curious",
-        "m_Dash",
-        "m_Bite",
-        "m_Blow"
-      ],
-      "license": "CC-BY-NC-4.0",
-      "motion": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1-animated.webp",
-      "motionBytes": 236192,
-      "motionClip": "m_Cruise",
-      "motionMode": "once",
-      "motionPosterSHA256": "66ede6c4e12356eca01071d529cb6c5898cb2df95274045c097dae4b5946d39c",
-      "motionSha256": "a050b1dea204ba6de4df04738c83233979641a612f18a2ff1c13c88d822fcc3d",
-      "motionSourceSHA256": "de7ce4556f741c33eb23aadb68db3a964a23fcfd22f1bfc2bb7192ac32ef1add",
-      "selectedLod": 2,
-      "sha256": "de7ce4556f741c33eb23aadb68db3a964a23fcfd22f1bfc2bb7192ac32ef1add",
-      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1.webp",
-      "thumbnailBytes": 33038,
-      "thumbnailSha256": "66ede6c4e12356eca01071d529cb6c5898cb2df95274045c097dae4b5946d39c",
-      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/yellow-boxfish-v1-lod2.glb",
-      "version": 1
     },
     "yellowfin-tuna": {
       "archiveSHA256": "12a0852260bb708a2f93ef171e6d2c5a3706bdf2a9b7477d8aa0a696de5361f7",
