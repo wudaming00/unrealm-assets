@@ -2747,6 +2747,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.zip"
     },
     {
+      "id": "emperor-penguin",
+      "name_zh": "帝企鹅",
+      "group": "鸟",
+      "version": 1,
+      "archive": "emperor-penguin-v1.zip",
+      "sha256": "af4dbc8792dda4bcb27ccd0c19bfe7c3640b590ba198c99cae15c24aa9119a59",
+      "bytes": 34548683,
+      "models": 3,
+      "animations": 24,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-106",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-106/emperor-penguin-v1.zip"
+    },
+    {
       "id": "killdeer",
       "name_zh": "双领鸻",
       "group": "鸟",
@@ -3011,6 +3025,20 @@
       "status": "watermarked_and_verified",
       "tag": "2027.01.01-batch-92",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/marine-iguana-v1.zip"
+    },
+    {
+      "id": "narwhal",
+      "name_zh": "一角鲸",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "narwhal-v1.zip",
+      "sha256": "9100126eb73e88cc863a126959a71d485a37bfc37c82a5b978bca4c7925dc7c7",
+      "bytes": 22129032,
+      "models": 3,
+      "animations": 12,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-106",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-106/narwhal-v1.zip"
     },
     {
       "id": "orca",

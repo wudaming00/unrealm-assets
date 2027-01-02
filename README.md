@@ -264,6 +264,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Black Oystercatcher | v21 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-78/black-oystercatcher-v21.zip) |
 | Blue Footed Booby | v1 | 3 | 15 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/blue-footed-booby-v1.zip) |
 | Common Murre | v13 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-49/common-murre-v13.zip) |
+| Emperor Penguin | v1 | 3 | 24 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-106/emperor-penguin-v1.zip) |
 | Killdeer | v11 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-86/killdeer-v11.zip) |
 | Laysan Albatross | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-90/laysan-albatross-v2.zip) |
 | Red Necked Phalarope | v1 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-87/red-necked-phalarope-v1.zip) |
@@ -283,6 +284,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Leatherback Turtle | v3 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/leatherback-turtle-v3.zip) |
 | Long Beaked Common Dolphin | v2 | 3 | 13 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/long-beaked-common-dolphin-v2.zip) |
 | Marine Iguana | v1 | 3 | 18 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/marine-iguana-v1.zip) |
+| Narwhal | v1 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-106/narwhal-v1.zip) |
 | Orca | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/orca-v2.zip) |
 | Rissos Dolphin | v2 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/rissos-dolphin-v2.zip) |
 | Sea Lion | v7 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/sea-lion-v7.zip) |
