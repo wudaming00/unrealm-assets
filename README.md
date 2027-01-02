@@ -122,6 +122,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Market Squid | v2 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/market-squid-v2.zip) |
 | Mauve Stinger | v5 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-06/mauve-stinger-v5.zip) |
 | Melibe | v4 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip) |
+| Mimic Octopus | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.zip) |
 | Moon Jelly | v8 | 4 | 3 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-72/moon-jelly-v8.zip) |
 | Mushroom Soft Coral | v4 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-103/mushroom-soft-coral-v4.zip) |
 | Pacific Sand Crab | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-102/pacific-sand-crab-v3.zip) |
@@ -282,6 +283,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Beluga | v1 | 3 | 16 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/beluga-v1.zip) |
 | Blue Whale | v2 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/blue-whale-v2.zip) |
 | Bottlenose Dolphin | v5 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/bottlenose-dolphin-v5.zip) |
+| Dugong | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/dugong-v1.zip) |
 | Elephant Seal | v8 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/elephant-seal-v8.zip) |
 | Gray Whale | v1 | 3 | 11 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/gray-whale-v1.zip) |
 | Green Turtle | v1 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.24-batch-04/green-turtle-v1.zip) |

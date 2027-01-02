@@ -759,6 +759,20 @@
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4.zip"
     },
     {
+      "id": "mimic-octopus",
+      "name_zh": "拟态章鱼",
+      "group": "无脊椎",
+      "version": 1,
+      "archive": "mimic-octopus-v1.zip",
+      "sha256": "9aad77873569adc221d4c26c0e12ec7b5a9fce919f8e1a05c031d98c38f37707",
+      "bytes": 21512089,
+      "models": 3,
+      "animations": 6,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-108",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.zip"
+    },
+    {
       "id": "moon-jelly",
       "name_zh": "海月水母",
       "group": "无脊椎",
@@ -2997,6 +3011,20 @@
       "status": "watermarked_and_verified",
       "tag": "2027.01.01-batch-101",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-101/bottlenose-dolphin-v5.zip"
+    },
+    {
+      "id": "dugong",
+      "name_zh": "儒艮",
+      "group": "龟和海兽",
+      "version": 1,
+      "archive": "dugong-v1.zip",
+      "sha256": "8de8a20ee05f13532c44ac204dbc7cbd8692d30919c5ad5e527e5b0c66b4cf00",
+      "bytes": 18927867,
+      "models": 3,
+      "animations": 11,
+      "status": "watermarked_and_verified",
+      "tag": "2027.01.01-batch-108",
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/dugong-v1.zip"
     },
     {
       "id": "elephant-seal",

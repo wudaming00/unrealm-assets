@@ -1763,6 +1763,38 @@
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/dolphinfish-v5-lod2.glb",
       "version": 5
     },
+    "dugong": {
+      "archiveSHA256": "8de8a20ee05f13532c44ac204dbc7cbd8692d30919c5ad5e527e5b0c66b4cf00",
+      "bytes": 1978620,
+      "clips": [
+        "m_Cruise",
+        "m_Slow",
+        "m_Flee",
+        "m_Glide",
+        "m_TurnLeft",
+        "m_TurnRight",
+        "m_Breathe",
+        "m_Dive",
+        "m_Rest",
+        "m_Graze",
+        "m_Stand"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "motion": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/dugong-v1-animated.webp",
+      "motionBytes": 48316,
+      "motionClip": "m_Cruise",
+      "motionMode": "once",
+      "motionPosterSHA256": "4e7a399995eb006d59904d865cc2935d57f77f0326b71bc587d4509c69eea1d7",
+      "motionSha256": "181efeef47e8950ec54b7410888d5f150f33759ae0988c17ab3874302d8321b6",
+      "motionSourceSHA256": "160d5ce72864a9b004e8db3ed25b9564f976087bb82778cbc2ddba26b3d19983",
+      "selectedLod": 2,
+      "sha256": "160d5ce72864a9b004e8db3ed25b9564f976087bb82778cbc2ddba26b3d19983",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/dugong-v1.webp",
+      "thumbnailBytes": 10514,
+      "thumbnailSha256": "4e7a399995eb006d59904d865cc2935d57f77f0326b71bc587d4509c69eea1d7",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/dugong-v1-lod2.glb",
+      "version": 1
+    },
     "dumbo-octopus": {
       "archiveSHA256": "96ceb2f386916b5c6fdaf510a7c336109565f395cbc9e38fe726db7db704fa4d",
       "bytes": 3282684,
@@ -3641,6 +3673,33 @@
       "thumbnailSha256": "a1201753766330196cfc9597349c95e03c36afa06b72ccc1a749143e95c3fa81",
       "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.25-batch-76/melibe-v4-lod2.glb",
       "version": 4
+    },
+    "mimic-octopus": {
+      "archiveSHA256": "9aad77873569adc221d4c26c0e12ec7b5a9fce919f8e1a05c031d98c38f37707",
+      "bytes": 2651304,
+      "clips": [
+        "m_Rest",
+        "m_Crawl",
+        "m_Jet",
+        "m_Flatfish",
+        "m_Lionfish",
+        "m_Peek"
+      ],
+      "license": "CC-BY-NC-4.0",
+      "motion": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1-animated.webp",
+      "motionBytes": 106118,
+      "motionClip": "m_Crawl",
+      "motionMode": "once",
+      "motionPosterSHA256": "75bef13fde9909ffaed2230c553f78c2b371af49ca4d7ceb653c5eba7af8ef0c",
+      "motionSha256": "916d585697c3f2adf3a00251969edab91dfb88b7511ba02a198d05cb5f67509b",
+      "motionSourceSHA256": "0b88aef1c7fc6e6589369e26686636caac6386f6f42dc1118c965ca6bbde57f7",
+      "selectedLod": 2,
+      "sha256": "0b88aef1c7fc6e6589369e26686636caac6386f6f42dc1118c965ca6bbde57f7",
+      "thumbnail": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1.webp",
+      "thumbnailBytes": 29490,
+      "thumbnailSha256": "75bef13fde9909ffaed2230c553f78c2b371af49ca4d7ceb653c5eba7af8ef0c",
+      "url": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-108/mimic-octopus-v1-lod2.glb",
+      "version": 1
     },
     "mitre-jelly": {
       "archiveSHA256": "f51bccbeb5bf956c7d83126e830225bc604094e95333634f4e2da6191bfe953e",
