@@ -154,7 +154,7 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Sunflower Star | v9 | 3 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-82/sunflower-star-v9.zip) |
 | Textile | v1 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/textile-v1.zip) |
 | Tidepool Snails | v22 | 9 | 4 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2026.12.29-batch-80/tidepool-snails-v22.zip) |
-| Tiger Cowrie | v3 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v3.zip) |
+| Tiger Cowrie | v5 | 3 | 7 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v5.zip) |
 | Tube Anemone | v3 | 3 | 5 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-103/tube-anemone-v3.zip) |
 | Tuxedo | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-98/tuxedo-v1.zip) |
 | Vermilion Star | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-107/vermilion-star-v1.zip) |
@@ -185,7 +185,6 @@ The expedition viewer on unrealm.org still asks for the versions in the table be
 | Venus Girdle | v1 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-95/venus-girdle-v1.zip) |
 | Archerfish | v1 | 3 | 9 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-93/archerfish-v1.zip) |
 | Axolotl | v1 | 3 | 12 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/axolotl-v1.zip) |
-| Barreleye | v2 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/barreleye-v2.zip) |
 | Black Seadevil | v1 | 3 | 10 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/black-seadevil-v1.zip) |
 | Bluefin Tuna | v5 | 3 | 6 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-99/bluefin-tuna-v5.zip) |
 | California Barracuda | v3 | 3 | 8 | [Download](https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/california-barracuda-v3.zip) |

@@ -1210,15 +1210,15 @@
       "id": "tiger-cowrie",
       "name_zh": "虎斑宝贝",
       "group": "无脊椎",
-      "version": 3,
-      "archive": "tiger-cowrie-v3.zip",
-      "sha256": "98cf94bafc15b8d1691bc621a94edee6ebcf23a4c9c176c0c44edef677150fa7",
-      "bytes": 23585139,
+      "version": 5,
+      "archive": "tiger-cowrie-v5.zip",
+      "sha256": "4e57392f00a20f307b9662ede5e4b9cdee8fc2e4b83a47b5aa6d75bd892fa0f7",
+      "bytes": 24000527,
       "models": 3,
-      "animations": 6,
+      "animations": 7,
       "status": "watermarked_and_verified",
       "tag": "2027.01.01-batch-96",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v3.zip"
+      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-96/tiger-cowrie-v5.zip"
     },
     {
       "id": "tube-anemone",
@@ -1639,20 +1639,6 @@
       "status": "watermarked_and_verified",
       "tag": "2027.01.01-batch-92",
       "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-92/axolotl-v1.zip"
-    },
-    {
-      "id": "barreleye",
-      "name_zh": "大鳍后肛鱼（透明头）",
-      "group": "鱼",
-      "version": 2,
-      "archive": "barreleye-v2.zip",
-      "sha256": "a6b1e2b9871d6d4ff77d2c8be40c8d6d9d38addc3075a33933f0c663dee79f40",
-      "bytes": 23846689,
-      "models": 3,
-      "animations": 8,
-      "status": "watermarked_and_verified",
-      "tag": "2027.01.01-batch-94",
-      "download": "https://github.com/wudaming00/unrealm-assets/releases/download/2027.01.01-batch-94/barreleye-v2.zip"
     },
     {
       "id": "black-seadevil",
